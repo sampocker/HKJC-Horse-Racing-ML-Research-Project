@@ -1,33 +1,44 @@
-name: HKJC Race Day
+name: HKJC upcoming race cards
 
 on:
   workflow_dispatch:
+  schedule:
+    # Checks twice each day, including shifted or holiday meetings.
+    # Times are UTC. Maximum runtime is capped at five minutes.
+    - cron: '17 5,17 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hkjc-upcoming-cards
+  cancel-in-progress: true
 
 jobs:
-  scrape:
+  collect:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 5
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-
-      - name: Install uv
-        run: pip install uv
-
-      - name: Create virtual environment
-        run: uv venv .venv
-
-      - name: Install dependencies
+          python-version: '3.12'
+      - name: Install lightweight dependencies
+        run: python -m pip install 'httpx>=0.28,<1' 'selectolax>=0.4,<1' 'pydantic>=2.7,<3' 'pydantic-settings>=2.3,<3' 'pyyaml>=6,<7' 'structlog>=24,<27'
+      - name: Collect next verified race card
+        env:
+          PYTHONPATH: src
+        run: python tools/fetch_upcoming.py --lookahead 10
+      - name: Save results if changed
         run: |
-          source .venv/bin/activate
-          uv pip install typer pydantic pydantic-settings pyyaml structlog tzdata duckdb polars httpx selectolax tenacity aiolimiter
-
-      - name: Verify HKJC program
-        run: |
-          source .venv/bin/activate
-          PYTHONPATH=src python -m hkjc.cli --help
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reports/hkjc/latest.md reports/hkjc/latest.json
+          if git diff --cached --quiet; then
+            echo 'No changes to save.'
+          else
+            git commit -m 'Update HKJC upcoming race cards [skip ci]'
+            git push
+          fi
