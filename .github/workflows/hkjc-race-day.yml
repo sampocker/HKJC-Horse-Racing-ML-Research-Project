@@ -38,6 +38,10 @@ jobs:
         env:
           PYTHONPATH: src
         run: python tools/collect_nominations.py --lookahead 10 --max-profiles 55
+      - name: Assemble Racing Expert source-data packet
+        env:
+          PYTHONPATH: src
+        run: python tools/build_racing_packet.py
       - name: Save results if changed
         run: |
           git config user.name 'github-actions[bot]'
@@ -47,5 +51,7 @@ jobs:
             echo 'No changes to save.'
           else
             git commit -m 'Update HKJC upcoming race cards [skip ci]'
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
