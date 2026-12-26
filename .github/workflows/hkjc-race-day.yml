@@ -49,3 +49,4 @@ jobs:
             git commit -m 'Update HKJC upcoming race cards [skip ci]'
             git push
           fi
+# Temporary official-page diagnostics; remove after verification.
