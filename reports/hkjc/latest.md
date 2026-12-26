@@ -1,6 +1,6 @@
 # HKJC upcoming race cards
 
-Checked: 2026-12-27T06:30:20+08:00 (Hong Kong)
+Checked: 2026-12-27T06:32:35+08:00 (Hong Kong)
 Status: **no_published_card**
 
 Fixture dates in range: 2026-12-29, 2027-01-01, 2027-01-06
