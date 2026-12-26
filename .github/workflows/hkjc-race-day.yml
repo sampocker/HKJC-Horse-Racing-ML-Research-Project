@@ -30,23 +30,22 @@ jobs:
           python-version: '3.12'
       - name: Install lightweight dependencies
         run: python -m pip install 'httpx>=0.28,<1' 'selectolax>=0.4,<1' 'pydantic>=2.7,<3' 'pydantic-settings>=2.3,<3' 'pyyaml>=6,<7' 'structlog>=24,<27'
-      - name: Inspect official HKJC page layout (temporary)
-        env:
-          PYTHONPATH: src
-        run: python tools/probe_hkjc_pages.py
       - name: Collect next verified race card
         env:
           PYTHONPATH: src
         run: python tools/fetch_upcoming.py --lookahead 10
+      - name: Collect nominations and historical horse forms
+        env:
+          PYTHONPATH: src
+        run: python tools/collect_nominations.py --lookahead 10 --max-profiles 55
       - name: Save results if changed
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add reports/hkjc/latest.md reports/hkjc/latest.json
+          git add reports/hkjc/
           if git diff --cached --quiet; then
             echo 'No changes to save.'
           else
             git commit -m 'Update HKJC upcoming race cards [skip ci]'
             git push
           fi
-# Temporary official-page diagnostics; remove after verification.
