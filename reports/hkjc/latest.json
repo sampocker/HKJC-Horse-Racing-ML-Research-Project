@@ -1,0 +1,17 @@
+{
+  "checked_at_hkt": "2026-12-27T06:27:11+08:00",
+  "window_start": "2026-12-27",
+  "window_end": "2027-01-06",
+  "status": "no_published_card",
+  "fixtures": [
+    "2026-12-29",
+    "2027-01-01",
+    "2027-01-06"
+  ],
+  "meetings": [],
+  "notes": [
+    "2026-12-29 HV: rejected possible GraphQL fallback (3/147 names match official entries)",
+    "2027-01-01 ST: rejected possible GraphQL fallback (4/147 names match official entries)",
+    "2027-01-06: entries not yet published or meeting heading unavailable"
+  ]
+}
