@@ -1,7 +1,7 @@
 # HKJC automated research pipeline
 
 ## Working now (live tested 2026-12-26)
-- Actions checks official Hong Kong race fixtures twice daily at 05:17 and 17:17 UTC. It handles unusual/holiday meeting dates.
+- Actions checks official Hong Kong race fixtures twice daily at 00:17 and 08:17 UTC (08:17 and 16:17 Hong Kong time). It handles unusual/holiday meeting dates.
 - `reports/hkjc/latest_nominations.md` and `.json` contain official **nominations**, grouped by HKJC's preliminary race groups. Reserves are labeled separately. **These are not declared runners.**
 - `reports/hkjc/horse_forms/HK_YYYY_CODE.json` stores each nominated horse's official HKJC profile, current bio and dated historical runs. Only the nearest meeting is enriched, up to **55 newly fetched profiles per run**. Horses without past runs legitimately have no form file.
 - `reports/hkjc/latest.md` and `.json` contain **verified declared card data when the HKJC feed supplies it**; possible GraphQL wrong-meeting fallbacks are rejected by comparing runner names against official entries.
@@ -28,7 +28,7 @@
 - Check the Actions run page if the stored report becomes stale, or disable the workflow there.
 
 ## Unfinished
-- Once declarations exist, validate a completed card from the official HKJC site and assess late changes.
+- Continue monitoring until the declared card is published; verify a complete field and re-check near post time for late changes.
 - Expand historical records to include sectional figures, official comments, and incident reports.
-- Add an approved unattended AI handicapping/delivery mechanism, if wanted, with separate permission and cost controls.
+- Unattended ChatGPT handicapping was attempted but its new scheduled task was rejected because the account's five-task quota is full. No existing task was modified. An additional slot or another approved mechanism is required.
 - Betting remains disabled.
