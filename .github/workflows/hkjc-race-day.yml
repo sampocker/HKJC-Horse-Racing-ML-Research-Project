@@ -2,13 +2,10 @@ name: HKJC upcoming race cards
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/hkjc-race-day.yml'
   schedule:
-    # Checks twice each day, including shifted or holiday meetings.
-    # Times are UTC. Maximum runtime is capped at five minutes.
-    - cron: '17 5,17 * * *'
+    # Checks at 08:17 and 16:17 Hong Kong time, including shifted meetings.
+    # Cron is UTC. Each run is capped at five minutes.
+    - cron: '17 0,8 * * *'
 
 permissions:
   contents: write
@@ -55,4 +52,3 @@ jobs:
             git rebase origin/main
             git push origin HEAD:main
           fi
-# Batch two: populate remaining nominated horse history before next meeting.
