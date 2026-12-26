@@ -30,6 +30,10 @@ jobs:
           python-version: '3.12'
       - name: Install lightweight dependencies
         run: python -m pip install 'httpx>=0.28,<1' 'selectolax>=0.4,<1' 'pydantic>=2.7,<3' 'pydantic-settings>=2.3,<3' 'pyyaml>=6,<7' 'structlog>=24,<27'
+      - name: Inspect official HKJC page layout (temporary)
+        env:
+          PYTHONPATH: src
+        run: python tools/probe_hkjc_pages.py
       - name: Collect next verified race card
         env:
           PYTHONPATH: src
