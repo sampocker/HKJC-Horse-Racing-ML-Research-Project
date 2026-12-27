@@ -56,4 +56,10 @@ Do **not** train on every finishing position: race placings near the back may be
 
 ## Next live HKJC experiment
 
+Continuation audit, evaluator validation and offline odds snapshot checks are
+recorded in [the December 26 checkpoint](RESEARCH_CHECKPOINT_2026-12-26.md).
+The new snapshot validator is not yet wired into live collection; its pool
+identity convention and horse mapping require a local live-meeting test.
+
 On the next declared meeting day: validate WIN and PLACE live feed and correct horse number for each race; timestamp snapshots, keep original payloads, record scratches and race state; ensure no odds joins or race cards from the wrong meeting. Do not fit alpha/beta or claim improved predictions before genuinely out-of-sample data exists.
+

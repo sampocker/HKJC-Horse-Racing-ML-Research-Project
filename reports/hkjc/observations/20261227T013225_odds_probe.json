@@ -1,0 +1,10 @@
+{
+  "requested_at_utc": "2026-12-27T01:32:20.475432+00:00",
+  "collected_at_utc": "2026-12-27T01:32:25.090509+00:00",
+  "requested_race_id": "2026-12-29_HV_R1",
+  "source_url": "https://info.cld.hkjc.com/graphql/base/",
+  "raw_body_utf8": "{\"data\":{\"raceMeetings\":[{\"pmPools\":[{\"id\":\"MTG_20261229_0001PLA1\",\"status\":\"INITIAL\",\"sellStatus\":\"STOP_SELL\",\"oddsType\":\"PLA\",\"lastUpdateTime\":null,\"guarantee\":null,\"minTicketCost\":null,\"name_en\":null,\"name_ch\":null,\"leg\":{\"number\":-1,\"races\":[1]},\"cWinSelections\":[],\"oddsNodes\":[]},{\"id\":\"MTG_20261229_0001WIN1\",\"status\":\"INITIAL\",\"sellStatus\":\"STOP_SELL\",\"oddsType\":\"WIN\",\"lastUpdateTime\":null,\"guarantee\":null,\"minTicketCost\":null,\"name_en\":null,\"name_ch\":null,\"leg\":{\"number\":-1,\"races\":[1]},\"cWinSelections\":[],\"oddsNodes\":[]}]}]}}\n",
+  "raw_body_sha256": "fc120cc2a4db884c74a76e2df0302033a8ad487752eb8411e627a71233b13943",
+  "validation_status": "rejected",
+  "validation_reason": "pool identity differs from requested local race"
+}
