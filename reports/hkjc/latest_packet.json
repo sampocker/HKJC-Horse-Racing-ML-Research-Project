@@ -1,6 +1,6 @@
 {
   "status": "DECLARED_CARD_VERIFIED",
-  "source_checked_at_hkt": "2026-12-27T13:48:43+08:00",
+  "source_checked_at_hkt": "2026-12-27T23:22:40+08:00",
   "notes": [
     "This packet does not place bets or calculate picks.",
     "Nomination groups are NOT declared race fields; do not make final selections.",
@@ -19670,14 +19670,14 @@
               }
             },
             {
-              "horse_id": "HK_2025_L429",
-              "name": "FAFA S",
+              "horse_id": "HK_2025_L151",
+              "name": "WITHOUT COMPARE",
               "saddle": 4,
               "draw": 5,
-              "jockey": "H Doyle",
-              "trainer": "F C Lor",
-              "rating": 67,
-              "weight": 122,
+              "jockey": "R Ryan",
+              "trainer": "C S Shum",
+              "rating": 80,
+              "weight": 135,
               "status": "Declared",
               "current_win_odds": null,
               "historical": null

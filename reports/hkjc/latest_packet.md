@@ -1218,9 +1218,9 @@ Historical form: 15 past runs; last retrieved 2026-12-27
 | 2026-06-27 | ST | 1400 | 8 | 09 | 69.0 | 70 |
 | 2026-05-31 | ST | 1400 | 9 | 13 | 48.0 | 72 |
 
-**4. FAFA S**
+**4. WITHOUT COMPARE**
 
-Draw: 5; Jockey: H Doyle; Rating: 67; Weight: 122
+Draw: 5; Jockey: R Ryan; Rating: 80; Weight: 135
 
 Historical profile: **missing**
 

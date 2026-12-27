@@ -2,7 +2,7 @@
 
 **NOT A DECLARED RACE CARD.** Entries may be withdrawn, moved or left out. No saddle numbers, jockeys or draws are verified here.
 
-Checked (Hong Kong): 2026-12-27T13:48:57+08:00
+Checked (Hong Kong): 2026-12-27T23:22:52+08:00
 
 ## 2026-12-29 — HAPPY VALLEY
 

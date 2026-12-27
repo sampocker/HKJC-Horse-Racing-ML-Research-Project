@@ -1,6 +1,6 @@
 # HKJC upcoming race cards
 
-Checked: 2026-12-27T13:48:43+08:00 (Hong Kong)
+Checked: 2026-12-27T23:22:40+08:00 (Hong Kong)
 Status: **card_available**
 
 Fixture dates in range: 2026-12-29, 2027-01-01, 2027-01-06
@@ -118,7 +118,7 @@ Races: 9; declared runners: 108; entries cross-check: 100%
 | 1 | FORTUNATE SON | 1 | C Y Ho | W K Mo | 79 | 134 | Declared |
 | 2 | CHINA WIN | 10 | B Avdulla | D A Hayes | 74 | 129 | Declared |
 | 3 | WINDLORD | 4 | D B McMonagle | A S Cruz | 74 | 129 | Declared |
-| 4 | FAFA S | 5 | H Doyle | F C Lor | 67 | 122 | Declared |
+| 4 | WITHOUT COMPARE | 5 | R Ryan | C S Shum | 80 | 135 | Declared |
 | 5 | FLOW WATER FLOW | 6 | A Atzeni | J Size | 67 | 122 | Declared |
 | 6 | FORZA TORO | 8 | E C W Wong | C Fownes | 66 | 121 | Declared |
 | 7 | MONEY GAMES | 7 | Z Purton | M Newnham | 66 | 121 | Declared |
