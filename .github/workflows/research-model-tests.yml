@@ -7,6 +7,7 @@ on:
       - 'src/hkjc/research/**'
       - 'tests/test_bolton_research.py'
       - 'tests/test_benter_research.py'
+      - 'tests/test_brecher_research.py'
       - 'tests/test_video_ablation.py'
       - 'tests/test_odds_snapshot.py'
       - 'tools/evaluate_video_ablation.py'
@@ -29,5 +30,5 @@ jobs:
       - name: Validate probability calculations and paired video evaluation
         env:
           PYTHONPATH: src
-        run: python -m pytest -q tests/test_bolton_research.py tests/test_benter_research.py tests/test_video_ablation.py tests/test_odds_snapshot.py
+        run: python -m pytest -q tests/test_bolton_research.py tests/test_benter_research.py tests/test_brecher_research.py tests/test_video_ablation.py tests/test_odds_snapshot.py
 

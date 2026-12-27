@@ -51,6 +51,13 @@ Do **not** train on every finishing position: race placings near the back may be
 
 ## Reference readings
 
+The supplied Steven L. Brecher (1980) book has now been checked against its
+original printed text, excluding handwritten annotations. See
+[the Brecher source audit and integration notes](BRECHER_1980_RESEARCH.md)
+for scan order, feature definitions and tested primitives. Its time-regression
+model is distinct from the multinomial-logit baseline; no historical US
+coefficients are transferred into the HKJC predictor.
+
 - Ruth N. Bolton and Randall G. Chapman (1986), *Searching for Positive Returns at the Track: A Multinomial Logit Model for Handicapping Horse Races*, Management Science 32(8), pp. 1040–1060. Uploaded by the researcher.
 - William Benter (1994), *Computer Based Horse Race Handicapping and Wagering Systems: A Report*, in *Efficiency of Racetrack Betting Markets*, pp. 183–198. Uploaded by the researcher.
 
