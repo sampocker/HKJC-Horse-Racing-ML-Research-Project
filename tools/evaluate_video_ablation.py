@@ -68,7 +68,7 @@ def score_race(race: dict) -> dict:
 
 def _ci(values: list[float], *, seed: int = 2026, repetitions: int = 2000) -> list[float]:
     if len(values) < 2:
-        return [math.nan, math.nan]
+        return [None, None]
     rng = random.Random(seed)
     n = len(values)
     draws = sorted(
