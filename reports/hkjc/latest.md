@@ -1,6 +1,6 @@
 # HKJC upcoming race cards
 
-Checked: 2026-12-27T23:22:40+08:00 (Hong Kong)
+Checked: 2026-12-28T14:40:04+08:00 (Hong Kong)
 Status: **card_available**
 
 Fixture dates in range: 2026-12-29, 2027-01-01, 2027-01-06
@@ -69,7 +69,7 @@ Races: 9; declared runners: 108; entries cross-check: 100%
 | 3 | A AMERIC TE SPECSO | 5 | R Ryan | J Size | 58 | 133 | Declared |
 | 4 | FLYING BOOM | 12 | D B McMonagle | C W Chang | 57 | 132 | Declared |
 | 5 | SPICE BAG | 1 | J Orman | D J Hall | 55 | 130 | Declared |
-| 6 | AMAZING GAZE | 3 | K Teetan | D A Hayes | 52 | 127 | Declared |
+| 6 | WIN METHOD | 3 | Z Purton | C S Shum | 58 | 133 | Declared |
 | 7 | M M HARMONY | 2 | M L Yeung | J Richards | 52 | 127 | Declared |
 | 8 | LUCK IS BACK | 7 | A Badel | P C Ng | 51 | 126 | Declared |
 | 9 | GAZELEY | 6 | C Y Ho | K W Lui | 50 | 125 | Declared |
@@ -164,7 +164,7 @@ Races: 9; declared runners: 108; entries cross-check: 100%
 
 ## Checks and limitations
 
-- 2027-01-01 ST: rejected possible GraphQL fallback (0/120 names match official entries)
+- 2027-01-01 ST: rejected possible GraphQL fallback (5/108 names match official entries)
 - 2027-01-06: entries not yet published or meeting heading unavailable
 
 Data are provisional and can change with declarations, scratches and cancellations.

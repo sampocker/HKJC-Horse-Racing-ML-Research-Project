@@ -1,7 +1,7 @@
 {
-  "checked_at_hkt": "2026-12-27T23:22:40+08:00",
-  "window_start": "2026-12-27",
-  "window_end": "2027-01-06",
+  "checked_at_hkt": "2026-12-28T14:40:04+08:00",
+  "window_start": "2026-12-28",
+  "window_end": "2027-01-07",
   "status": "card_available",
   "fixtures": [
     "2026-12-29",
@@ -889,21 +889,21 @@
             },
             {
               "saddle": 6,
-              "horse_id": "HK_2024_K444",
-              "horse_code": "K444",
-              "name_en": "AMAZING GAZE",
+              "horse_id": "HK_2024_K406",
+              "horse_code": "K406",
+              "name_en": "WIN METHOD",
               "status": "Declared",
               "draw": 3,
-              "handicap_weight": 127,
-              "current_rating": 52,
+              "handicap_weight": 133,
+              "current_rating": 58,
               "intl_rating": null,
-              "gear": "V",
-              "last6run": "7/4/3/6/1/6",
+              "gear": "TT",
+              "last6run": "11/6/3/8/8/3",
               "win_odds": null,
-              "jockey_code": "TEK",
-              "jockey_name": "K Teetan",
-              "trainer_code": "HDA",
-              "trainer_name": "D A Hayes"
+              "jockey_code": "PZ",
+              "jockey_name": "Z Purton",
+              "trainer_code": "SCS",
+              "trainer_name": "C S Shum"
             },
             {
               "saddle": 7,
@@ -1012,24 +1012,6 @@
               "jockey_name": "H Doyle",
               "trainer_code": "FC",
               "trainer_name": "C Fownes"
-            },
-            {
-              "saddle": null,
-              "horse_id": "HK_2024_K406",
-              "horse_code": "K406",
-              "name_en": "WIN METHOD",
-              "status": "Standby",
-              "draw": null,
-              "handicap_weight": 133,
-              "current_rating": 58,
-              "intl_rating": null,
-              "gear": "TT",
-              "last6run": "11/6/3/8/8/3",
-              "win_odds": null,
-              "jockey_code": "AAA",
-              "jockey_name": "   ---",
-              "trainer_code": "SCS",
-              "trainer_name": "C S Shum"
             },
             {
               "saddle": null,
@@ -2327,7 +2309,7 @@
     }
   ],
   "notes": [
-    "2027-01-01 ST: rejected possible GraphQL fallback (0/120 names match official entries)",
+    "2027-01-01 ST: rejected possible GraphQL fallback (5/108 names match official entries)",
     "2027-01-06: entries not yet published or meeting heading unavailable"
   ]
 }
