@@ -1,5 +1,5 @@
 {
-  "checked_at_hkt": "2026-12-29T03:03:30+08:00",
+  "checked_at_hkt": "2026-12-29T15:11:16+08:00",
   "status": "nominations_available",
   "data_stage": "NOMINATIONS_NOT_DECLARED_RUNNERS",
   "meetings": [
@@ -5347,13 +5347,14 @@
     "Historical form not available for SENSE OF DUTY (HK_2026_M136)",
     "Historical form not available for SOSORU (HK_2025_L472)",
     "Historical form not available for FAFA S (HK_2025_L429)",
-    "Historical form not available for FASTEST ONE (HK_2026_M074)"
+    "Historical form not available for FASTEST ONE (HK_2026_M074)",
+    "Historical form not available for GOOD JOB (HK_2026_M004)"
   ],
   "forms": {
     "unique_nearest_meeting_nominees": 108,
-    "fetched_this_run": 55,
-    "already_fetched_today": 0,
-    "failed_this_run": 4,
+    "fetched_this_run": 48,
+    "already_fetched_today": 55,
+    "failed_this_run": 5,
     "max_new_profiles_per_run": 55,
     "profiles_present": 103
   }

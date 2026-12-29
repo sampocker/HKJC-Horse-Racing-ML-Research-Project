@@ -2,7 +2,7 @@
 
 **NOT A DECLARED RACE CARD.** Entries may be withdrawn, moved or left out. No saddle numbers, jockeys or draws are verified here.
 
-Checked (Hong Kong): 2026-12-29T03:03:30+08:00
+Checked (Hong Kong): 2026-12-29T15:11:16+08:00
 
 ## 2026-12-29 — HAPPY VALLEY
 
@@ -410,7 +410,7 @@ Reserves: COUNTRY DANCER, LIGHTNING ACE, DIRIYA, LIGHTNESS OF BEING, LEAN MASTER
 
 Nearest-meeting nominees: 108
 Profiles saved: 103
-Newly fetched: 55
+Newly fetched: 48
 
 Individual profile JSON files are stored in reports/hkjc/horse_forms/.
 Historical form and nominations are for research only. Wait for official declarations before final selections.
@@ -422,3 +422,4 @@ Historical form and nominations are for research only. Wait for official declara
 - Historical form not available for SOSORU (HK_2025_L472)
 - Historical form not available for FAFA S (HK_2025_L429)
 - Historical form not available for FASTEST ONE (HK_2026_M074)
+- Historical form not available for GOOD JOB (HK_2026_M004)
