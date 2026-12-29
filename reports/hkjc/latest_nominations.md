@@ -2,184 +2,7 @@
 
 **NOT A DECLARED RACE CARD.** Entries may be withdrawn, moved or left out. No saddle numbers, jockeys or draws are verified here.
 
-Checked (Hong Kong): 2026-12-29T15:11:16+08:00
-
-## 2026-12-29 — HAPPY VALLEY
-
-Official nomination groups: 9
-
-Source: https://racing.hkjc.com/en-us/local/information/entries?racedate=2026%2F12%2F29&Racecourse=HV&View=All
-
-### Nomination group 1
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| CALIFORNIA BLITZ | J370 | W K Mo | 135 | 76 | 2 |
-| GIANT BALLON | K451 | D J Whyte | 135 | 76 | 1 |
-| AMAZING KID | K434 | J Size | 131 | 72 | 1 |
-| FRANKFIELD | L511 | M Newnham | 131 | 72 | 1 |
-| SAVVY BRILLIANT | J437 | F C Lor | 129 | 70 | 1 |
-| CAUSEWAY KING | L196 | P F Yiu | 126 | 67 | 2 |
-| GUSTOSISIMO | J303 | A S Cruz | 126 | 67 | 2 |
-| THUNDER KIT | L121 | K W Lui | 126 | 67 | 1 |
-| SENSE OF DUTY | M136 | J Cummings | 124 | 65 | 1 |
-| DOUBLE MONEY | K512 | C S Shum | 121 | 62 | 1 |
-| ELEGANT LIFE | J366 | C Fownes | 120 | 61 | 2 |
-| DYNAMIC BROSE | L470 | D A Hayes | 119 | 60 | 1 |
-
-Reserves: DANICA'S CHOICE, FLYING KOKOROE, BAMBOO COPTER, HAR HAR POWER
-
-### Nomination group 2
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| SIGHT HERMOSO | L003 | J Size | 135 | 79 | 2 |
-| MY DAY MY WAY | J519 | C S Shum | 130 | 74 | 2 |
-| DAZZLING BLUE | M122 | P C Ng | 129 | 73 | 1 |
-| BRIGHT DAY | J530 | K L Man | 126 | 70 | 2 |
-| FOUR STARS ALIGN | L481 | A S Cruz | 124 | 68 | 1 |
-| FLASHING FIGHTER | L281 | P F Yiu | 123 | 67 | 1 |
-| HEAVEN'S TALENT | L469 | W Y So | 122 | 66 | 1 |
-| PAPAYA BROSE | L264 | C Fownes | 121 | 65 | 1 |
-| SOSORU | L472 | B Crawford | 120 | 64 | 1 |
-| GALLANT DESIGN | L161 | J Richards | 119 | 63 | 1 |
-| GOLDEN CHAMP | L135 | J Cummings | 117 | 61 | 2 |
-| RUN RUN SMART | K080 | F C Lor | 117 | 61 | 2 |
-
-Reserves: MOTOR, ARGENTO OCEAN, DE ASCOT, SPICY STANDARD
-
-### Nomination group 3
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| FORTUNATE SON | J446 | W K Mo | 134 | 79 | 1 |
-| CHINA WIN | K395 | D A Hayes | 129 | 74 | 1 |
-| WINDLORD | L184 | A S Cruz | 129 | 74 | 1 |
-| FAFA S | L429 | F C Lor | 122 | 67 | 1 |
-| FLOW WATER FLOW | K562 | J Size | 122 | 67 | 1 |
-| FORZA TORO | K355 | C Fownes | 121 | 66 | 1 |
-| MONEY GAMES | L402 | M Newnham | 121 | 66 | 1 |
-| PRECISION TIME | M021 | Y S Tsui | 121 | 66 | 1 |
-| MIGHTY STEED | J384 | K W Lui | 120 | 65 | 1 |
-| VIOLET STAR | L149 | D J Whyte | 120 | 65 | 1 |
-| SILENT FORGE | L517 | K L Man | 118 | 63 | 1 |
-| SUNDAY'S SERENADE | J231 | J Richards | 117 | 62 | 1 |
-
-Reserves: WITHOUT COMPARE, SACRED COLOR, THE BOOM BOX
-
-### Nomination group 4
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| JEDI SPURS | L441 | D A Hayes | 135 | 60 | 1 |
-| COUNTRY PRIDE | L325 | J Size | 133 | 58 | 1 |
-| SUPER SIXTY | J071 | C Fownes | 130 | 55 | 1 |
-| CALA DEI MORI | L428 | C S Shum | 129 | 54 | 1 |
-| SPARKLING FELLOW | K175 | D J Hall | 129 | 54 | 1 |
-| BEAUTY THUNDER | J299 | J Cummings | 126 | 51 | 1 |
-| COPPER CORE | L214 | W Y So | 125 | 50 | 1 |
-| LOOKING BRIGHT | K315 | F C Lor | 125 | 50 | 1 |
-| SMART HIGH | L349 | C H Yip | 124 | 49 | 1 |
-| FORTUNE GOLDSADDLE | L090 | D J Whyte | 123 | 48 | 1 |
-| MAPOGO | L175 | K L Man | 118 | 43 | 1 |
-| GIANT SPIRIT | L169 | Y S Tsui | 117 | 42 | 1 |
-
-Reserves: DA AI, GOLDEN FRIENDSHIP, SHANDONG SPIRIT, ONESHOT, DRAGON ON SNOW, DRAGON ROCA, FULL MONTY
-
-### Nomination group 5
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| KING LOTUS | K186 | M Newnham | 135 | 58 | 1 |
-| FALCON HUNTER | K503 | J Cummings | 132 | 55 | 1 |
-| WORLD HERO | J413 | D A Hayes | 132 | 55 | 1 |
-| ENDURANCE EXPRESS | L397 | P F Yiu | 131 | 54 | 1 |
-| TACTICAL ACE | L249 | W Y So | 131 | 54 | 1 |
-| GRAND NOVA | J323 | J Size | 130 | 53 | 1 |
-| FASTEST ONE | M074 | F C Lor | 129 | 52 | 1 |
-| FORZA LEADER | L034 | Y S Tsui | 129 | 52 | 1 |
-| LUCKY MAN | J315 | K H Ting | 123 | 46 | 2 |
-| BULLISH NOVA | L200 | A S Cruz | 120 | 43 | 1 |
-| NEXT FORTUNE | L199 | K W Lui | 119 | 42 | 1 |
-| KING OBERON | H407 | D J Whyte | 118 | 41 | 1 |
-
-Reserves: GOLDENTRONICMIGHTY, RAGING WARRIOR, LADY'S LOVE, DASHING SPARKLE, LUCKY MCQUEEN, PACKING KING, SAPIENT LIFE, ANOTHER WORLD, FIRE BABY
-
-### Nomination group 6
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| DRAGON FOUR SEAS | J317 | J Richards | 130 | 55 | 1 |
-| PERFECT ONE | L183 | C H Yip | 130 | 55 | 1 |
-| FRIENDS OF SHAJING | K202 | W K Mo | 129 | 54 | 1 |
-| CURLING SWEET | L537 | K H Ting | 127 | 52 | 1 |
-| GOOD JOB | M004 | J Cummings | 127 | 52 | 2 |
-| BITS SUPERSTAR | J362 | D J Hall | 126 | 51 | 1 |
-| GROUPER | L233 | C S Shum | 125 | 50 | 1 |
-| CASA PRIMO | L201 | C W Chang | 121 | 46 | 1 |
-| SYNERGY IN ACTION | L330 | P C Ng | 121 | 46 | 1 |
-| EVER WEALTH | L317 | P F Yiu | 120 | 45 | 2 |
-| MEGA AWESOME | L323 | D A Hayes | 118 | 43 | 2 |
-| GENIUS BABY | K132 | B Crawford | 116 | 41 | 1 |
-
-Reserves: MR DESIRA, ARMOUR WAR EAGLE, RAINBOW SEVEN, VECU, RUN RUN SUNRISE, ALMIGHTY WARRIOR, HERE COMES PLUTUS, TEN LOVES, LEARNTOLOVEAGAIN, HIGH RISE VICTORY
-
-### Nomination group 7
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| GRIT SPIRIT | L116 | F C Lor | 135 | 60 | 1 |
-| SAINT OF THE SEA | M034 | J Cummings | 134 | 59 | 1 |
-| A AMERIC TE SPECSO | H037 | J Size | 133 | 58 | 1 |
-| FLYING BOOM | K327 | C W Chang | 132 | 57 | 1 |
-| SPICE BAG | L244 | D J Hall | 130 | 55 | 1 |
-| AMAZING GAZE | K444 | D A Hayes | 127 | 52 | 1 |
-| M M HARMONY | L288 | J Richards | 127 | 52 | 1 |
-| LUCK IS BACK | J398 | P C Ng | 126 | 51 | 1 |
-| GAZELEY | K253 | K W Lui | 125 | 50 | 1 |
-| DOUBLE BINGO | J309 | P F Yiu | 119 | 44 | 1 |
-| SPICY BONUS | L086 | D Eustace | 118 | 43 | 1 |
-| PERFECT TRIUMPH | L275 | C Fownes | 117 | 42 | 1 |
-
-Reserves: WIN METHOD, CALIFORNIA MOXIE, GULU GOGO, PRESTIGE EMPEROR, BIG BIG WORLD, SUPREME MASTERMIND, STURDY RUBY, PROUD BOX, CHEVAL VICTORIOUS, THE COSMIC POWER, BLAZING METEOR
-
-### Nomination group 8
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| PODIUM | H173 | D Eustace | 135 | 40 | 1 |
-| VIGOR ELLEEGANT | J375 | K L Man | 134 | 39 | 1 |
-| LEGEND STAR | K271 | C S Shum | 133 | 38 | 1 |
-| HEROIC VANGUARD | L180 | C H Yip | 132 | 37 | 1 |
-| TEAM HAPPY | J218 | C W Chang | 131 | 36 | 1 |
-| FORTUNE SUPERNOVA | K287 | D J Hall | 126 | 31 | 1 |
-| RISING ELITE | K544 | W K Mo | 125 | 30 | 1 |
-| BEAUTY GEMINI | L129 | A S Cruz | 124 | 29 | 1 |
-| ALWAYS FLUKE | H252 | W Y So | 123 | 28 | 1 |
-| CONCORDE STAR | J344 | Y S Tsui | 122 | 27 | 1 |
-| DASH | K250 | D J Whyte | 118 | 23 | 1 |
-| YEE CHEONG RAIDER | J176 | B Crawford | 118 | 23 | 1 |
-
-Reserves: GIDDY UP, SEA DIAMOND, MONEY TYCOON, BLASTED TALENT, LUCKY TWENTY, PRESTIGE RICKY, PHOENIX LIGHT
-
-### Nomination group 9
-
-| Horse | Brand | Trainer | Weight | Rating | Priority |
-|---|---|---|---:|---:|---|
-| GOOD LUCK BABE | K016 | A S Cruz | 135 | 38 | 1 |
-| APOLAR FIGHTER | J169 | D Eustace | 133 | 36 | 1 |
-| HEALTHY PONY | L046 | C W Chang | 133 | 36 | 1 |
-| I AM BACK | L061 | C Fownes | 133 | 36 | 1 |
-| STAR FIGURE | K215 | J Richards | 133 | 36 | 1 |
-| RUSSET GLOW | L059 | M Newnham | 130 | 33 | 1 |
-| CAN'T GO WONG | H087 | F C Lor | 128 | 31 | 1 |
-| ONLY U | J037 | J Cummings | 126 | 29 | 1 |
-| LUCKY BLESSING | K073 | W K Mo | 124 | 27 | 1 |
-| SETANTA | G095 | Y S Tsui | 121 | 24 | 1 |
-| SPLENDID FORCE | K120 | C H Yip | 118 | 21 | 1 |
-| KOLACHI | J395 | D J Whyte | 115 | 18 | 1 |
-
-Reserves: OUR LUCKY GLORY, ON THE LASH, COLOURFUL WINNER, WHOWROTETHATSONG, FRANCIS MEYNELL, DRACO, CASA BUDDY, MACANESE MASTER, VON BAER
+Checked (Hong Kong): 2026-12-30T00:33:46+08:00
 
 ## 2027-01-01 — SHA TIN
 
@@ -408,9 +231,9 @@ Reserves: COUNTRY DANCER, LIGHTNING ACE, DIRIYA, LIGHTNESS OF BEING, LEAN MASTER
 
 ## Historical-form coverage
 
-Nearest-meeting nominees: 108
-Profiles saved: 103
-Newly fetched: 48
+Nearest-meeting nominees: 142
+Profiles saved: 56
+Newly fetched: 55
 
 Individual profile JSON files are stored in reports/hkjc/horse_forms/.
 Historical form and nominations are for research only. Wait for official declarations before final selections.
@@ -418,8 +241,9 @@ Historical form and nominations are for research only. Wait for official declara
 ## Collection notes
 
 - 2027-01-06: nominations not yet published
-- Historical form not available for SENSE OF DUTY (HK_2026_M136)
-- Historical form not available for SOSORU (HK_2025_L472)
-- Historical form not available for FAFA S (HK_2025_L429)
-- Historical form not available for FASTEST ONE (HK_2026_M074)
-- Historical form not available for GOOD JOB (HK_2026_M004)
+- Historical form not available for WISE INLAW (HK_2026_M193)
+- Historical form not available for CIRCUIT RISINGSTAR (HK_2026_M142)
+- Historical form not available for DE ASCOT (HK_2026_M241)
+- Historical form not available for KA YING LEADER (HK_2026_M162)
+- Historical form not available for SOLE TRIUMPH (HK_2026_M126)
+- Historical form not available for SILVER PATCH (HK_2026_M085)

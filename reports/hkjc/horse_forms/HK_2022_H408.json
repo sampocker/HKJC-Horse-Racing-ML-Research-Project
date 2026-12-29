@@ -1,0 +1,30 @@
+{
+  "retrieved_on_hkt": "2026-12-30",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/otherhorse?horseid=HK_2022_H408",
+  "horse_id": "HK_2022_H408",
+  "name_from_entries": "COPARTNER PRANCE",
+  "profile": {
+    "horse_id": "HK_2022_H408",
+    "name": "COPARTNER PRANCE",
+    "brand": "H408",
+    "country_of_origin": "AUS",
+    "age": null,
+    "birth_year": null,
+    "colour": "Bay",
+    "sex": "Gelding",
+    "import_type": "PPG",
+    "sire": "Epaulette",
+    "dam": "Woodstock Hussey",
+    "dams_sire": "Hussonet",
+    "owner": "Copartner Spirit Syndicate",
+    "trainer": null,
+    "current_rating": null,
+    "last_rating": 107,
+    "season_start_rating": null,
+    "season_stakes": null,
+    "total_stakes": 20498050,
+    "form": []
+  },
+  "past_runs": 0,
+  "data_stage": "historical_profile"
+}

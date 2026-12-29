@@ -1,358 +1,1345 @@
 # HKJC handicapping research packet
 
-**Status: DECLARED_CARD_VERIFIED**
+**Status: NOMINATIONS_ONLY**
 
 This is a data handoff, not a prediction or a verified Racing Expert analysis.
 
-## 2026-12-29 — HAPPY VALLEY
+## 2027-01-01 — SHA TIN
 
-### Race 1
+### Nomination group 1
 
-**1. GOOD LUCK BABE**
+**–. CRIMSON FLASH**
 
-Draw: 8; Jockey: H Y Yuen; Rating: 38; Weight: 135
+Draw: not declared; Jockey: not declared; Rating: 110; Weight: 135
 
-Historical form: 34 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-13 | ST | 1400 | 7 | 11 | 14.0 | 40 |
-| 2026-11-22 | ST | 1400 | 5 | 07 | 12.0 | 42 |
-| 2026-10-25 | ST | 1600 | 8 | 09 | 18.0 | 44 |
-| 2026-10-11 | ST | 1400 | 10 | 08 | 8.9 | 46 |
-| 2026-09-23 | HV | 1200 | 4 | 04 | 3.1 | 47 |
-| 2026-09-06 | ST | 1200 | 8 | 03 | 20.0 | 47 |
-| 2026-07-01 | ST | 1400 | 9 | 04 | 6.7 | 50 |
-| 2026-05-31 | ST | 1400 | 10 | 12 | 28.0 | 52 |
-
-**2. APOLAR FIGHTER**
-
-Draw: 4; Jockey: D B McMonagle; Rating: 36; Weight: 133
-
-Historical form: 26 past runs; last retrieved 2026-12-29
+Historical form: 21 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1800 | 7 | 08 | 49.0 | 38 |
-| 2026-11-11 | HV | 1650 | 11 | 08 | 23.0 | 38 |
-| 2026-10-25 | ST | 1400 | 11 | 13 | 83.0 | 40 |
-| 2026-10-04 | ST | 1400 | 10 | 08 | 157.0 | 42 |
-| 2026-04-22 | HV | 1650 | 10 | 07 | 41.0 | 44 |
-| 2026-03-29 | ST | 1400 | 3 | 08 | 119.0 | 45 |
-| 2026-02-22 | ST | 1400 | 3 | 09 | 76.0 | 45 |
-| 2026-01-14 | HV | 1650 |  | WV |  | 45 |
+| 2026-12-13 | ST | 1200 | 4 | 03 | 126.0 | 107 |
+| 2026-11-22 | ST | 1200 | 5 | 03 | 108.0 | 106 |
+| 2026-10-25 | ST | 1200 | 2 | 03 | 9.2 | 105 |
+| 2026-10-01 | ST | 1000 | 8 | 05 | 5.6 | 105 |
+| 2026-07-15 | HV | 1200 | 3 | 01 | 6.0 | 100 |
+| 2026-06-21 | ST | 1400 | 10 | 06 | 22.0 | 100 |
+| 2026-05-31 | ST | 1200 | 9 | 06 | 5.8 | 100 |
+| 2026-05-09 | ST | 1200 | 10 | 02 | 25.0 | 99 |
 
-**3. HEALTHY PONY**
+**–. PATCH OF THETA**
 
-Draw: 11; Jockey: B Avdulla; Rating: 36; Weight: 133
+Draw: not declared; Jockey: not declared; Rating: 109; Weight: 134
 
-Historical form: 8 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-11 | HV | 1650 | 7 | 07 | 59.0 | 38 |
-| 2026-10-19 | ST | 1400 | 9 | 09 | 193.0 | 40 |
-| 2026-09-23 | HV | 1650 | 4 | 09 | 101.0 | 42 |
-| 2026-06-24 | HV | 1650 | 3 | 11 | 63.0 | 46 |
-| 2026-05-24 | ST | 1600 | 13 | 13 | 115.0 | 48 |
-| 2026-05-03 | ST | 1400 | 2 | 06 | 136.0 | 50 |
-| 2026-04-06 | ST | 1200 | 6 | 11 | 249.0 | 52 |
-| 2026-03-01 | ST | 1200 | 3 | 14 | 127.0 | 52 |
-
-**4. I AM BACK**
-
-Draw: 1; Jockey: C Y Ho; Rating: 36; Weight: 133
-
-Historical form: 8 past runs; last retrieved 2026-12-29
+Historical form: 22 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-20 | ST | 1200 | 4 | 06 | 42.0 | 38 |
-| 2026-12-09 | HV | 1200 | 1 | 09 | 9.8 | 40 |
-| 2026-11-18 | HV | 1000 | 10 | 10 | 44.0 | 42 |
-| 2026-10-21 | HV | 1650 | 8 | 09 | 17.0 | 44 |
-| 2026-10-07 | HV | 1200 | 6 | 05 | 28.0 | 46 |
-| 2026-07-15 | HV | 1200 | 2 | 07 | 11.0 | 50 |
-| 2025-12-20 | ST | 1200 | 5 | 12 | 43.0 | 52 |
-| 2025-12-03 | HV | 1200 | 12 | 08 | 58.0 | 52 |
+| 2026-11-22 | ST | 1600 | 4 | 07 | 20.0 | 109 |
+| 2026-10-19 | ST | 1600 | 1 | 02 | 29.0 | 109 |
+| 2026-09-27 | ST | 1400 | 9 | 07 | 31.0 | 111 |
+| 2026-06-21 | ST | 1400 | 1 | 10 | 23.0 | 114 |
+| 2026-04-06 | ST | 1600 | 13 | 10 | 50.0 | 115 |
+| 2026-03-08 | ST | 1200 | 11 | 05 | 16.0 | 115 |
+| 2026-02-22 | ST | 1400 | 6 | 08 | 120.0 | 115 |
+| 2026-02-01 | ST | 1400 | 2 | 01 | 1.8 | 110 |
 
-**5. STAR FIGURE**
+**–. COPARTNER PRANCE**
 
-Draw: 3; Jockey: J Orman; Rating: 36; Weight: 133
+Draw: not declared; Jockey: not declared; Rating: 107; Weight: 132
 
-Historical form: 16 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1400 | 6 | 09 | 13.0 | 38 |
-| 2026-11-14 | ST | 1400 | 13 | 09 | 16.0 | 40 |
-| 2026-10-19 | ST | 1200 | 4 | 06 | 13.0 | 41 |
-| 2026-09-06 | ST | 1200 |  | WV |  | 41 |
-| 2026-06-24 | HV | 1650 | 8 | 03 | 15.0 | 44 |
-| 2026-06-03 | HV | 1200 | 9 | 06 | 24.0 | 46 |
-| 2026-05-17 | ST | 1400 | 1 | 09 | 6.9 | 47 |
-| 2026-04-26 | ST | 1400 | 8 | 03 | 54.0 | 46 |
-
-**6. RUSSET GLOW**
-
-Draw: 5; Jockey: R Ryan; Rating: 33; Weight: 130
-
-Historical form: 11 past runs; last retrieved 2026-12-29
+Historical form: 0 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1200 | 3 | 08 | 14.0 | 35 |
-| 2026-11-11 | HV | 1200 | 9 | 06 | 41.0 | 37 |
-| 2026-11-01 | HV | 1200 | 10 | 11 | 29.0 | 39 |
-| 2026-09-13 | ST | 1200 | 10 | 08 | 29.0 | 41 |
-| 2026-07-04 | ST | 1200 | 9 | 06 | 21.0 | 45 |
-| 2026-05-27 | HV | 1200 | 8 | 04 | 80.0 | 47 |
-| 2026-05-09 | ST | 1200 | 10 | 12 | 20.0 | 49 |
-| 2026-03-29 | ST | 1400 | 8 | 12 | 18.0 | 51 |
 
-**7. CAN'T GO WONG**
+**–. SKY JEWELLERY**
 
-Draw: 2; Jockey: M F Poon; Rating: 31; Weight: 128
+Draw: not declared; Jockey: not declared; Rating: 103; Weight: 128
 
-Historical form: 34 past runs; last retrieved 2026-12-29
+Historical form: 11 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1800 | 3 | 06 | 10.0 | 33 |
-| 2026-11-25 | HV | 1650 | 4 | 03 | 18.0 | 34 |
-| 2026-11-04 | HV | 1650 | 9 | 05 | 18.0 | 36 |
-| 2026-10-19 | ST | 1800 | 4 | 08 | 27.0 | 38 |
-| 2026-10-07 | HV | 1800 | 2 | 08 | 4.0 | 40 |
-| 2026-09-16 | HV | 1800 | 10 | 08 | 25.0 | 42 |
-| 2026-06-03 | HV | 1650 | 4 | 03 | 12.0 | 44 |
-| 2026-05-13 | HV | 1650 | 5 | 03 | 21.0 | 43 |
+| 2026-11-08 | ST | 1800 | 12 | 11 | 2.6 | 103 |
+| 2026-10-19 | ST | 1600 | 4 | 04 | 2.5 | 101 |
+| 2026-10-01 | ST | 1400 | 7 | 01 | 8.1 | 95 |
+| 2026-05-31 | ST | 1600 | 7 | 04 | 2.1 | 95 |
+| 2026-05-03 | ST | 1600 | 3 | 01 | 1.6 | 87 |
+| 2026-04-19 | ST | 1400 | 5 | 01 | 4.8 | 79 |
+| 2025-04-06 | ST | 1600 | 9 | 01 | 1.5 | 70 |
+| 2025-03-15 | ST | 1400 | 7 | 02 | 2.0 | 67 |
 
-**8. ONLY U**
+**–. TOMODACHI KOKOROE**
 
-Draw: 9; Jockey: H Doyle; Rating: 29; Weight: 126
+Draw: not declared; Jockey: not declared; Rating: 98; Weight: 123
 
-Historical form: 30 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-23 | HV | 1650 | 12 | 05 | 4.6 | 29 |
-| 2026-12-02 | HV | 1800 | 2 | 02 | 2.7 | 28 |
-| 2026-11-25 | HV | 1650 | 1 | 02 | 4.3 | 28 |
-| 2026-11-11 | HV | 1650 | 8 | 03 | 8.7 | 28 |
-| 2026-10-25 | ST | 1400 | 1 | 08 | 2.3 | 28 |
-| 2026-09-27 | ST | 1200 | 6 | 04 | 4.9 | 30 |
-| 2026-06-27 | ST | 1200 | 8 | 04 | 15.0 | 35 |
-| 2026-05-09 | ST | 1400 | 9 | 06 | 12.0 | 37 |
-
-**9. LUCKY BLESSING**
-
-Draw: 10; Jockey: K C Leung; Rating: 27; Weight: 124
-
-Historical form: 23 past runs; last retrieved 2026-12-29
+Historical form: 29 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1200 | 6 | 12 | 20.0 | 29 |
-| 2026-11-04 | HV | 1650 | 1 | 11 | 4.8 | 31 |
-| 2026-07-15 | HV | 1650 | 7 | 03 | 4.0 | 31 |
-| 2026-07-01 | ST | 1600 | 12 | 08 | 13.0 | 33 |
-| 2026-06-10 | HV | 1800 | 9 | 05 | 29.0 | 35 |
-| 2026-04-22 | HV | 1650 | 12 | 07 | 67.0 | 37 |
-| 2026-03-18 | HV | 1650 | 8 | 11 | 20.0 | 39 |
-| 2026-01-28 | HV | 1650 | 3 | 07 | 21.0 | 40 |
+| 2026-12-13 | ST | 1400 | 5 | 02 | 76.0 | 96 |
+| 2026-11-14 | ST | 1200 | 11 | 11 | 75.0 | 98 |
+| 2026-10-25 | ST | 1200 | 7 | 08 | 27.0 | 100 |
+| 2026-10-01 | ST | 1000 | 2 | 07 | 15.0 | 102 |
+| 2026-09-06 | ST | 1200 | 6 | 04 | 220.0 | 103 |
+| 2026-06-21 | ST | 1400 | 6 | 07 | 32.0 | 105 |
+| 2026-05-31 | ST | 1200 | 6 | 03 | 15.0 | 106 |
+| 2026-04-26 | ST | 1200 | 1 | 07 | 410.0 | 107 |
 
-**10. SETANTA**
+**–. BEAUTY BOLT**
 
-Draw: 6; Jockey: R Kingscote; Rating: 24; Weight: 121
+Draw: not declared; Jockey: not declared; Rating: 92; Weight: 117
 
-Historical form: 32 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-23 | HV | 1650 | 4 | 08 | 15.0 | 24 |
-| 2026-11-14 | ST | 1650 | 12 | 10 | 41.0 | 26 |
-| 2026-11-08 | ST | 1800 | 8 | 08 | 27.0 | 28 |
-| 2026-10-14 | HV | 1650 | 4 | 08 | 17.0 | 30 |
-| 2026-10-01 | ST | 1600 | 13 | 08 | 37.0 | 32 |
-| 2026-09-06 | ST | 1600 | 5 | 04 | 23.0 | 33 |
-| 2026-07-15 | HV | 1650 | 12 | 07 | 18.0 | 38 |
-| 2026-06-03 | HV | 1650 | 9 | 04 | 7.4 | 38 |
-
-**11. SPLENDID FORCE**
-
-Draw: 7; Jockey: M L Yeung; Rating: 21; Weight: 118
-
-Historical form: 15 past runs; last retrieved 2026-12-29
+Historical form: 17 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 2200 | 6 | 10 | 28.0 | 24 |
-| 2026-12-02 | HV | 1800 | 10 | 11 | 72.0 | 27 |
-| 2026-11-08 | ST | 1800 | 13 | 13 | 65.0 | 30 |
-| 2026-10-07 | HV | 1800 | 4 | 10 | 17.0 | 32 |
-| 2026-09-06 | ST | 1600 | 8 | 11 | 70.0 | 34 |
-| 2026-06-10 | HV | 1800 | 5 | 11 | 18.0 | 38 |
-| 2026-05-27 | HV | 2200 | 10 | 08 | 25.0 | 38 |
-| 2026-04-29 | HV | 1800 | 2 | 02 | 17.0 | 38 |
+| 2026-12-13 | ST | 1400 | 1 | 04 | 7.5 | 92 |
+| 2026-11-08 | ST | 1400 | 3 | 01 | 5.8 | 85 |
+| 2026-10-19 | ST | 1400 | 1 | 05 | 9.8 | 85 |
+| 2026-10-01 | ST | 1400 | 6 | 09 | 14.0 | 85 |
+| 2026-07-01 | ST | 1400 | 9 | 02 | 12.0 | 85 |
+| 2026-06-07 | ST | 1200 | 9 | 09 | 17.0 | 87 |
+| 2026-05-24 | ST | 1400 | 9 | 06 | 3.9 | 88 |
+| 2026-03-22 | ST | 2000 | 11 | 13 | 29.0 | 88 |
 
-**12. KOLACHI**
+**–. JOHANNES BRAHMS**
 
-Draw: 12; Jockey: M Chadwick; Rating: 18; Weight: 115
+Draw: not declared; Jockey: not declared; Rating: 91; Weight: 116
 
-Historical form: 23 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1400 | 13 | 14 | 81.0 | 21 |
-| 2026-10-28 | ST | 1650 | 7 | 11 | 76.0 | 24 |
-| 2026-10-04 | ST | 1650 | 14 | 12 | 116.0 | 26 |
-| 2026-09-23 | HV | 1650 | 2 | 10 | 16.0 | 28 |
-| 2026-07-12 | ST | 1800 | 7 | 09 | 49.0 | 35 |
-| 2026-06-10 | HV | 1800 | 6 | 10 | 22.0 | 37 |
-| 2026-05-17 | ST | 1800 | 13 | 11 | 75.0 | 39 |
-| 2026-05-03 | ST | 1800 | 10 | 09 | 93.0 | 41 |
-
-### Race 2
-
-**1. PODIUM**
-
-Draw: 6; Jockey: Z Purton; Rating: 40; Weight: 135
-
-Historical form: 28 past runs; last retrieved 2026-12-29
+Historical form: 19 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1200 | 9 | 04 | 13.0 | 41 |
-| 2026-11-04 | HV | 1200 | 10 | 03 | 26.0 | 41 |
-| 2026-10-07 | HV | 1650 | 3 | 04 | 15.0 | 43 |
-| 2026-09-23 | HV | 1200 | 1 | 07 | 12.0 | 44 |
-| 2026-09-06 | ST | 1200 | 9 | 09 | 55.0 | 44 |
-| 2026-07-08 | HV | 1650 | 3 | 02 | 14.0 | 44 |
-| 2026-06-03 | HV | 1200 | 6 | 04 | 10.0 | 44 |
-| 2026-05-13 | HV | 1650 | 3 | 01 | 8.9 | 38 |
+| 2026-12-20 | ST | 1200 | 1 | 03 | 15.0 | 91 |
+| 2026-11-29 | ST | 1000 | 8 | 03 | 3.9 | 91 |
+| 2026-11-14 | ST | 1200 | 9 | 01 | 34.0 | 83 |
+| 2026-10-11 | ST | 1200 | 11 | 08 | 30.0 | 85 |
+| 2026-10-01 | ST | 1000 | 4 | 06 | 29.0 | 85 |
+| 2026-04-06 | ST | 1400 | 2 | 10 | 43.0 | 90 |
+| 2026-01-01 | ST | 1400 | 8 | 11 | 18.0 | 92 |
+| 2025-12-10 | HV | 1800 | 8 | 11 | 11.0 | 94 |
 
-**2. VIGOR ELLEEGANT**
+**–. SOLID STATE**
 
-Draw: 1; Jockey: H Doyle; Rating: 39; Weight: 134
+Draw: not declared; Jockey: not declared; Rating: 87; Weight: 112
 
-Historical form: 24 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-14 | ST | 1650 | 7 | 11 | 13.0 | 39 |
-| 2026-10-25 | ST | 1400 | 13 | 10 | 5.5 | 39 |
-| 2026-09-27 | ST | 1400 | 5 | 01 | 13.0 | 32 |
-| 2026-09-09 | HV | 1200 | 3 | 06 | 6.9 | 34 |
-| 2026-07-04 | ST | 1200 | 6 | 05 | 20.0 | 38 |
-| 2026-05-20 | HV | 1200 | 9 | 09 | 13.0 | 40 |
-| 2026-04-29 | HV | 1200 | 2 | 03 | 9.6 | 40 |
-| 2026-03-25 | HV | 1200 | 10 | 07 | 32.0 | 41 |
-
-**3. LEGEND STAR**
-
-Draw: 2; Jockey: D B McMonagle; Rating: 38; Weight: 133
-
-Historical form: 23 past runs; last retrieved 2026-12-29
+Historical form: 5 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 9 | 11 | 17.0 | 40 |
-| 2026-11-11 | HV | 1200 | 7 | 08 | 13.0 | 42 |
-| 2026-10-14 | HV | 1200 | 3 | 03 | 12.0 | 42 |
-| 2026-09-23 | HV | 1200 | 9 | 02 | 20.0 | 42 |
-| 2026-09-16 | HV | 1200 | 12 | 09 | 43.0 | 44 |
-| 2026-09-06 | ST | 1200 | 14 | 10 | 89.0 | 46 |
-| 2026-05-20 | HV | 1200 | 1 | 12 | 9.1 | 47 |
-| 2026-04-29 | HV | 1200 | 3 | 06 | 16.0 | 47 |
+| 2026-12-13 | ST | 1400 | 10 | 01 | 5.2 | 81 |
+| 2026-11-14 | ST | 1200 | 8 | 03 | 2.8 | 81 |
+| 2026-10-04 | ST | 1200 | 7 | 02 | 2.1 | 79 |
+| 2026-09-13 | ST | 1000 | 14 | 02 | 1.5 | 78 |
+| 2026-07-04 | ST | 1200 | 2 | 01 | 7.5 | 66 |
 
-**4. HEROIC VANGUARD**
+**–. AEROVOLANIC**
 
-Draw: 12; Jockey: R Kingscote; Rating: 37; Weight: 132
+Draw: not declared; Jockey: not declared; Rating: 81; Weight: 106
 
-Historical form: 8 past runs; last retrieved 2026-12-29
+Historical form: 21 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1200 | 8 | 03 | 66.0 | 38 |
-| 2026-10-19 | ST | 1200 | 9 | 09 | 84.0 | 40 |
-| 2026-10-01 | ST | 1000 | 12 | 07 | 52.0 | 42 |
-| 2026-07-08 | HV | 1200 | 4 | 12 | 65.0 | 46 |
-| 2026-06-10 | HV | 1200 | 3 | 08 | 12.0 | 48 |
-| 2026-05-20 | HV | 1200 | 12 | 07 | 128.0 | 50 |
-| 2026-04-12 | ST | 1200 | 7 | 11 | 50.0 | 52 |
-| 2026-03-08 | ST | 1200 | 5 | 05 | 61.0 | 52 |
+| 2026-12-20 | ST | 1600 | 13 | 05 | 5.7 | 81 |
+| 2026-11-22 | ST | 1400 | 2 | 02 | 7.6 | 79 |
+| 2026-10-25 | ST | 1400 | 7 | 02 | 15.0 | 77 |
+| 2026-10-01 | ST | 1400 | 1 | 01 | 5.6 | 72 |
+| 2026-09-13 | ST | 1400 | 6 | 02 | 11.0 | 72 |
+| 2026-07-12 | ST | 1600 | 3 | 10 | 13.0 | 73 |
+| 2026-06-13 | ST | 1400 | 2 | 05 | 3.9 | 73 |
+| 2026-05-17 | ST | 1400 | 14 | 03 | 6.7 | 73 |
 
-**5. TEAM HAPPY**
+### Nomination group 2
 
-Draw: 11; Jockey: M F Poon; Rating: 36; Weight: 131
+**–. PACKING FIGHTER**
 
-Historical form: 31 past runs; last retrieved 2026-12-29
+Draw: not declared; Jockey: not declared; Rating: 98; Weight: 135
 
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1400 | 3 | 08 | 11.0 | 36 |
-| 2026-10-28 | ST | 1650 | 8 | 09 | 13.0 | 36 |
-| 2026-10-04 | ST | 1400 | 1 | 01 | 9.8 | 29 |
-| 2026-09-09 | HV | 1200 | 10 | 01 | 8.2 | 24 |
-| 2026-06-21 | ST | 1400 | 6 | 06 | 10.0 | 27 |
-| 2026-05-09 | ST | 1400 | 2 | 03 | 6.5 | 27 |
-| 2026-04-22 | HV | 1200 | 4 | 02 | 3.8 | 27 |
-| 2026-04-08 | HV | 1200 | 6 | 04 | 18.0 | 28 |
-
-**6. FORTUNE SUPERNOVA**
-
-Draw: 4; Jockey: J Orman; Rating: 31; Weight: 126
-
-Historical form: 17 past runs; last retrieved 2026-12-29
+Historical form: 13 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-22 | ST | 1200 | 8 | 05 | 22.0 | 33 |
-| 2026-10-04 | ST | 1650 | 2 | 13 | 48.0 | 35 |
-| 2026-09-27 | ST | 1400 | 6 | 08 | 19.0 | 37 |
-| 2026-09-09 | HV | 1200 | 2 | 09 | 25.0 | 39 |
-| 2026-07-04 | ST | 1200 | 4 | 06 | 35.0 | 43 |
-| 2026-06-13 | ST | 1200 | 6 | 07 | 29.0 | 45 |
-| 2026-03-18 | HV | 1200 | 5 | 12 | 32.0 | 48 |
-| 2026-02-25 | HV | 1200 | 2 | 11 | 6.5 | 50 |
+| 2026-11-29 | ST | 1600 | 2 | 01 | 1.5 | 87 |
+| 2026-10-19 | ST | 1600 | 9 | 01 | 1.9 | 80 |
+| 2026-09-27 | ST | 1600 | 3 | 01 | 1.7 | 67 |
+| 2026-07-12 | ST | 1600 | 13 | 01 | 2.3 | 59 |
+| 2026-06-21 | ST | 1600 | 11 | 02 | 1.8 | 57 |
+| 2026-05-17 | ST | 1800 | 14 | 05 | 2.9 | 59 |
+| 2026-04-22 | HV | 1800 | 10 | 06 | 7.2 | 61 |
+| 2026-04-01 | ST | 1650 | 9 | 11 | 5.5 | 63 |
 
-**7. RISING ELITE**
+**–. SOLEIL FIGHTER**
 
-Draw: 5; Jockey: K C Leung; Rating: 30; Weight: 125
+Draw: not declared; Jockey: not declared; Rating: 97; Weight: 134
 
-Historical form: 13 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1200 | 1 | 05 | 9.6 | 32 |
-| 2026-10-04 | ST | 1650 | 10 | 08 | 79.0 | 34 |
-| 2026-09-27 | ST | 1200 | 5 | 09 | 39.0 | 36 |
-| 2026-09-06 | ST | 1200 | 8 | 12 | 10.0 | 38 |
-| 2026-07-12 | ST | 1200 | 2 | 05 | 18.0 | 40 |
-| 2026-06-10 | HV | 1200 | 2 | 05 | 9.3 | 41 |
-| 2026-05-24 | ST | 1200 | 2 | 05 | 137.0 | 42 |
-| 2026-04-19 | ST | 1650 | 12 | 14 | 234.0 | 44 |
-
-**8. BEAUTY GEMINI**
-
-Draw: 8; Jockey: A Atzeni; Rating: 29; Weight: 124
-
-Historical form: 12 past runs; last retrieved 2026-12-29
+Historical form: 36 past runs; last retrieved 2026-12-30
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 10 | 04 | 22.0 | 31 |
-| 2026-11-11 | HV | 1200 | 1 | 12 | 6.3 | 33 |
-| 2026-11-01 | HV | 1200 | 5 | 04 | 22.0 | 35 |
-| 2026-10-11 | ST | 1000 | 4 | 07 | 21.0 | 37 |
-| 2026-09-16 | HV | 1000 | 2 | 04 | 11.0 | 38 |
-| 2026-09-06 | ST | 1200 | 9 | 09 | 54.0 | 40 |
-| 2026-07-12 | ST | 1400 | 8 | 13 | 110.0 | 46 |
-| 2026-05-20 | HV | 1650 | 9 | 12 | 62.0 | 48 |
+| 2026-12-09 | HV | 1800 | 4 | 12 | 16.0 | 99 |
+| 2026-11-08 | ST | 1800 | 10 | 07 | 34.0 | 101 |
+| 2026-10-19 | ST | 1600 | 5 | 07 | 57.0 | 102 |
+| 2026-09-27 | ST | 1400 | 7 | 05 | 52.0 | 102 |
+| 2026-09-06 | ST | 1400 | 9 | 07 | 14.0 | 102 |
+| 2026-07-12 | ST | 1600 | 7 | 04 | 5.4 | 102 |
+| 2026-06-13 | ST | 1600 | 2 | 01 | 12.0 | 96 |
+| 2026-06-03 | HV | 1800 | 3 | 07 | 15.0 | 96 |
 
-**9. ALWAYS FLUKE**
+**–. CHILL EASY**
 
-Draw: 9; Jockey: M Guyon; Rating: 28; Weight: 123
+Draw: not declared; Jockey: not declared; Rating: 94; Weight: 131
+
+Historical form: 10 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-29 | ST | 1600 | 12 | 09 | 15.0 | 94 |
+| 2026-10-25 | ST | 1600 | 12 | 01 | 4.6 | 87 |
+| 2026-10-01 | ST | 1400 | 10 | 06 | 8.3 | 87 |
+| 2026-07-04 | ST | 1400 | 14 | 01 | 2.7 | 78 |
+| 2026-06-07 | ST | 1400 | 3 | 01 | 2.9 | 68 |
+| 2026-05-17 | ST | 1400 | 5 | 02 | 2.3 | 68 |
+| 2026-04-19 | ST | 1400 | 6 | 03 | 10.0 | 68 |
+| 2026-02-14 | ST | 1600 | 4 | 08 | 12.0 | 70 |
+
+**–. AERIS NOVA**
+
+Draw: not declared; Jockey: not declared; Rating: 91; Weight: 128
+
+Historical form: 24 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1400 | 8 | 08 | 19.0 | 91 |
+| 2026-11-29 | ST | 1600 | 5 | 02 | 41.0 | 91 |
+| 2026-11-08 | ST | 1400 | 13 | 09 | 43.0 | 92 |
+| 2026-10-25 | ST | 1200 | 4 | 04 | 7.2 | 91 |
+| 2026-09-27 | ST | 1200 | 12 | 09 | 14.0 | 91 |
+| 2026-01-01 | ST | 1400 | 4 | 06 | 4.9 | 91 |
+| 2025-12-14 | ST | 1400 | 12 | 01 | 3.4 | 85 |
+| 2025-11-15 | ST | 1200 | 1 | 03 | 3.6 | 84 |
+
+**–. BABY SAKURA**
+
+Draw: not declared; Jockey: not declared; Rating: 87; Weight: 124
+
+Historical form: 9 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-29 | ST | 1600 | 10 | 11 | 4.1 | 87 |
+| 2026-10-19 | ST | 1400 | 2 | 01 | 3.0 | 81 |
+| 2026-09-06 | ST | 1400 | 1 | 01 | 3.1 | 75 |
+| 2026-06-13 | ST | 1400 | 5 | 01 | 4.6 | 68 |
+| 2026-05-24 | ST | 1400 | 1 | 04 | 2.1 | 68 |
+| 2026-05-03 | ST | 1400 | 7 | 01 | 2.8 | 60 |
+| 2026-04-12 | ST | 1200 | 3 | 03 | 1.7 | 60 |
+| 2026-03-22 | ST | 1200 | 2 | 03 | 1.7 | 60 |
+
+**–. BEAUTY ALLIANCE**
+
+Draw: not declared; Jockey: not declared; Rating: 82; Weight: 119
+
+Historical form: 25 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1650 | 8 | 02 | 28.0 | 81 |
+| 2026-12-13 | ST | 1400 | 4 | 10 | 103.0 | 83 |
+| 2026-11-29 | ST | 1600 | 4 | 08 | 51.0 | 85 |
+| 2026-11-08 | ST | 1400 | 11 | 11 | 78.0 | 86 |
+| 2026-07-08 | HV | 1800 | 12 | 12 | 9.1 | 86 |
+| 2026-06-13 | ST | 1600 | 3 | 02 | 7.0 | 84 |
+| 2026-06-03 | HV | 1800 | 2 | 06 | 5.2 | 84 |
+| 2026-05-13 | HV | 1650 | 11 | 03 | 5.1 | 84 |
+
+**–. MIGHTY MASTS**
+
+Draw: not declared; Jockey: not declared; Rating: 80; Weight: 117
+
+Historical form: 12 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-20 | ST | 1600 | 8 | 04 | 12.0 | 82 |
+| 2026-11-29 | ST | 1600 | 9 | 03 | 23.0 | 83 |
+| 2026-11-11 | HV | 1650 | 7 | 05 | 14.0 | 83 |
+| 2026-10-19 | ST | 1400 | 12 | 06 | 13.0 | 84 |
+| 2026-06-13 | ST | 1600 | 9 | 08 | 2.8 | 84 |
+| 2026-05-24 | ST | 1400 | 8 | 03 | 4.7 | 84 |
+| 2026-04-26 | ST | 1400 | 6 | 03 | 4.0 | 83 |
+| 2026-04-06 | ST | 1400 | 10 | 01 | 5.5 | 74 |
+
+### Nomination group 3
+
+**–. BURMA STAR**
+
+Draw: not declared; Jockey: not declared; Rating: 78; Weight: 134
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1200 | 13 | 02 | 21.0 | 75 |
+
+**–. ABSOLUTE HEART**
+
+Draw: not declared; Jockey: not declared; Rating: 76; Weight: 132
+
+Historical form: 6 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-29 | ST | 1200 | 1 | 04 | 3.3 | 76 |
+| 2026-11-08 | ST | 1200 | 6 | 02 | 3.0 | 74 |
+| 2026-10-01 | ST | 1200 | 1 | 01 | 5.5 | 67 |
+| 2026-06-21 | ST | 1200 | 5 | 01 | 1.7 | 59 |
+| 2026-04-26 | ST | 1200 | 1 | 08 | 2.4 | 59 |
+| 2026-03-22 | ST | 1200 | 7 | 01 | 25.0 | 52 |
+
+**–. CIRCUIT GRAND SLAM**
+
+Draw: not declared; Jockey: not declared; Rating: 76; Weight: 132
+
+Historical form: 9 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1200 | 9 | 08 | 28.0 | 78 |
+| 2026-04-26 | ST | 1200 | 3 | 05 | 37.0 | 79 |
+| 2026-03-22 | ST | 1400 | 12 | 09 | 48.0 | 80 |
+| 2026-03-01 | ST | 1800 | 10 | 12 | 161.0 | 80 |
+| 2026-02-01 | ST | 1600 | 10 | 07 | 164.0 | 80 |
+| 2026-01-11 | ST | 1400 | 5 | 10 | 15.0 | 80 |
+| 2026-01-01 | ST | 1200 | 2 | 06 | 3.9 | 80 |
+| 2025-12-14 | ST | 1200 | 7 | 03 | 4.8 | 78 |
+
+**–. WISE INLAW**
+
+Draw: not declared; Jockey: not declared; Rating: 75; Weight: 131
+
+Historical profile: **missing**
+
+**–. GOLD PATCH**
+
+Draw: not declared; Jockey: not declared; Rating: 71; Weight: 127
+
+Historical form: 10 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1000 | 5 | 05 | 13.0 | 73 |
+| 2026-10-04 | ST | 1200 | 9 | 10 | 18.0 | 74 |
+| 2026-09-06 | ST | 1200 | 5 | 09 | 7.4 | 74 |
+| 2026-07-12 | ST | 1200 | 9 | 07 | 3.5 | 74 |
+| 2026-05-31 | ST | 1200 |  | WV |  | 74 |
+| 2026-05-09 | ST | 1200 | 11 | 03 | 3.3 | 73 |
+| 2026-04-19 | ST | 1200 | 6 | 01 | 3.9 | 65 |
+| 2026-03-22 | ST | 1200 | 13 | 01 | 2.9 | 58 |
+
+**–. CIRCUIT RISINGSTAR**
+
+Draw: not declared; Jockey: not declared; Rating: 70; Weight: 126
+
+Historical profile: **missing**
+
+**–. FAST RESPONDER**
+
+Draw: not declared; Jockey: not declared; Rating: 70; Weight: 126
+
+Historical form: 26 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1000 | 11 | 11 | 21.0 | 72 |
+| 2026-11-14 | ST | 1000 | 2 | 05 | 46.0 | 74 |
+| 2026-10-25 | ST | 1000 | 13 | 06 | 26.0 | 76 |
+| 2026-09-13 | ST | 1000 | 6 | 10 | 27.0 | 77 |
+| 2026-07-01 | ST | 1000 | 5 | 03 | 8.4 | 77 |
+| 2026-05-09 | ST | 1000 | 6 | 09 | 6.8 | 77 |
+| 2026-04-06 | ST | 1000 | 8 | 01 | 5.0 | 71 |
+| 2026-03-15 | ST | 1000 | 5 | 04 | 17.0 | 71 |
+
+**–. OUR BOLD CHOICE**
+
+Draw: not declared; Jockey: not declared; Rating: 70; Weight: 126
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-18 | HV | 1200 | 9 | 11 | 44.0 | 70 |
+
+**–. LUCKY PLANET**
+
+Draw: not declared; Jockey: not declared; Rating: 68; Weight: 124
+
+Historical form: 26 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1200 | 7 | 12 | 106.0 | 70 |
+| 2026-11-01 | HV | 1200 | 11 | 12 | 48.0 | 72 |
+| 2026-10-07 | HV | 1200 | 3 | 08 | 33.0 | 74 |
+| 2026-06-13 | ST | 1200 | 2 | 12 | 53.0 | 75 |
+| 2026-04-15 | HV | 1200 | 2 | 07 | 36.0 | 76 |
+| 2026-03-18 | HV | 1200 | 3 | 12 | 12.0 | 76 |
+| 2026-03-04 | HV | 1200 | 8 | 06 | 9.4 | 76 |
+| 2026-02-11 | HV | 1200 | 4 | 01 | 6.1 | 70 |
+
+**–. ROBOT LUCKY STAR**
+
+Draw: not declared; Jockey: not declared; Rating: 66; Weight: 122
+
+Historical form: 11 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1000 | 3 | 09 | 13.0 | 66 |
+| 2026-10-14 | HV | 1200 | 3 | 11 | 4.6 | 66 |
+| 2026-09-09 | HV | 1200 | 2 | 01 | 2.0 | 60 |
+| 2026-07-08 | HV | 1000 | 3 | 07 | 3.2 | 61 |
+| 2026-06-24 | HV | 1000 | 10 | 05 | 5.4 | 62 |
+| 2026-05-27 | HV | 1200 | 1 | 04 | 2.9 | 62 |
+| 2026-04-19 | ST | 1200 | 7 | 08 | 5.6 | 62 |
+| 2025-11-26 | HV | 1200 | 12 | 02 | 4.4 | 60 |
+
+**–. CIRCUIT CRUSADE**
+
+Draw: not declared; Jockey: not declared; Rating: 65; Weight: 121
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1000 | 10 | 07 | 5.2 | 65 |
+
+**–. DE ASCOT**
+
+Draw: not declared; Jockey: not declared; Rating: 65; Weight: 121
+
+Historical profile: **missing**
+
+**–. FLYING KOKOROE**
+
+Draw: not declared; Jockey: not declared; Rating: 65; Weight: 121
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1000 | 1 | 13 | 100.0 | 65 |
+
+**–. KA YING LEADER**
+
+Draw: not declared; Jockey: not declared; Rating: 64; Weight: 120
+
+Historical profile: **missing**
+
+### Nomination group 4
+
+**–. WITHOUT COMPARE**
+
+Draw: not declared; Jockey: not declared; Rating: 80; Weight: 135
+
+Historical form: 10 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-10-25 | ST | 2000 | 10 | 10 | 34.0 | 80 |
+| 2026-09-23 | HV | 1800 | 7 | 12 | 14.0 | 80 |
+| 2026-07-08 | HV | 1800 |  | WV |  | 80 |
+| 2026-06-03 | HV | 1650 | 11 | 01 | 3.9 | 74 |
+| 2026-05-24 | ST | 1400 | 2 | 02 | 6.0 | 73 |
+| 2026-03-25 | HV | 1650 | 12 | 01 | 5.9 | 67 |
+| 2026-02-22 | ST | 1600 | 4 | 04 | 2.9 | 67 |
+| 2026-02-14 | ST | 1600 | 6 | 02 | 6.5 | 65 |
+
+**–. SUPER EXPRESS**
+
+Draw: not declared; Jockey: not declared; Rating: 78; Weight: 133
+
+Historical form: 12 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-07-12 | ST | 1400 | 5 | 05 | 2.3 | 78 |
+| 2026-06-13 | ST | 1400 | 3 | 02 | 3.0 | 77 |
+| 2026-04-19 | ST | 1200 | 12 | 06 | 2.8 | 77 |
+| 2026-03-22 | ST | 1400 | 11 | 02 | 2.4 | 77 |
+| 2026-03-08 | ST | 1400 | 5 | 02 | 1.8 | 76 |
+| 2026-02-19 | ST | 1400 | 4 | 02 | 2.7 | 74 |
+| 2026-02-01 | ST | 1400 | 9 | 01 | 2.2 | 68 |
+| 2026-01-18 | ST | 1400 | 12 | 02 | 1.7 | 68 |
+
+**–. EMPEROR'S TALENT**
+
+Draw: not declared; Jockey: not declared; Rating: 73; Weight: 128
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1400 | 8 | 09 | 10.0 | 73 |
+
+**–. PACKING GLORY**
+
+Draw: not declared; Jockey: not declared; Rating: 72; Weight: 127
+
+Historical form: 13 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1400 | 14 | 05 | 4.0 | 72 |
+| 2026-11-22 | ST | 1400 | 7 | 08 | 3.4 | 72 |
+| 2026-10-25 | ST | 1400 | 13 | 01 | 3.8 | 66 |
+| 2026-10-04 | ST | 1200 | 13 | 05 | 4.4 | 66 |
+| 2026-06-21 | ST | 1200 | 9 | 01 | 3.5 | 60 |
+| 2026-05-24 | ST | 1400 | 14 | 02 | 6.3 | 60 |
+| 2026-04-22 | HV | 1200 | 1 | 04 | 3.3 | 61 |
+| 2026-04-06 | ST | 1400 | 3 | 05 | 5.4 | 62 |
+
+**–. DO YOUR PART**
+
+Draw: not declared; Jockey: not declared; Rating: 71; Weight: 126
+
+Historical form: 25 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 6 | 06 | 15.0 | 71 |
+| 2026-11-04 | HV | 1650 | 2 | 01 | 3.0 | 65 |
+| 2026-10-11 | ST | 1400 | 7 | 07 | 3.5 | 67 |
+| 2026-09-09 | HV | 1650 | 5 | 06 | 4.1 | 69 |
+| 2026-06-27 | ST | 1400 | 7 | 04 | 4.2 | 70 |
+| 2026-05-20 | HV | 1650 | 11 | 03 | 5.6 | 70 |
+| 2026-04-15 | HV | 1650 | 5 | 02 | 3.7 | 69 |
+| 2026-03-18 | HV | 1650 | 4 | 02 | 7.0 | 68 |
+
+**–. EVERYONE'S STAR**
+
+Draw: not declared; Jockey: not declared; Rating: 69; Weight: 124
+
+Historical form: 16 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1400 | 12 | 04 | 9.1 | 70 |
+| 2026-10-11 | ST | 1400 | 14 | 04 | 16.0 | 70 |
+| 2026-06-21 | ST | 1400 | 7 | 13 | 17.0 | 74 |
+| 2026-05-17 | ST | 1400 | 7 | 08 | 5.1 | 74 |
+| 2026-04-19 | ST | 1400 | 7 | 02 | 4.9 | 74 |
+| 2026-03-08 | ST | 1400 | 12 | 07 | 12.0 | 76 |
+| 2026-02-01 | ST | 1400 | 6 | 05 | 10.0 | 77 |
+| 2026-01-04 | ST | 1600 | 4 | 05 | 3.3 | 77 |
+
+**–. HIRO LEGEND**
+
+Draw: not declared; Jockey: not declared; Rating: 65; Weight: 120
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1200 | 8 | 07 | 124.0 | 65 |
+
+**–. MONARCH COUNTY**
+
+Draw: not declared; Jockey: not declared; Rating: 65; Weight: 120
+
+Historical form: 22 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1400 | 7 | 02 | 10.0 | 65 |
+| 2026-11-08 | ST | 1400 | 12 | 02 | 26.0 | 65 |
+| 2026-09-13 | ST | 1400 | 11 | 12 | 24.0 | 66 |
+| 2026-07-12 | ST | 1400 | 8 | 04 | 7.8 | 66 |
+| 2026-06-21 | ST | 1400 | 12 | 05 | 8.8 | 66 |
+| 2026-05-24 | ST | 1400 | 8 | 01 | 7.9 | 57 |
+| 2026-04-08 | HV | 1200 | 4 | 07 | 2.5 | 59 |
+| 2026-01-25 | ST | 1400 | 10 | 08 | 22.0 | 59 |
+
+**–. RISING PHOENIX**
+
+Draw: not declared; Jockey: not declared; Rating: 65; Weight: 120
+
+Historical form: 22 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-11 | HV | 1800 | 5 | 08 | 25.0 | 66 |
+| 2026-11-04 | HV | 1650 | 10 | 08 | 16.0 | 66 |
+| 2026-10-07 | HV | 1650 | 5 | 02 | 66.0 | 64 |
+| 2026-09-13 | ST | 1400 | 7 | 13 | 26.0 | 64 |
+| 2026-07-12 | ST | 1400 | 3 | 01 | 2.1 | 58 |
+| 2026-05-09 | ST | 1600 | 6 | 07 | 15.0 | 60 |
+| 2026-04-26 | ST | 1600 | 1 | 08 | 8.6 | 62 |
+| 2026-04-12 | ST | 1600 | 2 | 04 | 7.5 | 62 |
+
+**–. BEAUTY OF POWER**
+
+Draw: not declared; Jockey: not declared; Rating: 64; Weight: 119
+
+Historical form: 2 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1400 | 11 | 14 | 12.0 | 65 |
+| 2026-11-22 | ST | 1400 | 5 | 06 | 16.0 | 65 |
+
+**–. DYNAMIC BEAST**
+
+Draw: not declared; Jockey: not declared; Rating: 64; Weight: 119
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-02 | HV | 1000 | 6 | 12 | 31.0 | 64 |
+
+**–. PACKING SMART**
+
+Draw: not declared; Jockey: not declared; Rating: 63; Weight: 118
+
+Historical form: 3 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1200 | 12 | 10 | 2.5 | 63 |
+| 2026-11-22 | ST | 1200 | 6 | 01 | 2.3 | 54 |
+| 2026-11-04 | HV | 1200 | 2 | 02 | 1.9 | 52 |
+
+**–. HUNTER CHAMPION**
+
+Draw: not declared; Jockey: not declared; Rating: 62; Weight: 117
+
+Historical form: 2 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1650 | 3 | 11 | 75.0 | 64 |
+| 2026-11-29 | ST | 1600 | 11 | 12 | 81.0 | 64 |
+
+**–. SPEEDY POWER**
+
+Draw: not declared; Jockey: not declared; Rating: 60; Weight: 115
+
+Historical form: 9 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1200 | 4 | 02 | 2.5 | 59 |
+| 2026-11-29 | ST | 1200 | 11 | 01 | 3.6 | 52 |
+| 2026-11-14 | ST | 1200 | 12 | 04 | 3.3 | 52 |
+| 2026-10-25 | ST | 1200 | 2 | 01 | 1.4 | 45 |
+| 2026-10-01 | ST | 1200 | 12 | 03 | 4.1 | 44 |
+| 2026-07-08 | HV | 1200 | 11 | 07 | 48.0 | 48 |
+| 2026-06-21 | ST | 1000 | 13 | 06 | 34.0 | 50 |
+| 2026-05-31 | ST | 1200 | 9 | 12 | 133.0 | 52 |
+
+### Nomination group 5
+
+**–. MONOPOLISTIC**
+
+Draw: not declared; Jockey: not declared; Rating: 80; Weight: 135
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-14 | ST | 1600 | 2 | 09 | 15.0 | 80 |
+
+**–. POWER OF VITAM**
+
+Draw: not declared; Jockey: not declared; Rating: 78; Weight: 133
+
+Historical form: 11 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 3 | 01 | 3.7 | 71 |
+| 2026-11-29 | ST | 1600 |  | WV |  | 71 |
+| 2026-11-14 | ST | 1600 | 6 | 02 | 8.4 | 71 |
+| 2026-10-25 | ST | 1400 | 12 | 05 | 12.0 | 72 |
+| 2026-07-01 | ST | 1600 | 12 | 07 | 2.7 | 73 |
+| 2026-06-13 | ST | 1600 | 9 | 04 | 6.5 | 73 |
+| 2026-05-20 | HV | 1650 | 6 | 02 | 7.6 | 72 |
+| 2026-04-26 | ST | 1400 | 6 | 06 | 6.0 | 72 |
+
+**–. SACRED COLOR**
+
+Draw: not declared; Jockey: not declared; Rating: 71; Weight: 126
+
+Historical form: 1 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1400 | 3 | 11 | 54.0 | 71 |
+
+**–. THE BOOM BOX**
+
+Draw: not declared; Jockey: not declared; Rating: 70; Weight: 125
+
+Historical form: 24 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1650 | 12 | 08 | 14.0 | 70 |
+| 2026-11-25 | HV | 1650 | 3 | 09 | 10.0 | 70 |
+| 2026-11-01 | HV | 1650 | 3 | 01 | 4.9 | 65 |
+| 2026-09-27 | ST | 1400 | 10 | 05 | 62.0 | 65 |
+| 2026-09-13 | ST | 1200 | 11 | 14 | 35.0 | 67 |
+| 2026-06-21 | ST | 2000 | 4 | 08 | 12.0 | 70 |
+| 2026-05-24 | ST | 1800 | 11 | 06 | 53.0 | 72 |
+| 2026-05-03 | ST | 1400 | 14 | 08 | 89.0 | 74 |
+
+**–. FAMILY JEWEL**
+
+Draw: not declared; Jockey: not declared; Rating: 69; Weight: 124
+
+Historical form: 21 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-22 | ST | 2000 | 7 | 09 | 38.0 | 71 |
+| 2026-11-14 | ST | 1600 | 9 | 08 | 34.0 | 72 |
+| 2026-11-01 | HV | 1650 | 7 | 08 | 14.0 | 72 |
+| 2026-06-21 | ST | 2000 | 12 | 09 | 15.0 | 72 |
+| 2026-05-31 | ST | 1600 | 2 | 01 | 6.7 | 67 |
+| 2026-05-09 | ST | 1600 | 11 | 08 | 22.0 | 69 |
+| 2026-04-26 | ST | 1600 | 5 | 09 | 10.0 | 71 |
+| 2026-04-06 | ST | 2000 | 6 | 10 | 10.0 | 73 |
+
+**–. STORM MIRROR**
+
+Draw: not declared; Jockey: not declared; Rating: 69; Weight: 124
+
+Historical form: 8 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-29 | ST | 1400 | 13 | 12 | 6.5 | 69 |
+| 2026-11-08 | ST | 1400 | 6 | 07 | 2.8 | 69 |
+| 2026-10-25 | ST | 1400 | 7 | 01 | 3.5 | 60 |
+| 2026-10-11 | ST | 1400 | 5 | 01 | 8.9 | 53 |
+| 2026-09-13 | ST | 1400 | 13 | 11 | 4.1 | 53 |
+| 2026-07-01 | ST | 1200 | 8 | 02 | 3.2 | 52 |
+| 2026-05-31 | ST | 1000 | 9 | 03 | 2.7 | 52 |
+| 2026-05-09 | ST | 1000 | 13 | 07 | 4.4 | 52 |
+
+**–. ROMANTIC GLADIATOR**
+
+Draw: not declared; Jockey: not declared; Rating: 68; Weight: 123
+
+Historical form: 10 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1400 | 13 | 08 | 71.0 | 70 |
+| 2026-11-22 | ST | 1200 | 6 | 09 | 32.0 | 71 |
+| 2026-09-23 | HV | 1800 | 2 | 11 | 22.0 | 71 |
+| 2026-09-16 | HV | 1650 | 6 | 09 | 12.0 | 71 |
+| 2026-06-24 | HV | 1650 | 1 | 02 | 2.5 | 69 |
+| 2026-05-13 | HV | 1650 | 1 | 01 | 2.0 | 63 |
+| 2026-04-15 | HV | 1650 | 3 | 02 | 12.0 | 62 |
+| 2026-04-08 | HV | 1650 | 5 | 06 | 25.0 | 64 |
+
+**–. SOLE TRIUMPH**
+
+Draw: not declared; Jockey: not declared; Rating: 67; Weight: 122
+
+Historical profile: **missing**
+
+**–. PANACEA**
+
+Draw: not declared; Jockey: not declared; Rating: 66; Weight: 121
+
+Historical form: 8 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-29 | ST | 1600 | 9 | 07 | 18.0 | 66 |
+| 2026-11-08 | ST | 1400 | 14 | 01 | 44.0 | 60 |
+| 2026-01-25 | ST | 1600 | 6 | 14 | 76.0 | 64 |
+| 2026-01-04 | ST | 1600 | 1 | 07 | 104.0 | 66 |
+| 2025-12-14 | ST | 1800 | 1 | 14 | 88.0 | 68 |
+| 2025-11-09 | ST | 1400 | 5 | 12 | 182.0 | 70 |
+| 2025-09-28 | ST | 1600 | 2 | 13 | 39.0 | 72 |
+| 2025-06-22 | ST | 1400 | 10 | 11 | 185.0 | 72 |
+
+**–. SAMARKAND**
+
+Draw: not declared; Jockey: not declared; Rating: 65; Weight: 120
+
+Historical form: 32 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-20 | ST | 1400 | 8 | 09 | 12.0 | 65 |
+| 2026-11-29 | ST | 1400 | 13 | 01 | 36.0 | 60 |
+| 2026-11-01 | HV | 1650 | 11 | 09 | 51.0 | 62 |
+| 2026-10-14 | HV | 1800 | 6 | 07 | 33.0 | 64 |
+| 2026-10-01 | ST | 1400 | 14 | 05 | 117.0 | 65 |
+| 2026-09-09 | HV | 1650 | 8 | 12 | 11.0 | 66 |
+| 2026-06-24 | HV | 1650 | 11 | 04 | 51.0 | 66 |
+| 2026-03-18 | HV | 1650 |  | WV |  | 66 |
+
+**–. FIRE DRAGON**
+
+Draw: not declared; Jockey: not declared; Rating: 64; Weight: 119
+
+Historical form: 2 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-20 | ST | 1400 | 14 | 11 | 96.0 | 66 |
+| 2026-11-22 | ST | 1400 | 8 | 14 | 70.0 | 66 |
+
+**–. NEGENTROPY**
+
+Draw: not declared; Jockey: not declared; Rating: 64; Weight: 119
+
+Historical form: 3 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1650 | 6 | 03 | 8.3 | 63 |
+| 2026-12-06 | ST | 1400 | 4 | 07 | 18.0 | 64 |
+| 2026-11-22 | ST | 1400 | 4 | 12 | 16.0 | 64 |
+
+**–. SILVER PATCH**
+
+Draw: not declared; Jockey: not declared; Rating: 64; Weight: 119
+
+Historical profile: **missing**
+
+**–. TITANCK**
+
+Draw: not declared; Jockey: not declared; Rating: 60; Weight: 115
+
+Historical form: 3 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1400 | 10 | 10 | 107.0 | 62 |
+| 2026-11-01 | HV | 1650 | 2 | 06 | 37.0 | 64 |
+| 2026-09-06 | ST | 1400 | 3 | 11 | 64.0 | 64 |
+
+### Nomination group 6
+
+**–. JIN SHENG**
+
+Draw: not declared; Jockey: not declared; Rating: 59; Weight: 135
+
+Historical form: 4 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-14 | ST | 1000 | 10 | 09 | 19.0 | 61 |
+| 2026-10-25 | ST | 1000 | 10 | 05 | 24.0 | 63 |
+| 2026-10-04 | ST | 1000 | 1 | 05 | 52.0 | 64 |
+| 2026-06-21 | ST | 1200 | 2 | 11 | 35.0 | 65 |
+
+**–. RAPID PHANTOM**
+
+Draw: not declared; Jockey: not declared; Rating: 58; Weight: 134
+
+Historical form: 5 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-09-27 | ST | 1000 | 3 | 04 | 4.9 | 58 |
+| 2026-09-06 | ST | 1000 | 5 | 04 | 6.0 | 58 |
+| 2026-06-21 | ST | 1000 | 2 | 01 | 9.2 | 52 |
+| 2026-05-09 | ST | 1000 | 2 | 04 | 7.4 | 52 |
+| 2026-04-06 | ST | 1000 | 13 | 03 | 11.0 | 52 |
+
+**–. ONESHOT**
+
+Draw: not declared; Jockey: not declared; Rating: 57; Weight: 133
+
+Historical form: 6 past runs; last retrieved 2026-12-30
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-09-06 | ST | 1000 | 8 | 11 | 31.0 | 57 |
+| 2026-07-04 | ST | 1200 | 3 | 08 | 9.5 | 57 |
+| 2026-05-31 | ST | 1000 | 13 | 10 | 9.8 | 57 |
+| 2026-05-09 | ST | 1000 | 9 | 01 | 70.0 | 51 |
+| 2026-05-03 | ST | 1200 | 3 | 14 | 24.0 | 52 |
+| 2026-04-19 | ST | 1000 | 9 | 05 | 69.0 | 52 |
+
+**–. FULL MONTY**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 128
+
+Historical profile: **missing**
+
+**–. GALLANT STELLAR**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 128
+
+Historical profile: **missing**
+
+**–. LEARNTOLOVEAGAIN**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 128
+
+Historical profile: **missing**
+
+**–. RACING PASSION**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 128
+
+Historical profile: **missing**
+
+**–. RUN RUN SUNRISE**
+
+Draw: not declared; Jockey: not declared; Rating: 49; Weight: 125
+
+Historical profile: **missing**
+
+**–. LEAN FLYER**
+
+Draw: not declared; Jockey: not declared; Rating: 47; Weight: 123
+
+Historical profile: **missing**
+
+**–. GLORIOUS HERO**
+
+Draw: not declared; Jockey: not declared; Rating: 46; Weight: 122
+
+Historical profile: **missing**
+
+**–. CLASSIC TRIPLE**
+
+Draw: not declared; Jockey: not declared; Rating: 44; Weight: 120
+
+Historical profile: **missing**
+
+**–. GOLDENTRONICMIGHTY**
+
+Draw: not declared; Jockey: not declared; Rating: 42; Weight: 118
+
+Historical profile: **missing**
+
+**–. LUCKY DOCTOR**
+
+Draw: not declared; Jockey: not declared; Rating: 42; Weight: 118
+
+Historical profile: **missing**
+
+**–. GET FRIENDLY**
+
+Draw: not declared; Jockey: not declared; Rating: 41; Weight: 117
+
+Historical profile: **missing**
+
+### Nomination group 7
+
+**–. HAPPY PEGASUS**
+
+Draw: not declared; Jockey: not declared; Rating: 60; Weight: 135
+
+Historical profile: **missing**
+
+**–. DRAGON ON SNOW**
+
+Draw: not declared; Jockey: not declared; Rating: 53; Weight: 128
+
+Historical profile: **missing**
+
+**–. DASHING SPARKLE**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. FIRE BABY**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. LO PAN LEGACY**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. RAGING WARRIOR**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. SAPIENT LIFE**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. SUPER ENERGETIC**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. TREASURE PATCH**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. CROSSBORDERDUDE**
+
+Draw: not declared; Jockey: not declared; Rating: 51; Weight: 126
+
+Historical profile: **missing**
+
+**–. FUN TOGETHER**
+
+Draw: not declared; Jockey: not declared; Rating: 47; Weight: 122
+
+Historical profile: **missing**
+
+**–. HAYDAY**
+
+Draw: not declared; Jockey: not declared; Rating: 47; Weight: 122
+
+Historical profile: **missing**
+
+**–. GOLDEN DREAM**
+
+Draw: not declared; Jockey: not declared; Rating: 46; Weight: 121
+
+Historical profile: **missing**
+
+**–. CALIFORNIA BAY**
+
+Draw: not declared; Jockey: not declared; Rating: 45; Weight: 120
+
+Historical profile: **missing**
+
+### Nomination group 8
+
+**–. LADY'S LOVE**
+
+Draw: not declared; Jockey: not declared; Rating: 58; Weight: 134
+
+Historical profile: **missing**
+
+**–. CHILL PARTNERS**
+
+Draw: not declared; Jockey: not declared; Rating: 56; Weight: 132
+
+Historical profile: **missing**
+
+**–. HOT AIR BALLON**
+
+Draw: not declared; Jockey: not declared; Rating: 56; Weight: 132
+
+Historical profile: **missing**
+
+**–. NATURAL NUMBERS**
+
+Draw: not declared; Jockey: not declared; Rating: 56; Weight: 132
+
+Historical profile: **missing**
+
+**–. REFUSETOBEENGLISH**
+
+Draw: not declared; Jockey: not declared; Rating: 56; Weight: 132
+
+Historical profile: **missing**
+
+**–. DREAMING TOGETHER**
+
+Draw: not declared; Jockey: not declared; Rating: 55; Weight: 131
+
+Historical profile: **missing**
+
+**–. NOBLE HIGHNESS**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 128
+
+Historical profile: **missing**
+
+**–. CAMELOT KNIGHT**
+
+Draw: not declared; Jockey: not declared; Rating: 51; Weight: 127
+
+Historical profile: **missing**
+
+**–. RAINBOW SEVEN**
+
+Draw: not declared; Jockey: not declared; Rating: 51; Weight: 127
+
+Historical profile: **missing**
+
+**–. VECU**
+
+Draw: not declared; Jockey: not declared; Rating: 51; Weight: 127
+
+Historical profile: **missing**
+
+**–. TRENDY RUSH**
+
+Draw: not declared; Jockey: not declared; Rating: 48; Weight: 124
+
+Historical profile: **missing**
+
+**–. LUCKY YEAR**
+
+Draw: not declared; Jockey: not declared; Rating: 46; Weight: 122
+
+Historical profile: **missing**
+
+**–. A TIME FOR US**
+
+Draw: not declared; Jockey: not declared; Rating: 45; Weight: 121
+
+Historical profile: **missing**
+
+**–. SHANDONG SPIRIT**
+
+Draw: not declared; Jockey: not declared; Rating: 44; Weight: 120
+
+Historical profile: **missing**
+
+### Nomination group 9
+
+**–. KING EQUINE**
+
+Draw: not declared; Jockey: not declared; Rating: 60; Weight: 135
+
+Historical profile: **missing**
+
+**–. SILK MASTER**
+
+Draw: not declared; Jockey: not declared; Rating: 60; Weight: 135
+
+Historical profile: **missing**
+
+**–. QUANTUM LEGEND**
+
+Draw: not declared; Jockey: not declared; Rating: 59; Weight: 134
+
+Historical profile: **missing**
+
+**–. VIVACIOUS WIN**
+
+Draw: not declared; Jockey: not declared; Rating: 56; Weight: 131
+
+Historical profile: **missing**
+
+**–. ANOTHER WORLD**
+
+Draw: not declared; Jockey: not declared; Rating: 54; Weight: 129
+
+Historical profile: **missing**
+
+**–. CHIU CHOW GOLF**
+
+Draw: not declared; Jockey: not declared; Rating: 54; Weight: 129
+
+Historical profile: **missing**
+
+**–. SO YOU WILL**
+
+Draw: not declared; Jockey: not declared; Rating: 54; Weight: 129
+
+Historical profile: **missing**
+
+**–. WRITTEN MIRACLE**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. FULL OF FORTUNE**
+
+Draw: not declared; Jockey: not declared; Rating: 50; Weight: 125
+
+Historical profile: **missing**
+
+**–. THE COSMIC POWER**
+
+Draw: not declared; Jockey: not declared; Rating: 47; Weight: 122
+
+Historical profile: **missing**
+
+**–. BEAUTY VIVA**
+
+Draw: not declared; Jockey: not declared; Rating: 46; Weight: 121
+
+Historical profile: **missing**
+
+**–. BLING BLING GENIUS**
+
+Draw: not declared; Jockey: not declared; Rating: 46; Weight: 121
+
+Historical profile: **missing**
+
+**–. MIGHTY FIGHTER**
+
+Draw: not declared; Jockey: not declared; Rating: 46; Weight: 121
+
+Historical profile: **missing**
+
+**–. STEADFAST FORT**
+
+Draw: not declared; Jockey: not declared; Rating: 45; Weight: 120
+
+Historical profile: **missing**
+
+### Nomination group 10
+
+**–. PASS LINE**
+
+Draw: not declared; Jockey: not declared; Rating: 60; Weight: 135
+
+Historical profile: **missing**
+
+**–. DOUBLE WIN**
+
+Draw: not declared; Jockey: not declared; Rating: 57; Weight: 132
+
+Historical profile: **missing**
+
+**–. KINGMAN REEF**
+
+Draw: not declared; Jockey: not declared; Rating: 56; Weight: 131
+
+Historical profile: **missing**
+
+**–. HAPPY TERCENTENARY**
+
+Draw: not declared; Jockey: not declared; Rating: 52; Weight: 127
+
+Historical profile: **missing**
+
+**–. GLORIOUS DYNASTY**
+
+Draw: not declared; Jockey: not declared; Rating: 51; Weight: 126
+
+Historical profile: **missing**
+
+**–. TROPHY RAIDER**
+
+Draw: not declared; Jockey: not declared; Rating: 50; Weight: 125
+
+Historical profile: **missing**
+
+**–. FIREFOOT**
+
+Draw: not declared; Jockey: not declared; Rating: 48; Weight: 123
+
+Historical profile: **missing**
+
+**–. RISING FROM EAST**
+
+Draw: not declared; Jockey: not declared; Rating: 47; Weight: 122
+
+Historical profile: **missing**
+
+**–. ROMANTIC LAOS**
+
+Draw: not declared; Jockey: not declared; Rating: 47; Weight: 122
+
+Historical profile: **missing**
+
+**–. ROSEWOOD FLEETFOOT**
+
+Draw: not declared; Jockey: not declared; Rating: 47; Weight: 122
+
+Historical profile: **missing**
+
+**–. JUMBO STEPS**
+
+Draw: not declared; Jockey: not declared; Rating: 45; Weight: 120
+
+Historical profile: **missing**
+
+**–. ROMANTIC FANTASY**
+
+Draw: not declared; Jockey: not declared; Rating: 45; Weight: 120
+
+Historical profile: **missing**
+
+**–. DASHING MAURISON**
+
+Draw: not declared; Jockey: not declared; Rating: 44; Weight: 119
+
+Historical profile: **missing**
+
+**–. SUPREME MASTERMIND**
+
+Draw: not declared; Jockey: not declared; Rating: 41; Weight: 116
+
+Historical profile: **missing**
+
+### Nomination group 11
+
+**–. SHINYU KOKOROE**
+
+Draw: not declared; Jockey: not declared; Rating: 39; Weight: 134
+
+Historical profile: **missing**
+
+**–. CALL ME SUCCESS**
+
+Draw: not declared; Jockey: not declared; Rating: 38; Weight: 133
+
+Historical profile: **missing**
+
+**–. LUCKY TWENTY**
+
+Draw: not declared; Jockey: not declared; Rating: 37; Weight: 132
+
+Historical profile: **missing**
+
+**–. SMILING CHAMPION**
+
+Draw: not declared; Jockey: not declared; Rating: 36; Weight: 131
+
+Historical profile: **missing**
+
+**–. SPICY SPANGLE**
+
+Draw: not declared; Jockey: not declared; Rating: 36; Weight: 131
+
+Historical profile: **missing**
+
+**–. CASA BUDDY**
+
+Draw: not declared; Jockey: not declared; Rating: 35; Weight: 130
+
+Historical profile: **missing**
+
+**–. SEA DIAMOND**
+
+Draw: not declared; Jockey: not declared; Rating: 34; Weight: 129
+
+Historical profile: **missing**
+
+**–. PERIDOT**
+
+Draw: not declared; Jockey: not declared; Rating: 33; Weight: 128
+
+Historical profile: **missing**
+
+**–. MONEY TYCOON**
+
+Draw: not declared; Jockey: not declared; Rating: 32; Weight: 127
+
+Historical profile: **missing**
+
+**–. ALWAYS FLUKE**
+
+Draw: not declared; Jockey: not declared; Rating: 28; Weight: 123
 
 Historical form: 18 past runs; last retrieved 2026-12-29
 
@@ -367,1329 +1354,35 @@ Historical form: 18 past runs; last retrieved 2026-12-29
 | 2026-06-27 | ST | 1200 | 5 | 03 | 5.2 | 38 |
 | 2026-06-13 | ST | 1200 | 5 | 02 | 5.9 | 38 |
 
-**10. CONCORDE STAR**
+**–. VON BAER**
 
-Draw: 7; Jockey: A Badel; Rating: 27; Weight: 122
-
-Historical form: 17 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 6 | 06 | 22.0 | 29 |
-| 2026-10-11 | ST | 1000 | 8 | 09 | 32.0 | 31 |
-| 2026-05-06 | ST | 1650 | 9 | 10 | 70.0 | 34 |
-| 2026-04-22 | HV | 1200 | 5 | 08 | 14.0 | 36 |
-| 2026-04-08 | HV | 1200 | 1 | 08 | 5.7 | 37 |
-| 2026-03-04 | HV | 1200 | 12 | 07 | 12.0 | 37 |
-| 2026-01-28 | HV | 1000 | 9 | 07 | 7.5 | 37 |
-| 2026-01-14 | HV | 1200 | 12 | 02 | 12.0 | 36 |
-
-**11. DASH**
-
-Draw: 3; Jockey: M Chadwick; Rating: 23; Weight: 118
-
-Historical form: 16 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-22 | ST | 1200 | 9 | 08 | 11.0 | 25 |
-| 2026-11-01 | HV | 1200 | 8 | 05 | 43.0 | 27 |
-| 2026-10-11 | ST | 1000 | 3 | 04 | 16.0 | 28 |
-| 2026-09-09 | HV | 1200 | 7 | 10 | 15.0 | 30 |
-| 2026-06-27 | ST | 1200 | 3 | 06 | 23.0 | 33 |
-| 2026-05-17 | ST | 1200 | 12 | 10 | 53.0 | 35 |
-| 2026-04-12 | ST | 1400 | 4 | 11 | 10.0 | 37 |
-| 2026-03-15 | ST | 1200 | 3 | 03 | 12.0 | 38 |
-
-**12. YEE CHEONG RAIDER**
-
-Draw: 10; Jockey: K Teetan; Rating: 23; Weight: 118
-
-Historical form: 21 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 |  | WV |  | 23 |
-| 2026-11-14 | ST | 1650 | 13 | 07 | 22.0 | 25 |
-| 2026-10-28 | ST | 1650 | 11 | 06 | 13.0 | 27 |
-| 2026-10-01 | ST | 1200 | 7 | 13 | 13.0 | 29 |
-| 2026-09-06 | ST | 1200 | 3 | 05 | 6.7 | 31 |
-| 2026-06-21 | ST | 1400 | 9 | 11 | 18.0 | 36 |
-| 2026-05-03 | ST | 1400 | 2 | 06 | 3.6 | 36 |
-| 2026-04-12 | ST | 1400 | 12 | 02 | 10.0 | 34 |
-
-### Race 3
-
-**1. DRAGON FOUR SEAS**
-
-Draw: 10; Jockey: H Y Yuen; Rating: 55; Weight: 130
-
-Historical form: 29 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 6 | 12 | 12.0 | 55 |
-| 2026-11-25 | HV | 1200 | 5 | 02 | 12.0 | 55 |
-| 2026-11-01 | HV | 1200 | 6 | 08 | 15.0 | 57 |
-| 2026-10-14 | HV | 1200 | 3 | 05 | 15.0 | 59 |
-| 2026-09-16 | HV | 1000 | 8 | 12 | 21.0 | 61 |
-| 2026-07-08 | HV | 1000 | 9 | 06 | 35.0 | 64 |
-| 2026-07-01 | ST | 1000 | 10 | 05 | 156.0 | 65 |
-| 2026-06-07 | ST | 1000 | 7 | 12 | 118.0 | 68 |
-
-**2. PERFECT ONE**
-
-Draw: 6; Jockey: P N Wong; Rating: 55; Weight: 130
-
-Historical form: 3 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1200 | 1 | 12 | 69.0 | 57 |
-| 2026-11-18 | HV | 1000 | 7 | 12 | 34.0 | 57 |
-| 2026-04-12 | ST | 1000 | 4 | 01 | 2.2 |  |
-
-**3. FRIENDS OF SHAJING**
-
-Draw: 7; Jockey: D B McMonagle; Rating: 54; Weight: 129
-
-Historical form: 14 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1200 | 7 | 07 | 15.0 | 56 |
-| 2026-11-04 | HV | 1200 | 5 | 08 | 7.1 | 58 |
-| 2026-10-14 | HV | 1200 | 10 | 03 | 3.8 | 58 |
-| 2026-09-23 | HV | 1200 | 7 | 03 | 5.5 | 58 |
-| 2026-09-16 | HV | 1200 | 11 | 10 | 8.7 | 60 |
-| 2026-07-08 | HV | 1200 | 10 | 05 | 9.4 | 63 |
-| 2026-06-10 | HV | 1200 | 5 | 04 | 12.0 | 63 |
-| 2026-02-25 | HV | 1200 | 2 | 07 | 4.6 | 64 |
-
-**4. CURLING SWEET**
-
-Draw: 3; Jockey: H T Mo; Rating: 52; Weight: 127
-
-Historical form: 1 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-22 | ST | 1000 | 6 | 11 | 55.0 | 52 |
-
-**5. GOOD JOB**
-
-Draw: 1; Jockey: R Kingscote; Rating: 52; Weight: 127
+Draw: not declared; Jockey: not declared; Rating: 27; Weight: 122
 
 Historical profile: **missing**
 
-**6. BITS SUPERSTAR**
+**–. BLUE BARON**
 
-Draw: 8; Jockey: R Ryan; Rating: 51; Weight: 126
-
-Historical form: 27 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1200 | 1 | 06 | 3.5 | 51 |
-| 2026-10-14 | HV | 1200 | 2 | 05 | 5.4 | 51 |
-| 2026-09-23 | HV | 1200 | 5 | 01 | 6.2 | 43 |
-| 2026-09-09 | HV | 1200 | 5 | 11 | 23.0 | 45 |
-| 2026-06-24 | HV | 1200 | 5 | 05 | 29.0 | 49 |
-| 2026-05-20 | HV | 1000 | 1 | 10 | 10.0 | 51 |
-| 2026-03-25 | HV | 1200 | 3 | 05 | 6.3 | 51 |
-| 2026-02-25 | HV | 1200 | 3 | 02 | 2.3 | 51 |
-
-**7. GROUPER**
-
-Draw: 9; Jockey: E C W Wong; Rating: 50; Weight: 125
-
-Historical form: 10 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1200 | 3 | 01 | 4.3 | 45 |
-| 2026-11-14 | ST | 1400 | 9 | 08 | 20.0 | 47 |
-| 2026-10-11 | ST | 1200 | 1 | 12 | 23.0 | 49 |
-| 2026-09-16 | HV | 1200 | 2 | 06 | 7.8 | 51 |
-| 2026-09-06 | ST | 1200 | 10 | 06 | 12.0 | 52 |
-| 2026-07-04 | ST | 1200 | 8 | 03 | 3.0 | 52 |
-| 2026-06-27 | ST | 1200 | 10 | 02 | 7.7 | 52 |
-| 2026-06-10 | HV | 1000 | 11 | 08 | 25.0 | 53 |
-
-**8. CASA PRIMO**
-
-Draw: 11; Jockey: B Avdulla; Rating: 46; Weight: 121
-
-Historical form: 10 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 7 | 01 | 3.3 | 40 |
-| 2026-11-25 | HV | 1200 | 6 | 02 | 4.9 | 38 |
-| 2026-10-21 | HV | 1200 | 11 | 03 | 24.0 | 39 |
-| 2026-10-01 | ST | 1200 | 10 | 10 | 12.0 | 41 |
-| 2026-07-12 | ST | 1200 | 14 | 08 | 13.0 | 45 |
-| 2026-06-21 | ST | 1200 | 7 | 05 | 19.0 | 47 |
-| 2026-05-31 | ST | 1000 | 4 | 06 | 20.0 | 49 |
-| 2026-05-09 | ST | 1000 | 6 | 05 | 51.0 | 50 |
-
-**9. SYNERGY IN ACTION**
-
-Draw: 2; Jockey: C Y Ho; Rating: 46; Weight: 121
-
-Historical form: 5 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 2 | 02 | 25.0 | 45 |
-| 2026-11-04 | HV | 1200 | 11 | 10 | 78.0 | 47 |
-| 2026-10-21 | HV | 1000 | 7 | 10 | 31.0 | 49 |
-| 2026-09-06 | ST | 1200 | 6 | 14 | 50.0 | 51 |
-| 2026-07-01 | ST | 1000 | 8 | 12 | 24.0 | 52 |
-
-**10. EVER WEALTH**
-
-Draw: 4; Jockey: H Doyle; Rating: 45; Weight: 120
-
-Historical form: 6 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-18 | HV | 1200 | 9 | 12 | 62.0 | 48 |
-| 2026-10-19 | ST | 1000 | 13 | 13 | 36.0 | 50 |
-| 2026-10-01 | ST | 1200 | 14 | 11 | 32.0 | 52 |
-| 2026-07-04 | ST | 1200 | 7 | 06 | 19.0 |  |
-| 2026-05-31 | ST | 1200 | 3 | 03 | 4.3 |  |
-| 2026-05-09 | ST | 1000 | 8 | 03 | 10.0 |  |
-
-**11. MEGA AWESOME**
-
-Draw: 12; Jockey: M F Poon; Rating: 43; Weight: 118
-
-Historical form: 5 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-04 | HV | 1200 | 5 | 12 | 27.0 | 45 |
-| 2026-10-14 | HV | 1200 | 11 | 06 | 16.0 | 46 |
-| 2026-06-10 | HV | 1200 | 1 | 07 | 29.0 | 50 |
-| 2026-05-24 | ST | 1200 | 1 | 09 | 61.0 | 52 |
-| 2026-05-06 | ST | 1200 | 9 | 07 | 25.0 | 52 |
-
-**12. GENIUS BABY**
-
-Draw: 5; Jockey: K Teetan; Rating: 41; Weight: 116
-
-Historical form: 25 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 4 | 04 | 13.0 | 43 |
-| 2026-11-08 | ST | 1200 | 4 | 03 | 13.0 | 44 |
-| 2026-10-25 | ST | 1400 | 13 | 07 | 72.0 | 46 |
-| 2026-10-04 | ST | 1400 | 8 | 09 | 41.0 | 48 |
-| 2026-09-16 | HV | 1200 | 1 | 09 | 8.2 | 50 |
-| 2026-07-15 | HV | 1200 | 3 | 03 | 4.4 | 51 |
-| 2026-06-27 | ST | 1200 | 2 | 04 | 15.0 | 53 |
-| 2026-05-24 | ST | 1200 | 6 | 04 | 18.0 | 53 |
-
-### Race 4
-
-**1. GRIT SPIRIT**
-
-Draw: 9; Jockey: A Atzeni; Rating: 60; Weight: 135
-
-Historical form: 8 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1650 | 6 | 10 | 6.0 | 60 |
-| 2026-11-01 | HV | 1650 | 3 | 01 | 17.0 | 54 |
-| 2026-10-07 | HV | 1200 | 7 | 05 | 21.0 | 56 |
-| 2026-09-16 | HV | 1200 | 9 | 03 | 90.0 | 56 |
-| 2026-06-27 | ST | 1400 | 12 | 14 | 133.0 | 60 |
-| 2026-05-20 | HV | 1200 | 11 | 08 | 167.0 | 62 |
-| 2026-04-26 | ST | 1200 | 7 | 12 | 264.0 | 64 |
-| 2026-03-29 | ST | 1200 | 10 | 13 | 73.0 | 64 |
-
-**2. SAINT OF THE SEA**
-
-Draw: 4; Jockey: R Kingscote; Rating: 59; Weight: 134
-
-Historical form: 4 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1650 | 5 | 09 | 50.0 | 61 |
-| 2026-11-29 | ST | 1400 | 5 | 11 | 115.0 | 63 |
-| 2026-11-18 | HV | 1200 | 12 | 11 | 113.0 | 65 |
-| 2026-10-25 | ST | 1400 | 10 | 12 | 61.0 | 65 |
-
-**3. A AMERIC TE SPECSO**
-
-Draw: 5; Jockey: R Ryan; Rating: 58; Weight: 133
-
-Historical form: 31 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1650 | 7 | 08 | 11.0 | 60 |
-| 2026-11-18 | HV | 1650 | 4 | 05 | 22.0 | 62 |
-| 2026-11-11 | HV | 1200 | 9 | 10 | 28.0 | 64 |
-| 2026-07-15 | HV | 1650 | 12 | 06 | 7.5 | 67 |
-| 2026-06-10 | HV | 1800 | 6 | 10 | 17.0 | 69 |
-| 2026-05-27 | HV | 1650 | 5 | 05 | 28.0 | 71 |
-| 2026-05-20 | HV | 1200 | 9 | 07 | 24.0 | 73 |
-| 2026-03-04 | HV | 1650 | 6 | 10 | 28.0 | 75 |
-
-**4. FLYING BOOM**
-
-Draw: 12; Jockey: D B McMonagle; Rating: 57; Weight: 132
-
-Historical form: 16 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1650 | 12 | 01 | 5.1 | 51 |
-| 2026-11-11 | HV | 1650 | 12 | 02 | 4.4 | 51 |
-| 2026-11-01 | HV | 1650 | 8 | 06 | 3.7 | 51 |
-| 2026-10-11 | ST | 1600 | 12 | 02 | 14.0 | 50 |
-| 2026-09-13 | ST | 1600 | 8 | 03 | 22.0 | 50 |
-| 2026-07-01 | ST | 1600 | 11 | 04 | 22.0 | 50 |
-| 2026-06-07 | ST | 1600 | 1 | 05 | 10.0 | 51 |
-| 2026-05-03 | ST | 1800 | 7 | 11 | 25.0 | 52 |
-
-**5. SPICE BAG**
-
-Draw: 1; Jockey: J Orman; Rating: 55; Weight: 130
-
-Historical form: 4 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1400 | 9 | 08 | 68.0 | 57 |
-| 2026-11-14 | ST | 1200 | 5 | 08 | 27.0 | 57 |
-| 2026-05-31 | ST | 1200 | 9 | 06 | 9.4 |  |
-| 2026-05-09 | ST | 1000 | 4 | 01 | 49.0 |  |
-
-**6. WIN METHOD**
-
-Draw: 3; Jockey: Z Purton; Rating: 58; Weight: 133
+Draw: not declared; Jockey: not declared; Rating: 22; Weight: 117
 
 Historical profile: **missing**
 
-**7. M M HARMONY**
+**–. QUICK MONEY**
 
-Draw: 2; Jockey: M L Yeung; Rating: 52; Weight: 127
-
-Historical form: 1 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1400 | 7 | 12 | 101.0 | 52 |
-
-**8. LUCK IS BACK**
-
-Draw: 7; Jockey: A Badel; Rating: 51; Weight: 126
-
-Historical form: 28 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1650 | 1 | 04 | 5.5 | 51 |
-| 2026-11-25 | HV | 1650 | 7 | 02 | 7.0 | 50 |
-| 2026-11-01 | HV | 1650 | 10 | 02 | 3.3 | 49 |
-| 2026-10-21 | HV | 1650 | 2 | 02 | 2.6 | 47 |
-| 2026-10-07 | HV | 1650 | 11 | 04 | 5.4 | 47 |
-| 2026-09-23 | HV | 1650 | 12 | 05 | 5.1 | 47 |
-| 2026-09-13 | ST | 1600 | 7 | 01 | 32.0 | 40 |
-| 2026-07-15 | HV | 1200 | 6 | 05 | 10.0 | 46 |
-
-**9. GAZELEY**
-
-Draw: 6; Jockey: C Y Ho; Rating: 50; Weight: 125
-
-Historical form: 14 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-18 | HV | 1650 | 5 | 01 | 3.6 | 44 |
-| 2026-11-04 | HV | 1650 | 12 | 06 | 6.9 | 44 |
-| 2026-10-14 | HV | 1650 | 10 | 02 | 7.1 | 43 |
-| 2026-09-23 | HV | 1650 | 10 | 02 | 13.0 | 41 |
-| 2026-07-15 | HV | 1650 | 11 | 06 | 57.0 | 44 |
-| 2026-06-24 | HV | 1650 | 7 | 10 | 62.0 | 47 |
-| 2026-06-03 | HV | 1650 | 9 | 10 | 85.0 | 49 |
-| 2026-05-13 | HV | 1650 | 12 | 11 | 71.0 | 52 |
-
-**10. DOUBLE BINGO**
-
-Draw: 8; Jockey: H Y Yuen; Rating: 44; Weight: 119
-
-Historical form: 26 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-10-04 | ST | 1650 | 3 | 01 | 11.0 | 38 |
-| 2026-09-27 | ST | 1400 | 12 | 10 | 10.0 | 38 |
-| 2026-09-13 | ST | 1400 | 14 | 05 | 14.0 | 38 |
-| 2026-07-12 | ST | 1400 | 6 | 01 | 2.8 | 33 |
-| 2026-06-21 | ST | 1400 | 10 | 02 | 4.0 | 32 |
-| 2026-06-07 | ST | 1400 | 4 | 03 | 6.6 | 32 |
-| 2026-05-17 | ST | 1200 | 5 | 02 | 14.0 | 32 |
-| 2026-05-13 | HV | 1650 | 9 | 09 | 7.7 | 32 |
-
-**11. SPICY BONUS**
-
-Draw: 10; Jockey: M F Poon; Rating: 43; Weight: 118
-
-Historical form: 5 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1400 | 6 | 06 | 57.0 | 45 |
-| 2026-11-18 | HV | 1200 | 6 | 07 | 13.0 | 47 |
-| 2026-10-21 | HV | 1200 | 4 | 08 | 20.0 | 49 |
-| 2026-06-13 | ST | 1400 | 9 | 13 | 69.0 | 52 |
-| 2026-02-01 | ST | 1000 | 9 | 12 | 114.0 | 52 |
-
-**12. PERFECT TRIUMPH**
-
-Draw: 11; Jockey: H Doyle; Rating: 42; Weight: 117
-
-Historical form: 8 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1200 | 11 | 12 | 28.0 | 44 |
-| 2026-10-14 | HV | 1200 | 11 | 08 | 23.0 | 46 |
-| 2026-07-15 | HV | 1200 | 10 | 03 | 33.0 | 45 |
-| 2026-06-21 | ST | 1000 | 9 | 13 | 34.0 | 47 |
-| 2026-05-06 | ST | 1200 | 8 | 10 | 26.0 | 49 |
-| 2026-04-19 | ST | 1000 | 11 | 13 | 9.9 | 51 |
-| 2026-03-29 | ST | 1000 | 14 | 04 | 95.0 | 52 |
-| 2026-03-15 | ST | 1200 | 7 | 11 | 10.0 | 52 |
-
-### Race 5
-
-**1. JEDI SPURS**
-
-Draw: 8; Jockey: B Avdulla; Rating: 60; Weight: 135
-
-Historical form: 5 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1000 | 3 | 03 | 3.0 | 60 |
-| 2026-10-25 | ST | 1200 | 5 | 08 | 2.0 | 60 |
-| 2026-10-01 | ST | 1000 | 6 | 02 | 2.0 | 60 |
-| 2026-07-04 | ST | 1200 | 1 | 02 | 1.1 |  |
-| 2026-06-13 | ST | 1000 | 6 | 01 | 1.6 |  |
-
-**2. COUNTRY PRIDE**
-
-Draw: 4; Jockey: A Atzeni; Rating: 58; Weight: 133
-
-Historical form: 8 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1000 | 5 | 01 | 4.3 | 52 |
-| 2026-11-18 | HV | 1000 | 8 | 02 | 5.3 | 50 |
-| 2026-11-11 | HV | 1200 | 2 | 02 | 5.9 | 50 |
-| 2026-11-01 | HV | 1200 | 11 | 05 | 10.0 | 51 |
-| 2026-10-14 | HV | 1200 | 9 | 03 | 9.1 | 51 |
-| 2026-09-23 | HV | 1200 | 10 | 03 | 12.0 | 51 |
-| 2026-05-27 | HV | 1200 | 10 | 12 | 7.3 | 52 |
-| 2026-05-17 | ST | 1000 | 14 | 03 | 7.4 | 52 |
-
-**3. SUPER SIXTY**
-
-Draw: 10; Jockey: D B McMonagle; Rating: 55; Weight: 130
-
-Historical form: 22 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1000 | 12 | 04 | 33.0 | 55 |
-| 2026-11-18 | HV | 1200 | 5 | 05 | 12.0 | 55 |
-| 2026-11-01 | HV | 1000 | 12 | 10 | 12.0 | 55 |
-| 2026-10-21 | HV | 1000 | 3 | 01 | 9.6 | 48 |
-| 2026-05-20 | HV | 1000 | 6 | 09 | 22.0 | 52 |
-| 2026-04-06 | ST | 1000 | 10 | 12 | 36.0 | 54 |
-| 2026-01-28 | HV | 1000 | 1 | 08 | 4.0 | 56 |
-| 2025-12-10 | HV | 1000 | 11 | 05 | 4.5 | 57 |
-
-**4. CALA DEI MORI**
-
-Draw: 5; Jockey: E C W Wong; Rating: 54; Weight: 129
-
-Historical form: 7 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-22 | ST | 1000 | 12 | 10 | 36.0 | 57 |
-| 2026-11-14 | ST | 1000 | 4 | 14 | 78.0 | 60 |
-| 2026-11-01 | HV | 1000 | 1 | 12 | 32.0 | 63 |
-| 2026-10-11 | ST | 1200 | 8 | 07 | 27.0 | 65 |
-| 2026-09-06 | ST | 1200 | 3 | 11 | 63.0 | 67 |
-| 2026-07-01 | ST | 1000 | 1 | 11 | 46.0 | 70 |
-| 2026-05-31 | ST | 1200 | 7 | 13 | 24.0 | 70 |
-
-**5. SPARKLING FELLOW**
-
-Draw: 9; Jockey: Z Purton; Rating: 54; Weight: 129
-
-Historical form: 18 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1200 | 5 | 03 | 4.5 | 55 |
-| 2026-11-08 | ST | 1200 | 7 | 03 | 9.5 | 55 |
-| 2026-10-19 | ST | 1000 | 12 | 10 | 9.5 | 56 |
-| 2026-06-07 | ST | 1000 | 11 | 11 | 11.0 | 60 |
-| 2026-05-09 | ST | 1000 | 5 | 03 | 21.0 | 60 |
-| 2026-04-22 | HV | 1000 | 6 | 08 | 28.0 | 62 |
-| 2026-02-14 | ST | 1000 | 8 | 10 | 6.5 | 62 |
-| 2026-01-25 | ST | 1000 | 6 | 02 | 6.7 | 60 |
-
-**6. BEAUTY THUNDER**
-
-Draw: 1; Jockey: A Badel; Rating: 51; Weight: 126
-
-Historical form: 25 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 9 | 10 | 26.0 | 53 |
-| 2026-11-25 | HV | 1200 | 6 | 08 | 14.0 | 55 |
-| 2026-07-15 | HV | 1200 | 10 | 09 | 12.0 | 56 |
-| 2026-07-01 | ST | 1000 | 7 | 02 | 22.0 | 54 |
-| 2026-06-10 | HV | 1000 | 6 | 05 | 11.0 | 55 |
-| 2026-05-20 | HV | 1000 | 9 | 04 | 28.0 | 55 |
-| 2026-05-09 | ST | 1000 | 7 | 13 | 19.0 | 56 |
-| 2026-04-08 | HV | 1000 | 11 | 04 | 13.0 | 56 |
-
-**7. COPPER CORE**
-
-Draw: 6; Jockey: J Orman; Rating: 50; Weight: 125
-
-Historical form: 9 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-18 | HV | 1000 | 5 | 05 | 27.0 | 52 |
-| 2026-10-21 | HV | 1000 | 1 | 07 | 24.0 | 54 |
-| 2026-10-07 | HV | 1000 | 8 | 09 | 118.0 | 55 |
-| 2026-09-23 | HV | 1000 | 4 | 08 | 96.0 | 57 |
-| 2026-07-08 | HV | 1000 | 11 | 11 | 157.0 | 61 |
-| 2026-06-24 | HV | 1000 | 2 | 10 | 119.0 | 63 |
-| 2026-05-27 | HV | 1000 | 4 | 10 | 95.0 | 65 |
-| 2026-04-22 | HV | 1000 | 1 | 11 | 20.0 | 65 |
-
-**8. LOOKING BRIGHT**
-
-Draw: 7; Jockey: M Guyon; Rating: 50; Weight: 125
-
-Historical form: 16 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1000 | 11 | 02 | 10.0 | 50 |
-| 2026-11-18 | HV | 1000 | 11 | 03 | 10.0 | 50 |
-| 2026-11-01 | HV | 1000 | 6 | 09 | 5.1 | 52 |
-| 2026-10-14 | HV | 1200 | 10 | 09 | 9.4 | 54 |
-| 2026-09-23 | HV | 1200 | 8 | 08 | 8.9 | 56 |
-| 2026-09-13 | ST | 1000 | 12 | 10 | 3.9 | 56 |
-| 2026-07-08 | HV | 1200 | 7 | 02 | 13.0 | 58 |
-| 2026-05-31 | ST | 1000 | 6 | 05 | 5.8 | 60 |
-
-**9. SMART HIGH**
-
-Draw: 12; Jockey: K Teetan; Rating: 49; Weight: 124
-
-Historical form: 2 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-07-08 | HV | 1000 | 11 | 08 | 102.0 | 52 |
-| 2026-06-21 | ST | 1000 | 12 | 14 | 44.0 | 52 |
-
-**10. FORTUNE GOLDSADDLE**
-
-Draw: 2; Jockey: M Chadwick; Rating: 48; Weight: 123
-
-Historical form: 3 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-03-18 | HV | 1200 |  | WV |  | 50 |
-| 2026-02-22 | ST | 1200 | 1 | 12 | 126.0 | 52 |
-| 2026-02-01 | ST | 1000 | 3 | 14 | 116.0 | 52 |
-
-**11. MAPOGO**
-
-Draw: 3; Jockey: H Doyle; Rating: 43; Weight: 118
-
-Historical form: 11 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1000 | 5 | 01 | 2.9 | 36 |
-| 2026-11-18 | HV | 1000 | 1 | 06 | 2.9 | 38 |
-| 2026-11-04 | HV | 1000 | 8 | 05 | 3.7 | 38 |
-| 2026-10-21 | HV | 1000 | 4 | 05 | 3.3 | 40 |
-| 2026-10-07 | HV | 1000 | 12 | 08 | 7.6 | 42 |
-| 2026-09-23 | HV | 1000 | 1 | 04 | 8.4 | 42 |
-| 2026-07-08 | HV | 1000 | 10 | 05 | 10.0 | 46 |
-| 2026-06-10 | HV | 1000 | 4 | 11 | 5.4 | 48 |
-
-**12. GIANT SPIRIT**
-
-Draw: 11; Jockey: M L Yeung; Rating: 42; Weight: 117
-
-Historical form: 12 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1200 | 9 | 03 | 46.0 | 43 |
-| 2026-10-11 | ST | 1200 | 7 | 10 | 25.0 | 46 |
-| 2026-09-27 | ST | 1000 | 9 | 09 | 41.0 | 48 |
-| 2026-09-09 | HV | 1000 | 4 | 10 | 63.0 | 50 |
-| 2026-07-08 | HV | 1000 | 1 | 09 | 34.0 | 55 |
-| 2026-05-31 | ST | 1000 | 3 | 11 | 76.0 | 58 |
-| 2026-05-20 | HV | 1000 | 2 | 11 | 25.0 | 60 |
-| 2026-05-06 | ST | 1200 | 12 | 07 | 45.0 | 62 |
-
-### Race 6
-
-**1. KING LOTUS**
-
-Draw: 7; Jockey: R Ryan; Rating: 58; Weight: 135
-
-Historical form: 18 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 3 | 07 | 6.4 | 60 |
-| 2026-11-18 | HV | 1200 | 1 | 03 | 3.4 | 60 |
-| 2026-11-01 | HV | 1200 | 6 | 09 | 10.0 | 62 |
-| 2026-09-23 | HV | 1200 | 9 | 05 | 19.0 | 63 |
-| 2026-06-24 | HV | 1200 | 8 | 07 | 18.0 | 66 |
-| 2026-05-27 | HV | 1200 | 8 | 05 | 21.0 | 66 |
-| 2026-04-15 | HV | 1650 | 4 | 09 | 24.0 | 68 |
-| 2026-03-25 | HV | 1650 | 1 | 07 | 12.0 | 70 |
-
-**2. FALCON HUNTER**
-
-Draw: 1; Jockey: H Y Yuen; Rating: 55; Weight: 132
-
-Historical form: 14 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1200 | 9 | 02 | 3.0 | 53 |
-| 2026-11-18 | HV | 1200 | 10 | 01 | 3.0 | 47 |
-| 2026-11-01 | HV | 1200 | 1 | 01 | 1.3 | 40 |
-| 2026-10-21 | HV | 1200 | 8 | 02 | 4.7 | 38 |
-| 2026-10-01 | ST | 1200 | 2 | 02 | 10.0 | 38 |
-| 2026-06-27 | ST | 1200 | 13 | 09 | 80.0 | 42 |
-| 2026-05-20 | HV | 1200 | 2 | 12 | 15.0 | 44 |
-| 2026-04-08 | HV | 1200 | 8 | 10 | 37.0 | 46 |
-
-**3. WORLD HERO**
-
-Draw: 9; Jockey: D B McMonagle; Rating: 55; Weight: 132
-
-Historical form: 30 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 10 | 02 | 18.0 | 55 |
-| 2026-11-25 | HV | 1200 | 11 | 05 | 10.0 | 56 |
-| 2026-11-01 | HV | 1200 | 8 | 04 | 8.5 | 56 |
-| 2026-10-07 | HV | 1200 | 3 | 02 | 8.3 | 54 |
-| 2026-09-13 | ST | 1200 | 11 | 06 | 22.0 | 55 |
-| 2026-06-24 | HV | 1200 | 11 | 12 | 23.0 | 55 |
-| 2026-05-27 | HV | 1200 | 5 | 06 | 5.1 | 55 |
-| 2026-05-13 | HV | 1200 | 12 | 03 | 9.9 | 55 |
-
-**4. ENDURANCE EXPRESS**
-
-Draw: 11; Jockey: M Guyon; Rating: 54; Weight: 131
-
-Historical form: 7 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 6 | 05 | 15.0 | 56 |
-| 2026-10-28 | ST | 1200 | 7 | 09 | 11.0 | 58 |
-| 2026-10-11 | ST | 1200 | 4 | 11 | 22.0 | 60 |
-| 2026-09-27 | ST | 1200 | 7 | 05 | 57.0 | 62 |
-| 2026-07-15 | HV | 1200 | 4 | 12 | 11.0 | 64 |
-| 2026-06-24 | HV | 1200 | 3 | 08 | 5.9 | 65 |
-| 2026-05-24 | ST | 1200 | 9 | 04 | 10.0 | 65 |
-
-**5. TACTICAL ACE**
-
-Draw: 3; Jockey: M F Poon; Rating: 54; Weight: 131
-
-Historical form: 9 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1200 | 4 | 03 | 6.1 | 54 |
-| 2026-11-04 | HV | 1200 | 3 | 04 | 75.0 | 54 |
-| 2026-10-11 | ST | 1200 | 2 | 08 | 45.0 | 56 |
-| 2026-09-23 | HV | 1200 | 9 | 09 | 41.0 | 58 |
-| 2026-07-01 | ST | 1200 | 4 | 08 | 165.0 | 61 |
-| 2026-06-03 | HV | 1200 | 10 | 12 | 93.0 | 63 |
-| 2026-04-29 | HV | 1200 | 10 | 12 | 52.0 | 65 |
-| 2026-04-06 | ST | 1000 | 3 | 07 | 49.0 | 67 |
-
-**6. GRAND NOVA**
-
-Draw: 5; Jockey: B Avdulla; Rating: 53; Weight: 130
-
-Historical form: 27 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 11 | 03 | 74.0 | 54 |
-| 2026-11-25 | HV | 1200 | 8 | 08 | 25.0 | 56 |
-| 2026-11-01 | HV | 1000 | 4 | 07 | 30.0 | 58 |
-| 2026-10-21 | HV | 1000 | 8 | 06 | 16.0 | 59 |
-| 2026-10-07 | HV | 1000 | 1 | 07 | 18.0 | 59 |
-| 2026-07-08 | HV | 1000 | 6 | 04 | 6.2 | 59 |
-| 2026-06-10 | HV | 1000 | 2 | 01 | 8.1 | 53 |
-| 2026-05-31 | ST | 1000 | 12 | 07 | 8.9 | 53 |
-
-**7. FASTEST ONE**
-
-Draw: 8; Jockey: K C Leung; Rating: 52; Weight: 129
+Draw: not declared; Jockey: not declared; Rating: 19; Weight: 114
 
 Historical profile: **missing**
 
-**8. FORZA LEADER**
+**–. THOUSAND CUPS**
 
-Draw: 2; Jockey: A Badel; Rating: 52; Weight: 129
-
-Historical form: 19 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 10 | 01 | 6.1 | 45 |
-| 2026-11-25 | HV | 1200 | 5 | 01 | 3.2 | 40 |
-| 2026-10-21 | HV | 1200 | 2 | 03 | 7.5 | 41 |
-| 2026-10-04 | ST | 1400 | 12 | 12 | 27.0 | 43 |
-| 2026-09-16 | HV | 1200 | 7 | 04 | 7.7 | 43 |
-| 2026-09-09 | HV | 1200 | 4 | 03 | 9.4 | 43 |
-| 2026-07-15 | HV | 1200 | 11 | 02 | 15.0 | 43 |
-| 2026-06-24 | HV | 1200 | 5 | 06 | 12.0 | 45 |
-
-**9. LUCKY MAN**
-
-Draw: 10; Jockey: H Bentley; Rating: 46; Weight: 123
-
-Historical form: 26 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1400 | 11 | 10 | 27.0 | 48 |
-| 2026-11-08 | ST | 1400 | 4 | 04 | 44.0 | 50 |
-| 2026-09-27 | ST | 1400 | 7 | 08 | 9.9 | 51 |
-| 2026-07-12 | ST | 1400 | 1 | 10 | 10.0 | 51 |
-| 2026-05-31 | ST | 1400 | 3 | 11 | 7.9 | 51 |
-| 2026-05-09 | ST | 1400 | 3 | 02 | 5.1 | 50 |
-| 2026-04-06 | ST | 1400 | 1 | 01 | 14.0 | 43 |
-| 2026-02-11 | HV | 1200 | 4 | 08 | 7.1 | 45 |
-
-**10. BULLISH NOVA**
-
-Draw: 4; Jockey: H Doyle; Rating: 43; Weight: 120
-
-Historical form: 7 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 9 | 06 | 23.0 | 45 |
-| 2026-11-18 | HV | 1200 | 8 | 08 | 33.0 | 47 |
-| 2026-11-01 | HV | 1200 | 1 | 11 | 8.4 | 49 |
-| 2026-10-07 | HV | 1650 | 10 | 10 | 10.0 | 51 |
-| 2026-07-01 | ST | 1200 | 11 | 10 | 11.0 | 52 |
-| 2026-06-10 | HV | 1200 | 8 | 04 | 10.0 | 52 |
-| 2026-05-27 | HV | 1200 | 7 | 03 | 15.0 | 52 |
-
-**11. NEXT FORTUNE**
-
-Draw: 12; Jockey: C Y Ho; Rating: 42; Weight: 119
-
-Historical form: 9 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1200 | 5 | 06 | 7.6 | 42 |
-| 2026-12-02 | HV | 1200 | 9 | 04 | 19.0 | 44 |
-| 2026-10-04 | ST | 1400 | 14 | 13 | 16.0 | 46 |
-| 2026-09-06 | ST | 1200 | 2 | 08 | 8.0 | 48 |
-| 2026-07-04 | ST | 1200 | 9 | 05 | 8.9 | 49 |
-| 2026-06-07 | ST | 1200 | 2 | 02 | 20.0 | 48 |
-| 2026-05-17 | ST | 1400 | 11 | 10 | 102.0 | 50 |
-| 2026-04-15 | HV | 1200 | 8 | 09 | 40.0 | 52 |
-
-**12. KING OBERON**
-
-Draw: 6; Jockey: A Atzeni; Rating: 41; Weight: 118
-
-Historical form: 29 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1200 | 4 | 05 | 28.0 | 43 |
-| 2026-11-01 | HV | 1200 | 3 | 06 | 7.4 | 45 |
-| 2026-10-07 | HV | 1200 | 9 | 04 | 21.0 | 47 |
-| 2026-09-09 | HV | 1200 | 3 | 06 | 20.0 | 49 |
-| 2026-07-08 | HV | 1200 | 6 | 05 | 8.9 | 51 |
-| 2026-06-10 | HV | 1200 | 9 | 03 | 8.0 | 51 |
-| 2026-05-13 | HV | 1200 | 10 | 07 | 27.0 | 53 |
-| 2026-04-22 | HV | 1200 | 6 | 05 | 61.0 | 55 |
-
-### Race 7
-
-**1. FORTUNATE SON**
-
-Draw: 1; Jockey: C Y Ho; Rating: 79; Weight: 134
-
-Historical form: 32 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1800 | 2 | 09 | 30.0 | 80 |
-| 2026-11-11 | HV | 1650 | 2 | 08 | 5.6 | 80 |
-| 2026-10-14 | HV | 1800 | 4 | 06 | 6.2 | 80 |
-| 2026-09-23 | HV | 1800 | 8 | 01 | 11.0 | 71 |
-| 2026-09-09 | HV | 1650 | 3 | 01 | 9.4 | 65 |
-| 2026-07-08 | HV | 1800 | 2 | 10 | 8.8 | 65 |
-| 2026-06-10 | HV | 1800 | 4 | 02 | 11.0 | 63 |
-| 2026-05-13 | HV | 1650 | 5 | 04 | 11.0 | 65 |
-
-**2. CHINA WIN**
-
-Draw: 10; Jockey: B Avdulla; Rating: 74; Weight: 129
-
-Historical form: 18 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1800 | 6 | 04 | 12.0 | 74 |
-| 2026-11-11 | HV | 1800 | 3 | 07 | 5.4 | 74 |
-| 2026-10-14 | HV | 1800 | 3 | 01 | 3.4 | 69 |
-| 2026-09-23 | HV | 1800 | 11 | 04 | 12.0 | 70 |
-| 2026-09-09 | HV | 1650 | 4 | 03 | 8.7 | 70 |
-| 2026-05-13 | HV | 1800 |  | WV |  | 70 |
-| 2026-04-22 | HV | 1800 | 2 | 05 | 7.7 | 70 |
-| 2026-03-29 | ST | 1600 | 1 | 03 | 6.5 | 70 |
-
-**3. WINDLORD**
-
-Draw: 4; Jockey: D B McMonagle; Rating: 74; Weight: 129
-
-Historical form: 15 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1650 | 4 | 02 | 6.4 | 72 |
-| 2026-11-18 | HV | 1650 | 9 | 01 | 2.5 | 65 |
-| 2026-10-21 | HV | 1650 |  | WX |  | 67 |
-| 2026-10-19 | ST | 1600 | 13 | 10 | 28.0 | 67 |
-| 2026-09-23 | HV | 1800 | 10 | 05 | 3.1 | 67 |
-| 2026-09-09 | HV | 1650 | 12 | 02 | 12.0 | 66 |
-| 2026-06-27 | ST | 1400 | 8 | 09 | 69.0 | 70 |
-| 2026-05-31 | ST | 1400 | 9 | 13 | 48.0 | 72 |
-
-**4. WITHOUT COMPARE**
-
-Draw: 5; Jockey: R Ryan; Rating: 80; Weight: 135
+Draw: not declared; Jockey: not declared; Rating: 17; Weight: 112
 
 Historical profile: **missing**
 
-**5. FLOW WATER FLOW**
+Historical-form coverage: 56/142
 
-Draw: 6; Jockey: A Atzeni; Rating: 67; Weight: 122
+## Important
 
-Historical form: 11 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1650 | 8 | 05 | 6.4 | 69 |
-| 2026-11-25 | HV | 1650 | 1 | 04 | 2.6 | 70 |
-| 2026-11-04 | HV | 1650 | 9 | 03 | 4.4 | 69 |
-| 2026-10-04 | ST | 1800 | 7 | 06 | 2.4 | 70 |
-| 2026-09-13 | ST | 1400 | 4 | 04 | 9.9 | 70 |
-| 2026-07-01 | ST | 1600 | 6 | 05 | 5.8 | 70 |
-| 2026-02-08 | ST | 1800 | 5 | 01 | 4.5 | 63 |
-| 2026-01-18 | ST | 1600 | 9 | 01 | 5.2 | 57 |
-
-**6. FORZA TORO**
-
-Draw: 8; Jockey: E C W Wong; Rating: 66; Weight: 121
-
-Historical form: 14 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-10-21 | HV | 1650 | 6 | 06 | 8.5 | 66 |
-| 2026-09-27 | ST | 1400 | 12 | 09 | 17.0 | 66 |
-| 2026-07-08 | HV | 1650 | 1 | 01 | 3.0 | 58 |
-| 2026-05-17 | ST | 1400 | 8 | 05 | 3.3 | 58 |
-| 2026-04-12 | ST | 1400 | 10 | 02 | 6.3 | 56 |
-| 2026-03-22 | ST | 1600 | 9 | 06 | 3.6 | 58 |
-| 2026-02-19 | ST | 1600 |  | WV |  | 58 |
-| 2026-02-04 | HV | 1650 | 1 | 03 | 2.5 | 58 |
-
-**7. MONEY GAMES**
-
-Draw: 7; Jockey: Z Purton; Rating: 66; Weight: 121
-
-Historical form: 5 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1800 | 8 | 02 | 3.5 | 65 |
-| 2026-11-25 | HV | 1650 | 7 | 02 | 6.5 | 65 |
-| 2026-11-04 | HV | 1650 | 6 | 02 | 11.0 | 64 |
-| 2026-10-01 | ST | 1400 | 9 | 10 | 13.0 | 66 |
-| 2026-09-13 | ST | 1400 | 13 | 06 | 20.0 | 66 |
-
-**8. PRECISION TIME**
-
-Draw: 9; Jockey: M Chadwick; Rating: 66; Weight: 121
-
-Historical form: 4 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1650 | 2 | 05 | 9.2 | 68 |
-| 2026-11-25 | HV | 1650 | 9 | 03 | 60.0 | 68 |
-| 2026-11-08 | ST | 1400 | 8 | 13 | 95.0 | 70 |
-| 2026-10-19 | ST | 1200 | 8 | 07 | 37.0 | 70 |
-
-**9. MIGHTY STEED**
-
-Draw: 11; Jockey: Y L Chung; Rating: 65; Weight: 120
-
-Historical form: 27 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1600 | 8 | 08 | 16.0 | 65 |
-| 2026-10-28 | ST | 1650 | 8 | 06 | 13.0 | 65 |
-| 2026-09-09 | HV | 1650 | 4 | 01 | 4.9 | 60 |
-| 2026-07-12 | ST | 1600 | 3 | 07 | 27.0 | 60 |
-| 2026-06-24 | HV | 1650 | 12 | 02 | 6.3 | 60 |
-| 2026-05-13 | HV | 1650 | 9 | 12 | 5.6 | 60 |
-| 2026-04-29 | HV | 1650 | 12 | 02 | 9.4 | 59 |
-| 2026-04-08 | HV | 1650 | 8 | 02 | 3.9 | 58 |
-
-**10. VIOLET STAR**
-
-Draw: 12; Jockey: M Guyon; Rating: 65; Weight: 120
-
-Historical form: 13 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1650 | 12 | 04 | 9.4 | 66 |
-| 2026-11-11 | HV | 1800 | 10 | 05 | 5.5 | 67 |
-| 2026-10-14 | HV | 1800 | 2 | 03 | 6.4 | 67 |
-| 2026-09-27 | ST | 1600 | 8 | 12 | 34.0 | 68 |
-| 2026-09-09 | HV | 1650 | 1 | 04 | 4.8 | 68 |
-| 2026-06-24 | HV | 1650 | 12 | 05 | 8.0 | 68 |
-| 2026-05-20 | HV | 1650 | 4 | 01 | 4.4 | 62 |
-| 2026-04-22 | HV | 1800 | 5 | 10 | 15.0 | 64 |
-
-**11. SILENT FORGE**
-
-Draw: 2; Jockey: M F Poon; Rating: 63; Weight: 118
-
-Historical form: 2 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-13 | ST | 1400 | 3 | 10 | 24.0 | 65 |
-| 2026-11-22 | ST | 1200 | 14 | 10 | 28.0 | 65 |
-
-**12. SUNDAY'S SERENADE**
-
-Draw: 3; Jockey: A Badel; Rating: 62; Weight: 117
-
-Historical form: 25 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1650 |  | WV |  | 62 |
-| 2026-10-07 | HV | 1650 | 9 | 01 | 4.9 | 55 |
-| 2026-09-09 | HV | 1650 | 8 | 02 | 6.4 | 55 |
-| 2026-07-04 | ST | 1400 | 5 | 02 | 15.0 | 57 |
-| 2026-06-13 | ST | 1400 | 11 | 08 | 40.0 | 58 |
-| 2026-01-01 | ST | 1400 | 10 | 03 | 11.0 | 57 |
-| 2025-12-10 | HV | 1650 | 6 | 02 | 10.0 | 56 |
-| 2025-11-19 | HV | 1650 | 4 | 09 | 11.0 | 56 |
-
-### Race 8
-
-**1. SIGHT HERMOSO**
-
-Draw: 3; Jockey: D B McMonagle; Rating: 79; Weight: 135
-
-Historical form: 15 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1000 | 4 | 06 | 10.0 | 81 |
-| 2026-11-14 | ST | 1200 | 3 | 07 | 17.0 | 82 |
-| 2026-11-01 | HV | 1200 | 8 | 04 | 14.0 | 82 |
-| 2026-10-21 | HV | 1000 | 5 | 05 | 31.0 | 82 |
-| 2026-05-20 | HV | 1200 | 4 | 12 | 7.1 | 82 |
-| 2026-04-08 | HV | 1200 | 5 | 01 | 3.4 | 75 |
-| 2026-03-11 | HV | 1200 | 9 | 01 | 9.9 | 68 |
-| 2026-03-01 | ST | 1200 | 7 | 03 | 5.4 | 69 |
-
-**2. MOTOR**
-
-Draw: 9; Jockey: K Teetan; Rating: 75; Weight: 131
-
-Historical profile: **missing**
-
-**3. MY DAY MY WAY**
-
-Draw: 7; Jockey: R Ryan; Rating: 74; Weight: 130
-
-Historical form: 15 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-18 | HV | 1650 | 6 | 07 | 16.0 | 75 |
-| 2026-10-14 | HV | 1200 | 8 | 08 | 29.0 | 75 |
-| 2026-04-22 | HV | 1200 | 11 | 10 | 18.0 | 75 |
-| 2026-03-25 | HV | 1200 | 10 | 01 | 12.0 | 68 |
-| 2026-02-25 | HV | 1200 | 6 | 01 | 30.0 | 62 |
-| 2026-01-28 | HV | 1200 | 2 | 10 | 3.0 | 62 |
-| 2026-01-07 | HV | 1200 | 5 | 02 | 4.8 | 61 |
-| 2025-11-19 | HV | 1200 | 12 | 08 | 19.0 | 61 |
-
-**4. BRIGHT DAY**
-
-Draw: 12; Jockey: K C Leung; Rating: 70; Weight: 126
-
-Historical form: 27 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-10-07 | HV | 1200 | 1 | 01 | 7.2 | 64 |
-| 2026-09-16 | HV | 1200 | 3 | 01 | 4.7 | 58 |
-| 2026-07-08 | HV | 1200 | 7 | 04 | 19.0 | 58 |
-| 2026-06-03 | HV | 1200 | 7 | 07 | 6.5 | 58 |
-| 2026-05-27 | HV | 1200 | 1 | 01 | 2.1 | 51 |
-| 2026-05-09 | ST | 1200 | 6 | 04 | 6.9 | 53 |
-| 2026-04-29 | HV | 1200 | 10 | 05 | 16.0 | 53 |
-| 2026-04-08 | HV | 1200 | 1 | 02 | 5.3 | 52 |
-
-**5. FOUR STARS ALIGN**
-
-Draw: 11; Jockey: Z Purton; Rating: 68; Weight: 124
-
-Historical form: 4 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1200 | 11 | 02 | 2.4 | 66 |
-| 2026-11-04 | HV | 1200 | 2 | 02 | 3.9 | 65 |
-| 2026-10-14 | HV | 1200 | 5 | 03 | 7.6 | 66 |
-| 2026-09-27 | ST | 1200 | 9 | 04 | 11.0 | 66 |
-
-**6. FLASHING FIGHTER**
-
-Draw: 10; Jockey: H Y Yuen; Rating: 67; Weight: 123
-
-Historical form: 6 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1200 | 7 | 05 | 10.0 | 67 |
-| 2026-11-04 | HV | 1200 | 4 | 03 | 5.6 | 67 |
-| 2026-10-14 | HV | 1200 | 4 | 01 | 7.7 | 58 |
-| 2026-06-03 | HV | 1200 | 12 | 08 | 13.0 | 58 |
-| 2026-05-09 | ST | 1200 | 7 | 09 | 2.8 | 58 |
-| 2026-04-12 | ST | 1200 | 2 | 01 | 8.6 | 52 |
-
-**7. HEAVEN'S TALENT**
-
-Draw: 1; Jockey: M L Yeung; Rating: 66; Weight: 122
-
-Historical form: 1 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1200 | 12 | 09 | 56.0 | 66 |
-
-**8. PAPAYA BROSE**
-
-Draw: 4; Jockey: A Atzeni; Rating: 65; Weight: 121
-
-Historical form: 8 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-13 | ST | 1200 | 1 | 05 | 7.6 | 66 |
-| 2026-11-08 | ST | 1400 | 14 | 11 | 15.0 | 66 |
-| 2026-10-01 | ST | 1400 | 3 | 08 | 16.0 | 66 |
-| 2026-07-12 | ST | 1200 |  | WV |  | 66 |
-| 2026-05-31 | ST | 1200 | 4 | 01 | 2.5 | 60 |
-| 2026-05-17 | ST | 1200 | 4 | 04 | 2.7 | 60 |
-| 2026-03-15 | ST | 1400 | 6 | 03 | 2.7 | 60 |
-| 2026-02-19 | ST | 1200 | 8 | 01 | 21.0 | 52 |
-
-**9. SOSORU**
-
-Draw: 8; Jockey: M F Poon; Rating: 64; Weight: 120
-
-Historical profile: **missing**
-
-**10. GALLANT DESIGN**
-
-Draw: 5; Jockey: A Badel; Rating: 63; Weight: 119
-
-Historical form: 11 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 2 | 01 | 2.5 | 56 |
-| 2026-12-02 | HV | 1200 | 4 | 02 | 2.7 | 55 |
-| 2026-11-04 | HV | 1200 | 12 | 05 | 11.0 | 55 |
-| 2026-10-11 | ST | 1200 | 12 | 02 | 1.9 | 54 |
-| 2026-06-27 | ST | 1400 | 14 | 04 | 3.3 | 54 |
-| 2026-05-31 | ST | 1400 | 1 | 02 | 2.2 | 54 |
-| 2026-05-03 | ST | 1400 | 8 | 03 | 3.3 | 54 |
-| 2026-04-12 | ST | 1400 | 9 | 03 | 4.4 | 54 |
-
-**11. GOLDEN CHAMP**
-
-Draw: 2; Jockey: E C W Wong; Rating: 61; Weight: 117
-
-Historical form: 10 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1200 | 4 | 01 | 6.1 | 56 |
-| 2026-11-25 | HV | 1200 | 9 | 06 | 12.0 | 58 |
-| 2026-11-08 | ST | 1400 | 2 | 07 | 8.0 | 60 |
-| 2026-10-14 | HV | 1200 | 4 | 05 | 9.6 | 62 |
-| 2026-06-27 | ST | 1400 | 14 | 06 | 133.0 | 65 |
-| 2026-05-24 | ST | 1400 | 8 | 09 | 147.0 | 67 |
-| 2026-05-09 | ST | 1600 | 7 | 11 | 69.0 | 69 |
-| 2026-04-19 | ST | 1400 | 8 | 11 | 44.0 | 71 |
-
-**12. RUN RUN SMART**
-
-Draw: 6; Jockey: H Doyle; Rating: 61; Weight: 117
-
-Historical form: 27 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-20 | ST | 1200 | 12 | 08 | 23.0 | 63 |
-| 2026-12-06 | ST | 1650 | 12 | 11 | 13.0 | 65 |
-| 2026-11-08 | ST | 1400 | 4 | 08 | 10.0 | 67 |
-| 2026-10-07 | HV | 1650 | 11 | 11 | 35.0 | 68 |
-| 2026-09-13 | ST | 1400 | 5 | 05 | 13.0 | 69 |
-| 2026-06-27 | ST | 1650 | 1 | 05 | 6.0 | 69 |
-| 2026-06-07 | ST | 1400 | 5 | 02 | 6.5 | 69 |
-| 2026-05-17 | ST | 1400 | 9 | 01 | 3.5 | 60 |
-
-### Race 9
-
-**1. CALIFORNIA BLITZ**
-
-Draw: 9; Jockey: H Doyle; Rating: 76; Weight: 135
-
-Historical form: 22 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-25 | HV | 1200 | 4 | 01 | 10.0 | 70 |
-| 2026-11-04 | HV | 1200 | 3 | 01 | 5.2 | 62 |
-| 2026-10-14 | HV | 1200 | 6 | 09 | 17.0 | 64 |
-| 2026-09-23 | HV | 1200 | 11 | 06 | 17.0 | 65 |
-| 2026-07-08 | HV | 1000 | 2 | 05 | 7.2 | 65 |
-| 2026-03-25 | HV | 1200 | 12 | 08 | 23.0 | 65 |
-| 2026-02-25 | HV | 1200 | 12 | 03 | 9.3 | 65 |
-| 2026-02-04 | HV | 1200 | 7 | 02 | 6.0 | 63 |
-
-**2. GIANT BALLON**
-
-Draw: 8; Jockey: J Orman; Rating: 76; Weight: 135
-
-Historical form: 12 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 11 | 06 | 18.0 | 76 |
-| 2026-05-20 | HV | 1200 | 2 | 02 | 3.3 | 76 |
-| 2026-04-29 | HV | 1200 | 6 | 01 | 2.7 | 69 |
-| 2026-03-25 | HV | 1200 | 11 | 01 | 2.6 | 59 |
-| 2026-03-04 | HV | 1200 | 7 | 01 | 2.6 | 50 |
-| 2026-02-22 | ST | 1200 | 3 | 05 | 3.4 | 52 |
-| 2026-02-04 | HV | 1200 | 11 | 03 | 5.2 | 52 |
-| 2026-01-14 | HV | 1200 | 11 | 04 | 11.0 | 52 |
-
-**3. AMAZING KID**
-
-Draw: 5; Jockey: D B McMonagle; Rating: 72; Weight: 131
-
-Historical form: 21 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 10 | 11 | 42.0 | 72 |
-| 2026-11-18 | HV | 1200 | 4 | 01 | 30.0 | 66 |
-| 2026-11-01 | HV | 1000 | 6 | 09 | 67.0 | 68 |
-| 2026-10-07 | HV | 1200 | 10 | 09 | 39.0 | 69 |
-| 2026-06-24 | HV | 1200 | 9 | 10 | 9.6 | 69 |
-| 2026-06-03 | HV | 1200 | 5 | 04 | 6.0 | 69 |
-| 2026-05-13 | HV | 1200 | 10 | 06 | 14.0 | 69 |
-| 2026-04-15 | HV | 1200 | 12 | 08 | 7.9 | 69 |
-
-**4. FRANKFIELD**
-
-Draw: 10; Jockey: R Ryan; Rating: 72; Weight: 131
-
-Historical form: 1 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1200 | 7 | 04 | 29.0 | 72 |
-
-**5. SAVVY BRILLIANT**
-
-Draw: 3; Jockey: A Badel; Rating: 70; Weight: 129
-
-Historical form: 21 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-09 | HV | 1200 | 1 | 12 | 9.1 | 70 |
-| 2026-11-18 | HV | 1200 | 8 | 01 | 6.5 | 63 |
-| 2026-11-01 | HV | 1200 | 8 | 05 | 16.0 | 65 |
-| 2026-10-07 | HV | 1200 | 10 | 07 | 25.0 | 66 |
-| 2026-09-13 | ST | 1200 | 9 | 05 | 26.0 | 68 |
-| 2026-07-04 | ST | 1400 | 10 | 06 | 16.0 | 72 |
-| 2026-05-31 | ST | 1400 | 5 | 08 | 29.0 | 72 |
-| 2026-05-17 | ST | 1200 | 8 | 09 | 14.0 | 73 |
-
-**6. CAUSEWAY KING**
-
-Draw: 11; Jockey: H Y Yuen; Rating: 67; Weight: 126
-
-Historical form: 8 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1200 | 2 | 06 | 30.0 | 68 |
-| 2026-11-14 | ST | 1000 | 7 | 12 | 31.0 | 68 |
-| 2026-10-28 | ST | 1200 | 11 | 10 | 6.2 | 68 |
-| 2026-09-27 | ST | 1200 | 10 | 01 | 5.4 | 60 |
-| 2026-07-12 | ST | 1200 | 2 | 11 | 14.0 | 63 |
-| 2026-05-31 | ST | 1200 | 4 | 04 | 13.0 | 65 |
-| 2026-04-29 | HV | 1200 | 11 | 07 | 37.0 | 67 |
-| 2026-03-25 | HV | 1000 | 11 | 09 | 29.0 | 67 |
-
-**7. GUSTOSISIMO**
-
-Draw: 12; Jockey: Y L Chung; Rating: 67; Weight: 126
-
-Historical form: 31 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1200 | 10 | 08 | 19.0 | 69 |
-| 2026-11-18 | HV | 1200 | 3 | 08 | 11.0 | 71 |
-| 2026-10-07 | HV | 1200 | 12 | 11 | 32.0 | 73 |
-| 2026-09-06 | ST | 1200 | 2 | 10 | 18.0 | 75 |
-| 2026-06-27 | ST | 1200 | 5 | 10 | 8.1 | 79 |
-| 2026-06-07 | ST | 1200 | 1 | 04 | 5.6 | 80 |
-| 2026-05-24 | ST | 1200 | 13 | 03 | 28.0 | 80 |
-| 2026-05-09 | ST | 1200 | 6 | 09 | 67.0 | 82 |
-
-**8. THUNDER KIT**
-
-Draw: 6; Jockey: K Teetan; Rating: 67; Weight: 126
-
-Historical form: 13 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-06 | ST | 1400 | 6 | 03 | 10.0 | 67 |
-| 2026-11-08 | ST | 1400 | 10 | 03 | 35.0 | 67 |
-| 2026-10-07 | HV | 1200 | 8 | 06 | 16.0 | 69 |
-| 2026-09-13 | ST | 1200 | 4 | 08 | 8.9 | 70 |
-| 2026-07-15 | HV | 1200 | 1 | 03 | 5.8 | 70 |
-| 2026-06-27 | ST | 1200 | 11 | 03 | 25.0 | 70 |
-| 2026-06-07 | ST | 1400 | 9 | 11 | 9.7 | 70 |
-| 2026-05-17 | ST | 1200 | 7 | 01 | 5.3 | 64 |
-
-**9. SENSE OF DUTY**
-
-Draw: 2; Jockey: M Chadwick; Rating: 65; Weight: 124
-
-Historical profile: **missing**
-
-**10. DOUBLE MONEY**
-
-Draw: 4; Jockey: H T Mo; Rating: 62; Weight: 121
-
-Historical form: 6 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-02 | HV | 1200 | 11 | 01 | 33.0 | 57 |
-| 2026-11-04 | HV | 1200 | 7 | 05 | 41.0 | 59 |
-| 2026-06-27 | ST | 1200 | 14 | 12 | 177.0 | 63 |
-| 2026-04-22 | HV | 1000 | 8 | 12 | 132.0 | 65 |
-| 2026-03-29 | ST | 1200 | 13 | 11 | 217.0 | 67 |
-| 2026-01-28 | HV | 1200 | 9 | 12 | 62.0 | 67 |
-
-**11. ELEGANT LIFE**
-
-Draw: 7; Jockey: E C W Wong; Rating: 61; Weight: 120
-
-Historical form: 25 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-11-29 | ST | 1400 | 8 | 13 | 44.0 | 61 |
-| 2026-10-14 | HV | 1200 | 7 | 01 | 11.0 | 56 |
-| 2026-09-16 | HV | 1200 | 11 | 07 | 20.0 | 56 |
-| 2026-06-27 | ST | 1200 | 7 | 10 | 10.0 | 56 |
-| 2026-06-10 | HV | 1200 | 3 | 03 | 3.3 | 55 |
-| 2026-05-27 | HV | 1200 | 3 | 01 | 4.1 | 47 |
-| 2026-04-08 | HV | 1000 | 9 | 07 | 2.7 | 47 |
-| 2026-03-22 | ST | 1200 | 8 | 03 | 12.0 | 47 |
-
-**12. DYNAMIC BROSE**
-
-Draw: 1; Jockey: M L Yeung; Rating: 60; Weight: 119
-
-Historical form: 4 past runs; last retrieved 2026-12-29
-
-| Date | Course | Dist. | Draw | Finish | Odds | Rating |
-|---|---|---:|---:|---:|---:|---:|
-| 2026-12-16 | HV | 1000 | 1 | 11 | 50.0 | 62 |
-| 2026-12-02 | HV | 1000 | 10 | 09 | 91.0 | 64 |
-| 2026-11-18 | HV | 1200 | 2 | 12 | 51.0 | 66 |
-| 2026-10-25 | ST | 1000 | 3 | 13 | 71.0 | 66 |
-
-Historical-form coverage: 101/108
+The official field has not yet been verified. Do not make final race-by-race betting selections from nominations.
 
 ## Racing Expert analysis requirements
 
