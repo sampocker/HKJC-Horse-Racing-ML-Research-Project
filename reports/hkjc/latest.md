@@ -1,9 +1,9 @@
 # HKJC upcoming race cards
 
-Checked: 2026-12-30T14:33:03+08:00 (Hong Kong)
+Checked: 2026-12-31T00:08:03+08:00 (Hong Kong)
 Status: **card_available**
 
-Fixture dates in range: 2027-01-01, 2027-01-06
+Fixture dates in range: 2027-01-01, 2027-01-06, 2027-01-10
 
 ## 2027-01-01 — SHA TIN
 
@@ -208,6 +208,7 @@ Races: 11; declared runners: 141; entries cross-check: 100%
 ## Checks and limitations
 
 - 2027-01-06 HV: rejected possible GraphQL fallback (3/141 names match official entries)
+- 2027-01-10: entries not yet published or meeting heading unavailable
 
 Data are provisional and can change with declarations, scratches and cancellations.
 This is race-card collection only; **no historical dossiers, probabilities, picks, or wagers** are generated.

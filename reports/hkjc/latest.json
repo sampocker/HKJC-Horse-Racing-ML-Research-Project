@@ -1,18 +1,19 @@
 {
-  "checked_at_hkt": "2026-12-30T14:33:03+08:00",
-  "window_start": "2026-12-30",
-  "window_end": "2027-01-09",
+  "checked_at_hkt": "2026-12-31T00:08:03+08:00",
+  "window_start": "2026-12-31",
+  "window_end": "2027-01-10",
   "status": "card_available",
   "fixtures": [
     "2027-01-01",
-    "2027-01-06"
+    "2027-01-06",
+    "2027-01-10"
   ],
   "meetings": [
     {
       "date": "2027-01-01",
       "venue": "ST",
       "venue_name": "SHA TIN",
-      "meeting_status": "DECLARED",
+      "meeting_status": "DEFINED",
       "race_count": 11,
       "runner_count": 141,
       "entries_match_count": 141,
@@ -2950,6 +2951,7 @@
     }
   ],
   "notes": [
-    "2027-01-06 HV: rejected possible GraphQL fallback (3/141 names match official entries)"
+    "2027-01-06 HV: rejected possible GraphQL fallback (3/141 names match official entries)",
+    "2027-01-10: entries not yet published or meeting heading unavailable"
   ]
 }

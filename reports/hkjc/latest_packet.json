@@ -1,6 +1,6 @@
 {
   "status": "DECLARED_CARD_VERIFIED",
-  "source_checked_at_hkt": "2026-12-30T14:33:03+08:00",
+  "source_checked_at_hkt": "2026-12-31T00:08:03+08:00",
   "notes": [
     "This packet does not place bets or calculate picks.",
     "Nomination groups are NOT declared race fields; do not make final selections.",
@@ -2430,7 +2430,7 @@
               "historical": {
                 "horse_id": "HK_2025_L112",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L112",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L112",
                   "name": "PACKING FIGHTER",
@@ -2747,7 +2747,7 @@
               "historical": {
                 "horse_id": "HK_2023_J127",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J127",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J127",
                   "name": "SOLEIL FIGHTER",
@@ -3064,7 +3064,7 @@
               "historical": {
                 "horse_id": "HK_2025_L148",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L148",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L148",
                   "name": "CHILL EASY",
@@ -3335,7 +3335,7 @@
               "historical": {
                 "horse_id": "HK_2023_J534",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J534",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J534",
                   "name": "AERIS NOVA",
@@ -3652,7 +3652,7 @@
               "historical": {
                 "horse_id": "HK_2025_L230",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L230",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L230",
                   "name": "BABY SAKURA",
@@ -3900,7 +3900,7 @@
               "historical": {
                 "horse_id": "HK_2023_J260",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J260",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J260",
                   "name": "BEAUTY ALLIANCE",
@@ -4217,7 +4217,7 @@
               "historical": {
                 "horse_id": "HK_2025_L153",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L153",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L153",
                   "name": "MIGHTY MASTS",
@@ -7219,7 +7219,7 @@
               "historical": {
                 "horse_id": "HK_2025_L399",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L399",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L399",
                   "name": "JIN SHENG",
@@ -7352,7 +7352,7 @@
               "historical": {
                 "horse_id": "HK_2025_L204",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L204",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L204",
                   "name": "RAPID PHANTOM",
@@ -7508,7 +7508,7 @@
               "historical": {
                 "horse_id": "HK_2025_L105",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L105",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L105",
                   "name": "ONESHOT",
@@ -15514,7 +15514,7 @@
               "historical": {
                 "horse_id": "HK_2024_K173",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K173",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K173",
                   "name": "CRIMSON FLASH",
@@ -15831,7 +15831,7 @@
               "historical": {
                 "horse_id": "HK_2022_H485",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H485",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2022_H485",
                   "name": "PATCH OF THETA",
@@ -16148,7 +16148,7 @@
               "historical": {
                 "horse_id": "HK_2024_K032",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K032",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K032",
                   "name": "SKY JEWELLERY",
@@ -16442,7 +16442,7 @@
               "historical": {
                 "horse_id": "HK_2022_H303",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H303",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2022_H303",
                   "name": "TOMODACHI KOKOROE",
@@ -16759,7 +16759,7 @@
               "historical": {
                 "horse_id": "HK_2024_K491",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K491",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K491",
                   "name": "BEAUTY BOLT",
@@ -17076,7 +17076,7 @@
               "historical": {
                 "horse_id": "HK_2024_K014",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K014",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K014",
                   "name": "JOHANNES BRAHMS",
@@ -17393,7 +17393,7 @@
               "historical": {
                 "horse_id": "HK_2025_L411",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L411",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L411",
                   "name": "SOLID STATE",
@@ -17549,7 +17549,7 @@
               "historical": {
                 "horse_id": "HK_2024_K400",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K400",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K400",
                   "name": "AEROVOLANIC",
@@ -17871,7 +17871,7 @@
               "historical": {
                 "horse_id": "HK_2026_M135",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M135",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2026_M135",
                   "name": "BURMA STAR",
@@ -17935,7 +17935,7 @@
               "historical": {
                 "horse_id": "HK_2025_L226",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L226",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L226",
                   "name": "ABSOLUTE HEART",
@@ -18114,7 +18114,7 @@
               "historical": {
                 "horse_id": "HK_2024_K201",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K201",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K201",
                   "name": "CIRCUIT GRAND SLAM",
@@ -18375,7 +18375,7 @@
               "historical": {
                 "horse_id": "HK_2025_L099",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L099",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L099",
                   "name": "GOLD PATCH",
@@ -18659,7 +18659,7 @@
               "historical": {
                 "horse_id": "HK_2023_J295",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J295",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J295",
                   "name": "FAST RESPONDER",
@@ -18976,7 +18976,7 @@
               "historical": {
                 "horse_id": "HK_2026_M063",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M063",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2026_M063",
                   "name": "OUR BOLD CHOICE",
@@ -19040,7 +19040,7 @@
               "historical": {
                 "horse_id": "HK_2022_H235",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H235",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2022_H235",
                   "name": "LUCKY PLANET",
@@ -19357,7 +19357,7 @@
               "historical": {
                 "horse_id": "HK_2024_K485",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K485",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K485",
                   "name": "ROBOT LUCKY STAR",
@@ -19651,7 +19651,7 @@
               "historical": {
                 "horse_id": "HK_2025_L549",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L549",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L549",
                   "name": "CIRCUIT CRUSADE",
@@ -19728,7 +19728,7 @@
               "historical": {
                 "horse_id": "HK_2025_L476",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L476",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L476",
                   "name": "FLYING KOKOROE",
@@ -19810,7 +19810,7 @@
               "historical": {
                 "horse_id": "HK_2026_M066",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M066",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2026_M066",
                   "name": "MONOPOLISTIC",
@@ -19874,7 +19874,7 @@
               "historical": {
                 "horse_id": "HK_2025_L171",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L171",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L171",
                   "name": "POWER OF VITAM",
@@ -20168,7 +20168,7 @@
               "historical": {
                 "horse_id": "HK_2026_M109",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M109",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2026_M109",
                   "name": "SACRED COLOR",
@@ -20245,7 +20245,7 @@
               "historical": {
                 "horse_id": "HK_2024_K076",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K076",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K076",
                   "name": "THE BOOM BOX",
@@ -20562,7 +20562,7 @@
               "historical": {
                 "horse_id": "HK_2023_J390",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J390",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J390",
                   "name": "FAMILY JEWEL",
@@ -20879,7 +20879,7 @@
               "historical": {
                 "horse_id": "HK_2025_L179",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L179",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L179",
                   "name": "STORM MIRROR",
@@ -21104,7 +21104,7 @@
               "historical": {
                 "horse_id": "HK_2025_L240",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L240",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L240",
                   "name": "ROMANTIC GLADIATOR",
@@ -21375,7 +21375,7 @@
               "historical": {
                 "horse_id": "HK_2024_K256",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K256",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K256",
                   "name": "PANACEA",
@@ -21600,7 +21600,7 @@
               "historical": {
                 "horse_id": "HK_2022_H070",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H070",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2022_H070",
                   "name": "SAMARKAND",
@@ -21917,7 +21917,7 @@
               "historical": {
                 "horse_id": "HK_2025_L563",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L563",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L563",
                   "name": "FIRE DRAGON",
@@ -22004,7 +22004,7 @@
               "historical": {
                 "horse_id": "HK_2025_L431",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L431",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L431",
                   "name": "NEGENTROPY",
@@ -22127,7 +22127,7 @@
               "historical": {
                 "horse_id": "HK_2025_L299",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L299",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L299",
                   "name": "TITANCK",
@@ -22242,7 +22242,7 @@
               "historical": {
                 "horse_id": "HK_2024_K245",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K245",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K245",
                   "name": "SUPER EXPRESS",
@@ -22559,7 +22559,7 @@
               "historical": {
                 "horse_id": "HK_2026_M037",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M037",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2026_M037",
                   "name": "EMPEROR'S TALENT",
@@ -22623,7 +22623,7 @@
               "historical": {
                 "horse_id": "HK_2025_L013",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L013",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L013",
                   "name": "PACKING GLORY",
@@ -22953,7 +22953,7 @@
               "historical": {
                 "horse_id": "HK_2023_J444",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J444",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J444",
                   "name": "DO YOUR PART",
@@ -23270,7 +23270,7 @@
               "historical": {
                 "horse_id": "HK_2024_K172",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K172",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2024_K172",
                   "name": "EVERYONE'S STAR",
@@ -23587,7 +23587,7 @@
               "historical": {
                 "horse_id": "HK_2025_L383",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L383",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L383",
                   "name": "HIRO LEGEND",
@@ -23651,7 +23651,7 @@
               "historical": {
                 "horse_id": "HK_2023_J421",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J421",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J421",
                   "name": "MONARCH COUNTY",
@@ -23968,7 +23968,7 @@
               "historical": {
                 "horse_id": "HK_2023_J498",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J498",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2023_J498",
                   "name": "RISING PHOENIX",
@@ -24285,7 +24285,7 @@
               "historical": {
                 "horse_id": "HK_2026_M055",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M055",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2026_M055",
                   "name": "BEAUTY OF POWER",
@@ -24372,7 +24372,7 @@
               "historical": {
                 "horse_id": "HK_2026_M026",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M026",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2026_M026",
                   "name": "DYNAMIC BEAST",
@@ -24436,7 +24436,7 @@
               "historical": {
                 "horse_id": "HK_2025_L536",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L536",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L536",
                   "name": "PACKING SMART",
@@ -24546,7 +24546,7 @@
               "historical": {
                 "horse_id": "HK_2025_L242",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L242",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L242",
                   "name": "HUNTER CHAMPION",
@@ -24633,7 +24633,7 @@
               "historical": {
                 "horse_id": "HK_2025_L362",
                 "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L362",
-                "retrieved_on_hkt": "2026-12-30",
+                "retrieved_on_hkt": "2026-12-31",
                 "bio": {
                   "horse_id": "HK_2025_L362",
                   "name": "SPEEDY POWER",
