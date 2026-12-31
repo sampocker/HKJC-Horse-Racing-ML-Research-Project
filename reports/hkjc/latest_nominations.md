@@ -2,7 +2,7 @@
 
 **NOT A DECLARED RACE CARD.** Entries may be withdrawn, moved or left out. No saddle numbers, jockeys or draws are verified here.
 
-Checked (Hong Kong): 2026-12-31T14:25:44+08:00
+Checked (Hong Kong): 2027-01-01T00:27:10+08:00
 
 ## 2027-01-01 — SHA TIN
 
@@ -424,12 +424,3 @@ Historical form and nominations are for research only. Wait for official declara
 - Historical form not available for KA YING LEADER (HK_2026_M162)
 - Historical form not available for SOLE TRIUMPH (HK_2026_M126)
 - Historical form not available for SILVER PATCH (HK_2026_M085)
-- Historical form not available for GALLANT STELLAR (HK_2026_M206)
-- Historical form not available for LEARNTOLOVEAGAIN (HK_2025_L488)
-- Historical form not available for RACING PASSION (HK_2026_M198)
-- Historical form not available for DASHING SPARKLE (HK_2026_M080)
-- Historical form not available for LO PAN LEGACY (HK_2026_M052)
-- Historical form not available for SAPIENT LIFE (HK_2026_M201)
-- Historical form not available for SUPER ENERGETIC (HK_2026_M120)
-- Historical form not available for TREASURE PATCH (HK_2025_L496)
-- Historical form not available for WRITTEN MIRACLE (HK_2025_L422)
