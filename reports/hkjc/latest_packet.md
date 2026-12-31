@@ -109,7 +109,7 @@ Historical profile: **missing**
 
 Draw: 13; Jockey: C L Chau; Rating: 60; Weight: 135
 
-Historical form: 2 past runs; last retrieved 2026-12-30
+Historical form: 2 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -120,7 +120,7 @@ Historical form: 2 past runs; last retrieved 2026-12-30
 
 Draw: 6; Jockey: Y L Chung; Rating: 53; Weight: 128
 
-Historical form: 6 past runs; last retrieved 2026-12-30
+Historical form: 6 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -141,7 +141,7 @@ Historical profile: **missing**
 
 Draw: 9; Jockey: A Badel; Rating: 52; Weight: 127
 
-Historical form: 1 past runs; last retrieved 2026-12-30
+Historical form: 1 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -157,7 +157,7 @@ Historical profile: **missing**
 
 Draw: 4; Jockey: Z Purton; Rating: 52; Weight: 127
 
-Historical form: 3 past runs; last retrieved 2026-12-30
+Historical form: 3 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -187,7 +187,7 @@ Historical profile: **missing**
 
 Draw: 7; Jockey: A Atzeni; Rating: 51; Weight: 126
 
-Historical form: 13 past runs; last retrieved 2026-12-30
+Historical form: 13 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -204,7 +204,7 @@ Historical form: 13 past runs; last retrieved 2026-12-30
 
 Draw: 1; Jockey: M L Yeung; Rating: 47; Weight: 122
 
-Historical form: 23 past runs; last retrieved 2026-12-30
+Historical form: 23 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -221,7 +221,7 @@ Historical form: 23 past runs; last retrieved 2026-12-30
 
 Draw: 10; Jockey: H Y Yuen; Rating: 47; Weight: 122
 
-Historical form: 26 past runs; last retrieved 2026-12-30
+Historical form: 26 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -238,7 +238,7 @@ Historical form: 26 past runs; last retrieved 2026-12-30
 
 Draw: 11; Jockey: B Avdulla; Rating: 46; Weight: 121
 
-Historical form: 4 past runs; last retrieved 2026-12-30
+Historical form: 4 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -251,7 +251,7 @@ Historical form: 4 past runs; last retrieved 2026-12-30
 
 Draw: 8; Jockey: K Teetan; Rating: 45; Weight: 120
 
-Historical form: 25 past runs; last retrieved 2026-12-30
+Historical form: 25 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -391,7 +391,7 @@ Historical form: 12 past runs; last retrieved 2026-12-31
 
 Draw: 3; Jockey: J Orman; Rating: 60; Weight: 135
 
-Historical form: 7 past runs; last retrieved 2026-12-30
+Historical form: 7 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -407,7 +407,7 @@ Historical form: 7 past runs; last retrieved 2026-12-30
 
 Draw: 13; Jockey: R Ryan; Rating: 57; Weight: 132
 
-Historical form: 23 past runs; last retrieved 2026-12-30
+Historical form: 23 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -424,7 +424,7 @@ Historical form: 23 past runs; last retrieved 2026-12-30
 
 Draw: 8; Jockey: A Atzeni; Rating: 56; Weight: 131
 
-Historical form: 7 past runs; last retrieved 2026-12-30
+Historical form: 7 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -440,7 +440,7 @@ Historical form: 7 past runs; last retrieved 2026-12-30
 
 Draw: 12; Jockey: Z Purton; Rating: 52; Weight: 127
 
-Historical form: 10 past runs; last retrieved 2026-12-30
+Historical form: 10 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -457,7 +457,7 @@ Historical form: 10 past runs; last retrieved 2026-12-30
 
 Draw: 9; Jockey: K C Leung; Rating: 51; Weight: 126
 
-Historical form: 7 past runs; last retrieved 2026-12-30
+Historical form: 7 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -473,7 +473,7 @@ Historical form: 7 past runs; last retrieved 2026-12-30
 
 Draw: 10; Jockey: E C W Wong; Rating: 50; Weight: 125
 
-Historical form: 2 past runs; last retrieved 2026-12-30
+Historical form: 2 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -484,7 +484,7 @@ Historical form: 2 past runs; last retrieved 2026-12-30
 
 Draw: 7; Jockey: M Guyon; Rating: 48; Weight: 123
 
-Historical form: 33 past runs; last retrieved 2026-12-30
+Historical form: 33 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -501,7 +501,7 @@ Historical form: 33 past runs; last retrieved 2026-12-30
 
 Draw: 11; Jockey: R Kingscote; Rating: 47; Weight: 122
 
-Historical form: 3 past runs; last retrieved 2026-12-30
+Historical form: 3 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -513,7 +513,7 @@ Historical form: 3 past runs; last retrieved 2026-12-30
 
 Draw: 2; Jockey: C L Chau; Rating: 47; Weight: 122
 
-Historical form: 36 past runs; last retrieved 2026-12-30
+Historical form: 36 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -530,7 +530,7 @@ Historical form: 36 past runs; last retrieved 2026-12-30
 
 Draw: 14; Jockey: K Teetan; Rating: 47; Weight: 122
 
-Historical form: 19 past runs; last retrieved 2026-12-30
+Historical form: 19 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -547,7 +547,7 @@ Historical form: 19 past runs; last retrieved 2026-12-30
 
 Draw: 6; Jockey: H Y Yuen; Rating: 45; Weight: 120
 
-Historical form: 11 past runs; last retrieved 2026-12-30
+Historical form: 11 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -626,7 +626,7 @@ Historical form: 6 past runs; last retrieved 2026-12-31
 
 Draw: 2; Jockey: A Badel; Rating: 52; Weight: 128
 
-Historical form: 1 past runs; last retrieved 2026-12-30
+Historical form: 1 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -654,7 +654,7 @@ Historical profile: **missing**
 
 Draw: 8; Jockey: K C Leung; Rating: 49; Weight: 125
 
-Historical form: 13 past runs; last retrieved 2026-12-30
+Historical form: 13 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -671,7 +671,7 @@ Historical form: 13 past runs; last retrieved 2026-12-30
 
 Draw: 5; Jockey: J Orman; Rating: 47; Weight: 123
 
-Historical form: 3 past runs; last retrieved 2026-12-30
+Historical form: 3 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -683,7 +683,7 @@ Historical form: 3 past runs; last retrieved 2026-12-30
 
 Draw: 14; Jockey: R Kingscote; Rating: 46; Weight: 122
 
-Historical form: 3 past runs; last retrieved 2026-12-30
+Historical form: 3 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -695,7 +695,7 @@ Historical form: 3 past runs; last retrieved 2026-12-30
 
 Draw: 1; Jockey: M Chadwick; Rating: 44; Weight: 120
 
-Historical form: 8 past runs; last retrieved 2026-12-30
+Historical form: 8 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -712,7 +712,7 @@ Historical form: 8 past runs; last retrieved 2026-12-30
 
 Draw: 7; Jockey: M L Yeung; Rating: 42; Weight: 118
 
-Historical form: 31 past runs; last retrieved 2026-12-30
+Historical form: 31 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -729,7 +729,7 @@ Historical form: 31 past runs; last retrieved 2026-12-30
 
 Draw: 11; Jockey: K Teetan; Rating: 42; Weight: 118
 
-Historical form: 11 past runs; last retrieved 2026-12-30
+Historical form: 11 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -746,7 +746,7 @@ Historical form: 11 past runs; last retrieved 2026-12-30
 
 Draw: 4; Jockey: M Guyon; Rating: 41; Weight: 117
 
-Historical form: 8 past runs; last retrieved 2026-12-30
+Historical form: 8 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -765,7 +765,7 @@ Historical form: 8 past runs; last retrieved 2026-12-30
 
 Draw: 2; Jockey: R Ryan; Rating: 60; Weight: 135
 
-Historical form: 6 past runs; last retrieved 2026-12-30
+Historical form: 6 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -780,7 +780,7 @@ Historical form: 6 past runs; last retrieved 2026-12-30
 
 Draw: 1; Jockey: A Atzeni; Rating: 60; Weight: 135
 
-Historical form: 4 past runs; last retrieved 2026-12-30
+Historical form: 4 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -793,7 +793,7 @@ Historical form: 4 past runs; last retrieved 2026-12-30
 
 Draw: 13; Jockey: Z Purton; Rating: 59; Weight: 134
 
-Historical form: 6 past runs; last retrieved 2026-12-30
+Historical form: 6 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -808,7 +808,7 @@ Historical form: 6 past runs; last retrieved 2026-12-30
 
 Draw: 3; Jockey: C L Chau; Rating: 56; Weight: 131
 
-Historical form: 14 past runs; last retrieved 2026-12-30
+Historical form: 14 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -825,7 +825,7 @@ Historical form: 14 past runs; last retrieved 2026-12-30
 
 Draw: 6; Jockey: C Y Ho; Rating: 54; Weight: 129
 
-Historical form: 28 past runs; last retrieved 2026-12-30
+Historical form: 28 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -842,7 +842,7 @@ Historical form: 28 past runs; last retrieved 2026-12-30
 
 Draw: 11; Jockey: H Bentley; Rating: 54; Weight: 129
 
-Historical form: 5 past runs; last retrieved 2026-12-30
+Historical form: 5 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -856,7 +856,7 @@ Historical form: 5 past runs; last retrieved 2026-12-30
 
 Draw: 8; Jockey: H Y Yuen; Rating: 54; Weight: 129
 
-Historical form: 10 past runs; last retrieved 2026-12-30
+Historical form: 10 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -879,7 +879,7 @@ Historical profile: **missing**
 
 Draw: 9; Jockey: M Chadwick; Rating: 50; Weight: 125
 
-Historical form: 2 past runs; last retrieved 2026-12-30
+Historical form: 2 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -890,7 +890,7 @@ Historical form: 2 past runs; last retrieved 2026-12-30
 
 Draw: 7; Jockey: H T Mo; Rating: 47; Weight: 122
 
-Historical form: 3 past runs; last retrieved 2026-12-30
+Historical form: 3 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -902,7 +902,7 @@ Historical form: 3 past runs; last retrieved 2026-12-30
 
 Draw: 5; Jockey: K Teetan; Rating: 46; Weight: 121
 
-Historical form: 28 past runs; last retrieved 2026-12-30
+Historical form: 28 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -919,7 +919,7 @@ Historical form: 28 past runs; last retrieved 2026-12-30
 
 Draw: 14; Jockey: K C Leung; Rating: 46; Weight: 121
 
-Historical form: 20 past runs; last retrieved 2026-12-30
+Historical form: 20 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -936,7 +936,7 @@ Historical form: 20 past runs; last retrieved 2026-12-30
 
 Draw: 10; Jockey: M Guyon; Rating: 46; Weight: 121
 
-Historical form: 8 past runs; last retrieved 2026-12-30
+Historical form: 8 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -953,7 +953,7 @@ Historical form: 8 past runs; last retrieved 2026-12-30
 
 Draw: 12; Jockey: M L Yeung; Rating: 45; Weight: 120
 
-Historical form: 4 past runs; last retrieved 2026-12-30
+Historical form: 4 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -968,7 +968,7 @@ Historical form: 4 past runs; last retrieved 2026-12-30
 
 Draw: 8; Jockey: C L Chau; Rating: 58; Weight: 134
 
-Historical form: 10 past runs; last retrieved 2026-12-30
+Historical form: 10 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -985,7 +985,7 @@ Historical form: 10 past runs; last retrieved 2026-12-30
 
 Draw: 6; Jockey: M L Yeung; Rating: 56; Weight: 132
 
-Historical form: 11 past runs; last retrieved 2026-12-30
+Historical form: 11 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1002,7 +1002,7 @@ Historical form: 11 past runs; last retrieved 2026-12-30
 
 Draw: 4; Jockey: J Orman; Rating: 56; Weight: 132
 
-Historical form: 8 past runs; last retrieved 2026-12-30
+Historical form: 8 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1019,7 +1019,7 @@ Historical form: 8 past runs; last retrieved 2026-12-30
 
 Draw: 11; Jockey: M Chadwick; Rating: 56; Weight: 132
 
-Historical form: 13 past runs; last retrieved 2026-12-30
+Historical form: 13 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1036,7 +1036,7 @@ Historical form: 13 past runs; last retrieved 2026-12-30
 
 Draw: 12; Jockey: K C Leung; Rating: 56; Weight: 132
 
-Historical form: 17 past runs; last retrieved 2026-12-30
+Historical form: 17 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1053,7 +1053,7 @@ Historical form: 17 past runs; last retrieved 2026-12-30
 
 Draw: 13; Jockey: B Avdulla; Rating: 55; Weight: 131
 
-Historical form: 9 past runs; last retrieved 2026-12-30
+Historical form: 9 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1070,7 +1070,7 @@ Historical form: 9 past runs; last retrieved 2026-12-30
 
 Draw: 9; Jockey: A Badel; Rating: 52; Weight: 128
 
-Historical form: 1 past runs; last retrieved 2026-12-30
+Historical form: 1 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1080,7 +1080,7 @@ Historical form: 1 past runs; last retrieved 2026-12-30
 
 Draw: 3; Jockey: A Atzeni; Rating: 51; Weight: 127
 
-Historical form: 2 past runs; last retrieved 2026-12-30
+Historical form: 2 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1091,7 +1091,7 @@ Historical form: 2 past runs; last retrieved 2026-12-30
 
 Draw: 10; Jockey: H Bentley; Rating: 51; Weight: 127
 
-Historical form: 16 past runs; last retrieved 2026-12-30
+Historical form: 16 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1108,7 +1108,7 @@ Historical form: 16 past runs; last retrieved 2026-12-30
 
 Draw: 2; Jockey: Y L Chung; Rating: 51; Weight: 127
 
-Historical form: 6 past runs; last retrieved 2026-12-30
+Historical form: 6 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1123,7 +1123,7 @@ Historical form: 6 past runs; last retrieved 2026-12-30
 
 Draw: 1; Jockey: R Ryan; Rating: 48; Weight: 124
 
-Historical form: 9 past runs; last retrieved 2026-12-30
+Historical form: 9 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1140,7 +1140,7 @@ Historical form: 9 past runs; last retrieved 2026-12-30
 
 Draw: 14; Jockey: Z Purton; Rating: 46; Weight: 122
 
-Historical form: 13 past runs; last retrieved 2026-12-30
+Historical form: 13 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1157,7 +1157,7 @@ Historical form: 13 past runs; last retrieved 2026-12-30
 
 Draw: 5; Jockey: C Y Ho; Rating: 45; Weight: 121
 
-Historical form: 13 past runs; last retrieved 2026-12-30
+Historical form: 13 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
@@ -1174,7 +1174,7 @@ Historical form: 13 past runs; last retrieved 2026-12-30
 
 Draw: 7; Jockey: K Teetan; Rating: 44; Weight: 120
 
-Historical form: 5 past runs; last retrieved 2026-12-30
+Historical form: 5 past runs; last retrieved 2026-12-31
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
