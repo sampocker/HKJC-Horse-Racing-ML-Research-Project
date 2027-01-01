@@ -1,5 +1,5 @@
 {
-  "retrieved_on_hkt": "2026-12-29",
+  "retrieved_on_hkt": "2027-01-02",
   "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K395",
   "horse_id": "HK_2024_K395",
   "name_from_entries": "CHINA WIN",
@@ -9,7 +9,7 @@
     "brand": "K395",
     "country_of_origin": "NZ",
     "age": 5,
-    "birth_year": 2021,
+    "birth_year": 2022,
     "colour": "Bay",
     "sex": "Gelding",
     "import_type": "PPG",
@@ -18,12 +18,35 @@
     "dams_sire": "O'Reilly",
     "owner": "24/25 David Hayes Trainer Syndicate",
     "trainer": "D A Hayes",
-    "current_rating": 74,
+    "current_rating": 73,
     "last_rating": null,
     "season_start_rating": 70,
     "season_stakes": 1629750,
     "total_stakes": 4755950,
     "form": [
+      {
+        "race_index": 323,
+        "finish_pos": 9,
+        "finish_pos_raw": "09",
+        "run_date": "2026-12-29",
+        "venue": "HV",
+        "track": "Turf",
+        "course": "A",
+        "distance_m": 1650,
+        "going": "G",
+        "race_class": "3",
+        "draw": 10,
+        "rating": 74,
+        "jockey_code": "AVB",
+        "trainer_code": "HDA",
+        "lbw_raw": "7-1/4",
+        "win_odds": 19.0,
+        "actual_weight": 129,
+        "running_position_raw": "11 11 11 9",
+        "finish_time_s": 100.51,
+        "declared_weight": 1127,
+        "gear": "TT"
+      },
       {
         "race_index": 246,
         "finish_pos": 4,
@@ -440,6 +463,6 @@
       }
     ]
   },
-  "past_runs": 18,
+  "past_runs": 19,
   "data_stage": "historical_profile"
 }

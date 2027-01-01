@@ -1,5 +1,5 @@
 {
-  "retrieved_on_hkt": "2026-12-29",
+  "retrieved_on_hkt": "2027-01-02",
   "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K355",
   "horse_id": "HK_2024_K355",
   "name_from_entries": "FORZA TORO",
@@ -8,7 +8,7 @@
     "name": "FORZA TORO",
     "brand": "K355",
     "country_of_origin": "GB",
-    "age": 4,
+    "age": 5,
     "birth_year": 2022,
     "colour": "Brown",
     "sex": "Gelding",
@@ -18,12 +18,35 @@
     "dams_sire": "Arcano",
     "owner": "Siu Pak Kwan",
     "trainer": "C Fownes",
-    "current_rating": 66,
+    "current_rating": 65,
     "last_rating": null,
     "season_start_rating": 66,
     "season_stakes": 41000,
     "total_stakes": 1349750,
     "form": [
+      {
+        "race_index": 323,
+        "finish_pos": 12,
+        "finish_pos_raw": "12",
+        "run_date": "2026-12-29",
+        "venue": "HV",
+        "track": "Turf",
+        "course": "A",
+        "distance_m": 1650,
+        "going": "G",
+        "race_class": "3",
+        "draw": 8,
+        "rating": 66,
+        "jockey_code": "WEC",
+        "trainer_code": "FC",
+        "lbw_raw": "8-1/2",
+        "win_odds": 29.0,
+        "actual_weight": 118,
+        "running_position_raw": "8 8 8 12",
+        "finish_time_s": 100.69,
+        "declared_weight": 1151,
+        "gear": "XB"
+      },
       {
         "race_index": 127,
         "finish_pos": 6,
@@ -348,6 +371,6 @@
       }
     ]
   },
-  "past_runs": 14,
+  "past_runs": 15,
   "data_stage": "historical_profile"
 }

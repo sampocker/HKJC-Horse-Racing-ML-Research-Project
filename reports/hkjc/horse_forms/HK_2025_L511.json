@@ -1,5 +1,5 @@
 {
-  "retrieved_on_hkt": "2026-12-29",
+  "retrieved_on_hkt": "2027-01-02",
   "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L511",
   "horse_id": "HK_2025_L511",
   "name_from_entries": "FRANKFIELD",
@@ -9,7 +9,7 @@
     "brand": "L511",
     "country_of_origin": "ARG",
     "age": 4,
-    "birth_year": 2022,
+    "birth_year": 2023,
     "colour": "Bay",
     "sex": "Gelding",
     "import_type": "PP",
@@ -18,12 +18,35 @@
     "dams_sire": "Key Deputy",
     "owner": "Edmond Yue Kwok Yin",
     "trainer": "M Newnham",
-    "current_rating": 72,
+    "current_rating": 71,
     "last_rating": null,
     "season_start_rating": 72,
     "season_stakes": 111600,
     "total_stakes": 111600,
     "form": [
+      {
+        "race_index": 325,
+        "finish_pos": 8,
+        "finish_pos_raw": "08",
+        "run_date": "2026-12-29",
+        "venue": "HV",
+        "track": "Turf",
+        "course": "A",
+        "distance_m": 1200,
+        "going": "G",
+        "race_class": "3",
+        "draw": 10,
+        "rating": 72,
+        "jockey_code": "RRG",
+        "trainer_code": "NM",
+        "lbw_raw": "3-3/4",
+        "win_odds": 20.0,
+        "actual_weight": 131,
+        "running_position_raw": "7 7 8",
+        "finish_time_s": 70.67,
+        "declared_weight": 1102,
+        "gear": "--"
+      },
       {
         "race_index": 234,
         "finish_pos": 4,
@@ -49,6 +72,6 @@
       }
     ]
   },
-  "past_runs": 1,
+  "past_runs": 2,
   "data_stage": "historical_profile"
 }

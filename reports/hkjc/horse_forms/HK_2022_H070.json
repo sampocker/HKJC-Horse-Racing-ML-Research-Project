@@ -1,5 +1,5 @@
 {
-  "retrieved_on_hkt": "2027-01-01",
+  "retrieved_on_hkt": "2027-01-02",
   "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H070",
   "horse_id": "HK_2022_H070",
   "name_from_entries": "SAMARKAND",
@@ -24,6 +24,29 @@
     "season_stakes": 720300,
     "total_stakes": 7926050,
     "form": [
+      {
+        "race_index": 335,
+        "finish_pos": 4,
+        "finish_pos_raw": "04",
+        "run_date": "2027-01-01",
+        "venue": "ST",
+        "track": "Turf",
+        "course": "B+2",
+        "distance_m": 1600,
+        "going": "G",
+        "race_class": "3",
+        "draw": 1,
+        "rating": 65,
+        "jockey_code": "BHW",
+        "trainer_code": "RW",
+        "lbw_raw": "4-3/4",
+        "win_odds": 23.0,
+        "actual_weight": 120,
+        "running_position_raw": "3 3 3 4",
+        "finish_time_s": 94.65,
+        "declared_weight": 1218,
+        "gear": "B/TT"
+      },
       {
         "race_index": 293,
         "finish_pos": 9,
@@ -762,6 +785,6 @@
       }
     ]
   },
-  "past_runs": 32,
+  "past_runs": 33,
   "data_stage": "historical_profile"
 }
