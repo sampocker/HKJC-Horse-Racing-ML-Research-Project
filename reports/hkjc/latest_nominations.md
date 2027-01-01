@@ -2,7 +2,7 @@
 
 **NOT A DECLARED RACE CARD.** Entries may be withdrawn, moved or left out. No saddle numbers, jockeys or draws are verified here.
 
-Checked (Hong Kong): 2027-01-01T00:27:10+08:00
+Checked (Hong Kong): 2027-01-01T14:57:55+08:00
 
 ## 2027-01-01 — SHA TIN
 
@@ -409,7 +409,7 @@ Reserves: GOR GOR, PERFECT PAIRING, SOARING BRONCO, WORD OF KINDNESS, WINNING DI
 ## Historical-form coverage
 
 Nearest-meeting nominees: 142
-Profiles saved: 111
+Profiles saved: 113
 Newly fetched: 55
 
 Individual profile JSON files are stored in reports/hkjc/horse_forms/.
@@ -424,3 +424,10 @@ Historical form and nominations are for research only. Wait for official declara
 - Historical form not available for KA YING LEADER (HK_2026_M162)
 - Historical form not available for SOLE TRIUMPH (HK_2026_M126)
 - Historical form not available for SILVER PATCH (HK_2026_M085)
+- Historical form not available for GALLANT STELLAR (HK_2026_M206)
+- Historical form not available for LEARNTOLOVEAGAIN (HK_2025_L488)
+- Historical form not available for RACING PASSION (HK_2026_M198)
+- Historical form not available for DASHING SPARKLE (HK_2026_M080)
+- Historical form not available for LO PAN LEGACY (HK_2026_M052)
+- Historical form not available for SAPIENT LIFE (HK_2026_M201)
+- Historical form not available for WRITTEN MIRACLE (HK_2025_L422)

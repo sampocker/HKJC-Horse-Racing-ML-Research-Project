@@ -1,5 +1,5 @@
 {
-  "checked_at_hkt": "2027-01-01T00:27:10+08:00",
+  "checked_at_hkt": "2027-01-01T14:57:55+08:00",
   "status": "nominations_available",
   "data_stage": "NOMINATIONS_NOT_DECLARED_RUNNERS",
   "meetings": [
@@ -5489,14 +5489,21 @@
     "Historical form not available for DE ASCOT (HK_2026_M241)",
     "Historical form not available for KA YING LEADER (HK_2026_M162)",
     "Historical form not available for SOLE TRIUMPH (HK_2026_M126)",
-    "Historical form not available for SILVER PATCH (HK_2026_M085)"
+    "Historical form not available for SILVER PATCH (HK_2026_M085)",
+    "Historical form not available for GALLANT STELLAR (HK_2026_M206)",
+    "Historical form not available for LEARNTOLOVEAGAIN (HK_2025_L488)",
+    "Historical form not available for RACING PASSION (HK_2026_M198)",
+    "Historical form not available for DASHING SPARKLE (HK_2026_M080)",
+    "Historical form not available for LO PAN LEGACY (HK_2026_M052)",
+    "Historical form not available for SAPIENT LIFE (HK_2026_M201)",
+    "Historical form not available for WRITTEN MIRACLE (HK_2025_L422)"
   ],
   "forms": {
     "unique_nearest_meeting_nominees": 142,
     "fetched_this_run": 55,
-    "already_fetched_today": 0,
-    "failed_this_run": 6,
+    "already_fetched_today": 55,
+    "failed_this_run": 13,
     "max_new_profiles_per_run": 55,
-    "profiles_present": 111
+    "profiles_present": 113
   }
 }

@@ -1,0 +1,30 @@
+{
+  "retrieved_on_hkt": "2027-01-01",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2026_M120",
+  "horse_id": "HK_2026_M120",
+  "name_from_entries": "SUPER ENERGETIC",
+  "profile": {
+    "horse_id": "HK_2026_M120",
+    "name": "SUPER ENERGETIC",
+    "brand": "M120",
+    "country_of_origin": "AUS",
+    "age": 3,
+    "birth_year": 2024,
+    "colour": "Chestnut",
+    "sex": "Gelding",
+    "import_type": "PPG",
+    "sire": "Saxon Warrior",
+    "dam": "Miss January",
+    "dams_sire": "High Yield",
+    "owner": "Shirley Li Cheuk Yee",
+    "trainer": "F C Lor",
+    "current_rating": 52,
+    "last_rating": null,
+    "season_start_rating": 52,
+    "season_stakes": 0,
+    "total_stakes": 0,
+    "form": []
+  },
+  "past_runs": 0,
+  "data_stage": "historical_profile"
+}

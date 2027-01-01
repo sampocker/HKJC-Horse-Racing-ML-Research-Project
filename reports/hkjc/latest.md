@@ -1,6 +1,6 @@
 # HKJC upcoming race cards
 
-Checked: 2027-01-01T00:27:03+08:00 (Hong Kong)
+Checked: 2027-01-01T14:57:44+08:00 (Hong Kong)
 Status: **card_available**
 
 Fixture dates in range: 2027-01-01, 2027-01-06, 2027-01-10
@@ -13,89 +13,89 @@ Races: 11; declared runners: 141; entries cross-check: 100%
 
 | No. | Horse | Draw | Jockey | Trainer | Rating | Weight | Status |
 |---:|---|---:|---|---|---:|---:|---|
-| 1 | COUNTRY DANCER | 9 | H Y Yuen | J Size | 40 | 135 | Declared |
-| 2 | SHINYU KOKOROE | 3 | J Orman | B Crawford | 39 | 134 | Declared |
-| 3 | CALL ME SUCCESS | 8 | A Atzeni | D Eustace | 38 | 133 | Declared |
-| 4 | LUCKY TWENTY | 6 | R Kingscote | K H Ting | 37 | 132 | Declared |
-| 5 | SMILING CHAMPION | 4 | K C Leung | D J Whyte | 36 | 131 | Declared |
-| 6 | SPICY SPANGLE | 2 | M Chadwick | W K Mo | 36 | 131 | Declared |
-| 7 | CASA BUDDY | 11 | Y L Chung | C W Chang | 35 | 130 | Declared |
-| 8 | PERIDOT | 10 | B Avdulla | D J Hall | 33 | 128 | Declared |
-| 9 | MONEY TYCOON | 5 | C Y Ho | F C Lor | 32 | 127 | Declared |
-| 10 | ALWAYS FLUKE | 13 | R Ryan | W Y So | 28 | 123 | Declared |
-| 11 | VON BAER | 7 | M Guyon | J Richards | 27 | 122 | Declared |
-| 12 | BLUE BARON | 14 | H T Mo | Y S Tsui | 22 | 117 | Declared |
-| 13 | QUICK MONEY | 12 | M L Yeung | C H Yip | 19 | 115 | Declared |
-| 14 | THOUSAND CUPS | 1 | K Teetan | A S Cruz | 17 | 115 | Declared |
+| 1 | COUNTRY DANCER | 9 | H Y Yuen | J Size | 40 | 135 | Ran |
+| 2 | SHINYU KOKOROE | 3 | J Orman | B Crawford | 39 | 134 | Ran |
+| 3 | CALL ME SUCCESS | 8 | A Atzeni | D Eustace | 38 | 133 | Ran |
+| 4 | LUCKY TWENTY | 6 | R Kingscote | K H Ting | 37 | 132 | Ran |
+| 5 | SMILING CHAMPION | 4 | K C Leung | D J Whyte | 36 | 131 | Ran |
+| 6 | SPICY SPANGLE | 2 | M Chadwick | W K Mo | 36 | 131 | Ran |
+| 7 | CASA BUDDY | 11 | Y L Chung | C W Chang | 35 | 130 | Ran |
+| 8 | PERIDOT | 10 | B Avdulla | D J Hall | 33 | 128 | Ran |
+| 9 | MONEY TYCOON | 5 | C Y Ho | F C Lor | 32 | 127 | Ran |
+| 10 | ALWAYS FLUKE | 13 | R Ryan | W Y So | 28 | 123 | Ran |
+| 11 | VON BAER | 7 | M Guyon | J Richards | 27 | 122 | Ran |
+| 12 | BLUE BARON | 14 | H T Mo | Y S Tsui | 22 | 117 | Ran |
+| 13 | QUICK MONEY | 12 | M L Yeung | C H Yip | 19 | 115 | Ran |
+| 14 | THOUSAND CUPS | 1 | K Teetan | A S Cruz | 17 | 115 | Ran |
 
 ### Race 2
 
 | No. | Horse | Draw | Jockey | Trainer | Rating | Weight | Status |
 |---:|---|---:|---|---|---:|---:|---|
-| 1 | HAPPY PEGASUS | 13 | C L Chau | C S Shum | 60 | 135 | Declared |
-| 2 | DRAGON ON SNOW | 6 | Y L Chung | J Richards | 53 | 128 | Declared |
-| 3 | DASHING SPARKLE | 2 | J Orman | P C Ng | 52 | 127 | Declared |
-| 4 | FIRE BABY | 9 | A Badel | B Crawford | 52 | 127 | Declared |
-| 5 | LO PAN LEGACY | 3 | R Kingscote | K H Ting | 52 | 127 | Declared |
-| 6 | RAGING WARRIOR | 4 | Z Purton | D J Hall | 52 | 127 | Declared |
-| 7 | SAPIENT LIFE | 5 | R Ryan | C Fownes | 52 | 127 | Declared |
-| 8 | SUPER ENERGETIC | 14 | K C Leung | F C Lor | 52 | 127 | Declared |
-| 9 | TREASURE PATCH | 12 | C Y Ho | K L Man | 52 | 127 | Declared |
-| 10 | CROSSBORDERDUDE | 7 | A Atzeni | J Size | 51 | 126 | Declared |
-| 11 | FUN TOGETHER | 1 | M L Yeung | C W Chang | 47 | 122 | Declared |
-| 12 | HAYDAY | 10 | H Y Yuen | P F Yiu | 47 | 122 | Declared |
-| 13 | GOLDEN DREAM | 11 | B Avdulla | D A Hayes | 46 | 121 | Declared |
-| 14 | CALIFORNIA BAY | 8 | K Teetan | A S Cruz | 45 | 120 | Declared |
+| 1 | HAPPY PEGASUS | 13 | C L Chau | C S Shum | 60 | 135 | Ran |
+| 2 | DRAGON ON SNOW | 6 | Y L Chung | J Richards | 53 | 128 | Ran |
+| 3 | DASHING SPARKLE | 2 | J Orman | P C Ng | 52 | 127 | Ran |
+| 4 | FIRE BABY | 9 | A Badel | B Crawford | 52 | 127 | Ran |
+| 5 | LO PAN LEGACY | 3 | R Kingscote | K H Ting | 52 | 127 | Ran |
+| 6 | RAGING WARRIOR | 4 | Z Purton | D J Hall | 52 | 127 | Ran |
+| 7 | SAPIENT LIFE | 5 | R Ryan | C Fownes | 52 | 127 | Ran |
+| 8 | SUPER ENERGETIC | 14 | K C Leung | F C Lor | 52 | 127 | Ran |
+| 9 | TREASURE PATCH | 12 | C Y Ho | K L Man | 52 | 127 | Ran |
+| 10 | CROSSBORDERDUDE | 7 | A Atzeni | J Size | 51 | 126 | Ran |
+| 11 | FUN TOGETHER | 1 | M L Yeung | C W Chang | 47 | 122 | Ran |
+| 12 | HAYDAY | 10 | H Y Yuen | P F Yiu | 47 | 122 | Ran |
+| 13 | GOLDEN DREAM | 11 | B Avdulla | D A Hayes | 46 | 121 | Ran |
+| 14 | CALIFORNIA BAY | 8 | K Teetan | A S Cruz | 45 | 120 | Ran |
 
 ### Race 3
 
 | No. | Horse | Draw | Jockey | Trainer | Rating | Weight | Status |
 |---:|---|---:|---|---|---:|---:|---|
-| 1 | PACKING FIGHTER | 2 | Z Purton | C S Shum | 98 | 135 | Declared |
-| 2 | SOLEIL FIGHTER | 3 | H Y Yuen | D A Hayes | 97 | 134 | Declared |
-| 3 | CHILL EASY | 5 | C L Chau | P F Yiu | 94 | 131 | Declared |
-| 4 | AERIS NOVA | 1 | K C Leung | W K Mo | 91 | 128 | Declared |
-| 5 | BABY SAKURA | 7 | C Y Ho | K W Lui | 87 | 124 | Declared |
-| 6 | BEAUTY ALLIANCE | 4 | A Atzeni | J Size | 82 | 119 | Declared |
-| 7 | MIGHTY MASTS | 6 | A Badel | W Y So | 80 | 117 | Declared |
+| 1 | PACKING FIGHTER | 2 | Z Purton | C S Shum | 98 | 135 | Ran |
+| 2 | SOLEIL FIGHTER | 3 | H Y Yuen | D A Hayes | 97 | 134 | Ran |
+| 3 | CHILL EASY | 5 | C L Chau | P F Yiu | 94 | 131 | Ran |
+| 4 | AERIS NOVA | 1 | K C Leung | W K Mo | 91 | 128 | Ran |
+| 5 | BABY SAKURA | 7 | C Y Ho | K W Lui | 87 | 124 | Ran |
+| 6 | BEAUTY ALLIANCE | 4 | A Atzeni | J Size | 82 | 119 | Ran |
+| 7 | MIGHTY MASTS | 6 | A Badel | W Y So | 80 | 117 | Ran |
 
 ### Race 4
 
 | No. | Horse | Draw | Jockey | Trainer | Rating | Weight | Status |
 |---:|---|---:|---|---|---:|---:|---|
-| 1 | PASS LINE | 3 | J Orman | D J Hall | 60 | 135 | Declared |
-| 2 | DOUBLE WIN | 13 | R Ryan | K L Man | 57 | 132 | Declared |
-| 3 | KINGMAN REEF | 8 | A Atzeni | J Size | 56 | 131 | Declared |
-| 4 | HAPPY TERCENTENARY | 12 | Z Purton | J Cummings | 52 | 127 | Declared |
-| 5 | GLORIOUS DYNASTY | 9 | K C Leung | B Crawford | 51 | 126 | Declared |
-| 6 | TROPHY RAIDER | 10 | E C W Wong | C Fownes | 50 | 125 | Declared |
-| 7 | FIREFOOT | 7 | M Guyon | W Y So | 48 | 123 | Declared |
-| 8 | RISING FROM EAST | 11 | R Kingscote | C H Yip | 47 | 122 | Declared |
-| 9 | ROMANTIC LAOS | 2 | C L Chau | C W Chang | 47 | 122 | Declared |
-| 10 | ROSEWOOD FLEETFOOT | 14 | K Teetan | P F Yiu | 47 | 122 | Declared |
-| 11 | JUMBO STEPS | 6 | H Y Yuen | P C Ng | 45 | 120 | Declared |
-| 12 | ROMANTIC FANTASY | 4 | A Badel | J Richards | 45 | 120 | Declared |
-| 13 | DASHING MAURISON | 1 | M L Yeung | D A Hayes | 44 | 119 | Declared |
-| 14 | SUPREME MASTERMIND | 5 | M Chadwick | M Newnham | 41 | 116 | Declared |
+| 1 | PASS LINE | 3 | J Orman | D J Hall | 60 | 135 | Ran |
+| 2 | DOUBLE WIN | 13 | R Ryan | K L Man | 57 | 132 | Ran |
+| 3 | KINGMAN REEF | 8 | A Atzeni | J Size | 56 | 131 | Ran |
+| 4 | HAPPY TERCENTENARY | 12 | Z Purton | J Cummings | 52 | 127 | Ran |
+| 5 | GLORIOUS DYNASTY | 9 | K C Leung | B Crawford | 51 | 126 | Ran |
+| 6 | TROPHY RAIDER | 10 | E C W Wong | C Fownes | 50 | 125 | Ran |
+| 7 | FIREFOOT | 7 | M Guyon | W Y So | 48 | 123 | Ran |
+| 8 | RISING FROM EAST | 11 | R Kingscote | C H Yip | 47 | 122 | Ran |
+| 9 | ROMANTIC LAOS | 2 | C L Chau | C W Chang | 47 | 122 | Ran |
+| 10 | ROSEWOOD FLEETFOOT | 14 | K Teetan | P F Yiu | 47 | 122 | Ran |
+| 11 | JUMBO STEPS | 6 | H Y Yuen | P C Ng | 45 | 120 | Ran |
+| 12 | ROMANTIC FANTASY | 4 | A Badel | J Richards | 45 | 120 | Ran |
+| 13 | DASHING MAURISON | 1 | M L Yeung | D A Hayes | 44 | 119 | Ran |
+| 14 | SUPREME MASTERMIND | 5 | M Chadwick | M Newnham | 41 | 116 | Ran |
 
 ### Race 5
 
 | No. | Horse | Draw | Jockey | Trainer | Rating | Weight | Status |
 |---:|---|---:|---|---|---:|---:|---|
-| 1 | JIN SHENG | 6 | C L Chau | K L Man | 59 | 135 | Declared |
-| 2 | RAPID PHANTOM | 13 | H Y Yuen | P F Yiu | 58 | 134 | Declared |
-| 3 | ONESHOT | 3 | Y L Chung | W K Mo | 57 | 133 | Declared |
-| 4 | FULL MONTY | 2 | A Badel | A S Cruz | 52 | 128 | Declared |
-| 5 | GALLANT STELLAR | 10 | B Avdulla | J Cummings | 52 | 128 | Declared |
-| 6 | LEARNTOLOVEAGAIN | 12 | A Atzeni | J Size | 52 | 128 | Declared |
-| 7 | RACING PASSION | 9 | E C W Wong | C S Shum | 52 | 128 | Declared |
-| 8 | RUN RUN SUNRISE | 8 | K C Leung | F C Lor | 49 | 125 | Declared |
-| 9 | LEAN FLYER | 5 | J Orman | C H Yip | 47 | 123 | Declared |
-| 10 | GLORIOUS HERO | 14 | R Kingscote | Y S Tsui | 46 | 122 | Declared |
-| 11 | CLASSIC TRIPLE | 1 | M Chadwick | W Y So | 44 | 120 | Declared |
-| 12 | GOLDENTRONICMIGHTY | 7 | M L Yeung | J Richards | 42 | 118 | Declared |
-| 13 | LUCKY DOCTOR | 11 | K Teetan | P C Ng | 42 | 118 | Declared |
-| 14 | GET FRIENDLY | 4 | M Guyon | D J Whyte | 41 | 117 | Declared |
+| 1 | JIN SHENG | 6 | C L Chau | K L Man | 59 | 135 | Ran |
+| 2 | RAPID PHANTOM | 13 | H Y Yuen | P F Yiu | 58 | 134 | Ran |
+| 3 | ONESHOT | 3 | Y L Chung | W K Mo | 57 | 133 | Ran |
+| 4 | FULL MONTY | 2 | A Badel | A S Cruz | 52 | 128 | Ran |
+| 5 | GALLANT STELLAR | 10 | B Avdulla | J Cummings | 52 | 128 | Ran |
+| 6 | LEARNTOLOVEAGAIN | 12 | A Atzeni | J Size | 52 | 128 | Ran |
+| 7 | RACING PASSION | 9 | E C W Wong | C S Shum | 52 | 128 | Ran |
+| 8 | RUN RUN SUNRISE | 8 | K C Leung | F C Lor | 49 | 125 | Ran |
+| 9 | LEAN FLYER | 5 | J Orman | C H Yip | 47 | 123 | Ran |
+| 10 | GLORIOUS HERO | 14 | R Kingscote | Y S Tsui | 46 | 122 | Ran |
+| 11 | CLASSIC TRIPLE | 1 | M Chadwick | W Y So | 44 | 120 | Ran |
+| 12 | GOLDENTRONICMIGHTY | 7 | M L Yeung | J Richards | 42 | 118 | Ran |
+| 13 | LUCKY DOCTOR | 11 | K Teetan | P C Ng | 42 | 118 | Ran |
+| 14 | GET FRIENDLY | 4 | M Guyon | D J Whyte | 41 | 117 | Ran |
 
 ### Race 6
 
