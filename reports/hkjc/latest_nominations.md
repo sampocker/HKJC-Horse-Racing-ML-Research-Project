@@ -2,7 +2,7 @@
 
 **NOT A DECLARED RACE CARD.** Entries may be withdrawn, moved or left out. No saddle numbers, jockeys or draws are verified here.
 
-Checked (Hong Kong): 2027-01-02T00:43:44+08:00
+Checked (Hong Kong): 2027-01-02T14:21:46+08:00
 
 ## 2027-01-06 — HAPPY VALLEY
 
@@ -184,8 +184,8 @@ Reserves: GOR GOR, PERFECT PAIRING, SOARING BRONCO, WORD OF KINDNESS, WINNING DI
 ## Historical-form coverage
 
 Nearest-meeting nominees: 108
-Profiles saved: 57
-Newly fetched: 55
+Profiles saved: 107
+Newly fetched: 52
 
 Individual profile JSON files are stored in reports/hkjc/horse_forms/.
 Historical form and nominations are for research only. Wait for official declarations before final selections.

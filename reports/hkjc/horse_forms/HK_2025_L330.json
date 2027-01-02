@@ -1,5 +1,5 @@
 {
-  "retrieved_on_hkt": "2026-12-29",
+  "retrieved_on_hkt": "2027-01-02",
   "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L330",
   "horse_id": "HK_2025_L330",
   "name_from_entries": "SYNERGY IN ACTION",
@@ -9,7 +9,7 @@
     "brand": "L330",
     "country_of_origin": "AUS",
     "age": 4,
-    "birth_year": 2022,
+    "birth_year": 2023,
     "colour": "Bay",
     "sex": "Gelding",
     "import_type": "PPG",
@@ -21,9 +21,32 @@
     "current_rating": 46,
     "last_rating": null,
     "season_start_rating": 51,
-    "season_stakes": 245700,
-    "total_stakes": 245700,
+    "season_stakes": 380250,
+    "total_stakes": 380250,
     "form": [
+      {
+        "race_index": 319,
+        "finish_pos": 3,
+        "finish_pos_raw": "03",
+        "run_date": "2026-12-29",
+        "venue": "HV",
+        "track": "Turf",
+        "course": "A",
+        "distance_m": 1200,
+        "going": "G",
+        "race_class": "4",
+        "draw": 2,
+        "rating": 46,
+        "jockey_code": "HCY",
+        "trainer_code": "NPC",
+        "lbw_raw": "1",
+        "win_odds": 8.0,
+        "actual_weight": 121,
+        "running_position_raw": "4 4 3",
+        "finish_time_s": 70.49,
+        "declared_weight": 1091,
+        "gear": "H/TT"
+      },
       {
         "race_index": 263,
         "finish_pos": 2,
@@ -141,6 +164,6 @@
       }
     ]
   },
-  "past_runs": 5,
+  "past_runs": 6,
   "data_stage": "historical_profile"
 }

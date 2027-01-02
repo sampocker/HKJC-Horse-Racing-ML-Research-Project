@@ -1,5 +1,5 @@
 {
-  "retrieved_on_hkt": "2026-12-29",
+  "retrieved_on_hkt": "2027-01-02",
   "source_url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J398",
   "horse_id": "HK_2023_J398",
   "name_from_entries": "LUCK IS BACK",
@@ -9,7 +9,7 @@
     "brand": "J398",
     "country_of_origin": "BRZ",
     "age": 6,
-    "birth_year": 2020,
+    "birth_year": 2021,
     "colour": "Bay",
     "sex": "Gelding",
     "import_type": "PP",
@@ -18,12 +18,35 @@
     "dams_sire": "Dynaformer",
     "owner": "Faithful Friends Syndicate",
     "trainer": "P C Ng",
-    "current_rating": 51,
+    "current_rating": 50,
     "last_rating": null,
     "season_start_rating": 40,
     "season_stakes": 1587690,
     "total_stakes": 2111190,
     "form": [
+      {
+        "race_index": 320,
+        "finish_pos": 10,
+        "finish_pos_raw": "10",
+        "run_date": "2026-12-29",
+        "venue": "HV",
+        "track": "Turf",
+        "course": "A",
+        "distance_m": 1650,
+        "going": "G",
+        "race_class": "4",
+        "draw": 7,
+        "rating": 51,
+        "jockey_code": "BA",
+        "trainer_code": "NPC",
+        "lbw_raw": "8-1/4",
+        "win_odds": 5.3,
+        "actual_weight": 126,
+        "running_position_raw": "3 3 4 10",
+        "finish_time_s": 101.6,
+        "declared_weight": 1231,
+        "gear": "B"
+      },
       {
         "race_index": 262,
         "finish_pos": 4,
@@ -670,6 +693,6 @@
       }
     ]
   },
-  "past_runs": 28,
+  "past_runs": 29,
   "data_stage": "historical_profile"
 }

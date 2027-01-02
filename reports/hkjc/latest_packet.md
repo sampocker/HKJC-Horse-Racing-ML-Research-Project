@@ -879,25 +879,69 @@ Historical form: 4 past runs; last retrieved 2027-01-02
 
 Draw: not declared; Jockey: not declared; Rating: 43; Weight: 119
 
-Historical profile: **missing**
+Historical form: 24 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1000 | 8 | 09 | 25.0 | 43 |
+| 2026-11-18 | HV | 1000 | 7 | 01 | 4.7 | 38 |
+| 2026-10-21 | HV | 1200 | 4 | 04 | 6.5 | 40 |
+| 2026-09-16 | HV | 1200 | 10 | 11 | 36.0 | 42 |
+| 2026-07-08 | HV | 1200 | 9 | 06 | 19.0 | 42 |
+| 2026-06-10 | HV | 1200 | 7 | 02 | 10.0 | 41 |
+| 2026-05-27 | HV | 1200 | 7 | 06 | 15.0 | 41 |
+| 2026-04-29 | HV | 1200 | 2 | 02 | 15.0 | 41 |
 
 **–. DOUBLE ALPHA**
 
 Draw: not declared; Jockey: not declared; Rating: 42; Weight: 118
 
-Historical profile: **missing**
+Historical form: 9 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1200 | 7 | 07 | 3.4 | 44 |
+| 2026-11-14 | ST | 1200 | 5 | 05 | 15.0 | 46 |
+| 2026-10-25 | ST | 1200 | 5 | 04 | 31.0 | 47 |
+| 2026-10-01 | ST | 1000 | 7 | 05 | 9.4 | 49 |
+| 2026-09-23 | HV | 1000 | 10 | 05 | 44.0 | 50 |
+| 2026-09-09 | HV | 1000 | 7 | 06 | 40.0 | 52 |
+| 2026-07-15 | HV | 1200 | 2 | 10 | 4.3 | 53 |
+| 2026-07-01 | ST | 1000 | 12 | 08 | 3.5 | 53 |
 
 **–. WARRIORS DREAM**
 
 Draw: not declared; Jockey: not declared; Rating: 42; Weight: 118
 
-Historical profile: **missing**
+Historical form: 20 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1200 | 6 | 06 | 5.3 | 44 |
+| 2026-10-11 | ST | 1200 | 9 | 06 | 45.0 | 46 |
+| 2026-09-09 | HV | 1200 | 1 | 08 | 7.7 | 48 |
+| 2026-07-08 | HV | 1200 | 12 | 09 | 37.0 | 50 |
+| 2026-06-24 | HV | 1200 | 3 | 04 | 8.8 | 51 |
+| 2026-05-24 | ST | 1200 | 10 | 05 | 33.0 | 52 |
+| 2026-05-09 | ST | 1200 | 2 | 03 | 9.5 | 53 |
+| 2026-04-26 | ST | 1400 | 11 | 13 | 25.0 | 53 |
 
 **–. PHOENIX LIGHT**
 
 Draw: not declared; Jockey: not declared; Rating: 40; Weight: 116
 
-Historical profile: **missing**
+Historical form: 19 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-26 | ST | 1200 |  | WV-A |  | 40 |
+| 2026-12-02 | HV | 1200 | 5 | 06 | 22.0 | 42 |
+| 2026-11-18 | HV | 1200 | 3 | 06 | 14.0 | 42 |
+| 2026-07-15 | HV | 1200 | 3 | 02 | 7.6 | 46 |
+| 2026-06-27 | ST | 1200 | 2 | 04 | 9.4 | 46 |
+| 2026-06-03 | HV | 1200 | 12 | 05 | 60.0 | 47 |
+| 2026-05-17 | ST | 1200 | 11 | 08 | 25.0 | 49 |
+| 2026-04-26 | ST | 1400 | 5 | 08 | 28.0 | 51 |
 
 ### Nomination group 6
 
@@ -905,70 +949,168 @@ Historical profile: **missing**
 
 Draw: not declared; Jockey: not declared; Rating: 59; Weight: 135
 
-Historical profile: **missing**
+Historical form: 6 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-14 | ST | 1200 | 2 | 06 | 8.1 | 60 |
+| 2026-10-25 | ST | 1200 | 2 | 03 | 6.6 | 60 |
+| 2026-10-01 | ST | 1200 | 11 | 13 | 5.9 | 60 |
+| 2026-07-04 | ST | 1200 | 2 | 01 | 7.8 |  |
+| 2026-05-31 | ST | 1200 | 1 | 02 | 15.0 |  |
+| 2026-05-09 | ST | 1000 | 3 | 05 | 6.3 |  |
 
 **–. LUCKY MCQUEEN**
 
 Draw: not declared; Jockey: not declared; Rating: 59; Weight: 135
 
-Historical profile: **missing**
+Historical form: 20 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-02 | HV | 1200 | 2 | 07 | 2.3 | 59 |
+| 2026-11-11 | HV | 1200 | 8 | 02 | 5.8 | 58 |
+| 2026-10-21 | HV | 1200 | 12 | 05 | 5.0 | 58 |
+| 2026-10-07 | HV | 1200 | 10 | 04 | 5.9 | 58 |
+| 2026-09-16 | HV | 1200 | 4 | 02 | 9.5 | 57 |
+| 2026-05-27 | HV | 1200 | 6 | 01 | 3.3 | 51 |
+| 2026-05-13 | HV | 1200 | 11 | 09 | 8.1 | 52 |
+| 2026-04-22 | HV | 1200 | 12 | 05 | 4.5 | 52 |
 
 **–. CHARMING BABE**
 
 Draw: not declared; Jockey: not declared; Rating: 58; Weight: 134
 
-Historical profile: **missing**
+Historical form: 29 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-25 | HV | 1200 | 5 | 04 | 24.0 | 58 |
+| 2026-11-04 | HV | 1200 | 8 | 06 | 21.0 | 58 |
+| 2026-10-14 | HV | 1200 | 9 | 01 | 11.0 | 52 |
+| 2026-10-01 | ST | 1000 | 3 | 08 | 24.0 | 54 |
+| 2026-09-13 | ST | 1000 | 5 | 04 | 16.0 | 55 |
+| 2026-05-13 | HV | 1200 | 4 | 12 | 8.1 | 58 |
+| 2026-04-19 | ST | 1400 | 2 | 06 | 16.0 | 60 |
+| 2026-03-25 | HV | 1200 | 8 | 07 | 47.0 | 62 |
 
 **–. RUBY THRIVE**
 
 Draw: not declared; Jockey: not declared; Rating: 57; Weight: 133
 
-Historical profile: **missing**
+Historical form: 9 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1000 | 1 | 06 | 6.4 | 57 |
+| 2026-11-25 | HV | 1200 | 7 | 03 | 7.9 | 56 |
+| 2026-11-01 | HV | 1000 | 7 | 02 | 18.0 | 56 |
+| 2026-10-19 | ST | 1000 | 14 | 04 | 4.8 | 56 |
+| 2026-09-13 | ST | 1000 | 6 | 01 | 3.5 | 50 |
+| 2026-09-06 | ST | 1000 | 1 | 02 | 13.0 | 50 |
+| 2026-06-21 | ST | 1000 | 14 | 03 | 22.0 | 50 |
+| 2026-05-17 | ST | 1000 | 2 | 07 | 90.0 | 52 |
 
 **–. WOLF COMING**
 
 Draw: not declared; Jockey: not declared; Rating: 56; Weight: 132
 
-Historical profile: **missing**
+Historical form: 10 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-10-28 | ST | 1200 | 5 | 11 | 5.8 | 56 |
+| 2026-10-19 | ST | 1200 | 2 | 08 | 4.9 | 56 |
+| 2026-10-04 | ST | 1200 | 6 | 02 | 4.4 | 55 |
+| 2026-04-01 | ST | 1200 | 4 | 06 | 5.2 | 59 |
+| 2026-01-25 | ST | 1200 | 13 | 09 | 28.0 | 61 |
+| 2026-01-01 | ST | 1200 | 7 | 03 | 14.0 | 61 |
+| 2025-12-20 | ST | 1400 | 8 | 11 | 30.0 | 63 |
+| 2025-11-23 | ST | 1200 | 13 | 07 | 32.0 | 64 |
 
 **–. NIGHT PUROSANGUE**
 
 Draw: not declared; Jockey: not declared; Rating: 54; Weight: 130
 
-Historical profile: **missing**
+Historical form: 24 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-25 | HV | 1650 | 3 | 10 | 53.0 | 55 |
+| 2026-10-28 | ST | 1650 | 1 | 08 | 5.4 | 55 |
+| 2026-10-04 | ST | 1650 | 3 | 09 | 5.5 | 55 |
+| 2026-06-27 | ST | 1650 | 7 | 01 | 7.1 | 48 |
+| 2026-06-07 | ST | 1800 | 8 | 09 | 7.6 | 48 |
+| 2026-05-06 | ST | 1650 | 10 | 01 | 11.0 | 41 |
+| 2026-04-19 | ST | 1650 | 13 | 09 | 13.0 | 43 |
+| 2026-04-01 | ST | 1650 | 12 | 06 | 10.0 | 44 |
 
 **–. CLOUD NINE**
 
 Draw: not declared; Jockey: not declared; Rating: 52; Weight: 128
 
-Historical profile: **missing**
+Historical form: 12 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1200 | 4 | 05 | 5.6 | 53 |
+| 2026-11-11 | HV | 1200 | 6 | 07 | 3.2 | 53 |
+| 2026-10-14 | HV | 1200 | 5 | 02 | 2.2 | 53 |
+| 2026-09-23 | HV | 1200 | 2 | 02 | 1.7 | 52 |
+| 2026-07-15 | HV | 1200 | 11 | 04 | 3.7 | 52 |
+| 2026-06-24 | HV | 1200 | 9 | 02 | 12.0 | 51 |
+| 2026-05-17 | ST | 1000 | 10 | 12 | 7.5 | 53 |
+| 2026-05-06 | ST | 1200 | 12 | 04 | 4.8 | 53 |
 
 **–. PANDA BEAR**
 
 Draw: not declared; Jockey: not declared; Rating: 52; Weight: 128
 
-Historical profile: **missing**
+Historical form: 1 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1200 | 9 | 10 | 30.0 | 52 |
 
 **–. VIGOR EYE**
 
 Draw: not declared; Jockey: not declared; Rating: 48; Weight: 124
 
-Historical profile: **missing**
+Historical form: 14 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1200 | 6 | 04 | 8.8 | 50 |
+| 2026-12-02 | HV | 1200 | 2 | 07 | 11.0 | 52 |
+| 2026-11-18 | HV | 1200 | 9 | 04 | 14.0 | 53 |
+| 2026-11-01 | HV | 1200 | 2 | 03 | 8.4 | 53 |
+| 2026-10-07 | HV | 1000 | 2 | 10 | 22.0 | 55 |
+| 2026-07-08 | HV | 1200 | 6 | 10 | 15.0 | 56 |
+| 2026-06-03 | HV | 1200 | 1 | 03 | 17.0 | 56 |
+| 2026-05-13 | HV | 1200 | 7 | 12 | 8.5 | 56 |
 
 **–. DANCING BLAZE**
 
 Draw: not declared; Jockey: not declared; Rating: 46; Weight: 122
 
-Historical profile: **missing**
+Historical form: 4 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-10-19 | ST | 1200 | 5 | 05 | 21.0 | 48 |
+| 2026-09-13 | ST | 1000 | 9 | 06 | 19.0 | 49 |
+| 2026-05-31 | ST | 1200 | 3 | 09 | 5.7 | 52 |
+| 2026-05-17 | ST | 1200 | 7 | 04 | 4.8 | 52 |
 
 **–. SYNERGY IN ACTION**
 
 Draw: not declared; Jockey: not declared; Rating: 46; Weight: 122
 
-Historical form: 5 past runs; last retrieved 2026-12-29
+Historical form: 6 past runs; last retrieved 2027-01-02
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-29 | HV | 1200 | 2 | 03 | 8.0 | 46 |
 | 2026-12-09 | HV | 1200 | 2 | 02 | 25.0 | 45 |
 | 2026-11-04 | HV | 1200 | 11 | 10 | 78.0 | 47 |
 | 2026-10-21 | HV | 1000 | 7 | 10 | 31.0 | 49 |
@@ -979,7 +1121,16 @@ Historical form: 5 past runs; last retrieved 2026-12-29
 
 Draw: not declared; Jockey: not declared; Rating: 41; Weight: 117
 
-Historical profile: **missing**
+Historical form: 6 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1200 | 7 | 07 | 56.0 | 43 |
+| 2026-11-29 | ST | 1200 | 7 | 12 | 78.0 | 45 |
+| 2026-10-28 | ST | 1200 | 4 | 07 | 68.0 | 47 |
+| 2026-10-04 | ST | 1200 | 14 | 11 | 158.0 | 49 |
+| 2026-09-13 | ST | 1000 | 10 | 12 | 102.0 | 51 |
+| 2026-07-01 | ST | 1000 | 3 | 09 | 111.0 | 52 |
 
 ### Nomination group 7
 
@@ -987,58 +1138,140 @@ Historical profile: **missing**
 
 Draw: not declared; Jockey: not declared; Rating: 58; Weight: 135
 
-Historical profile: **missing**
+Historical form: 13 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1650 | 9 | 02 | 8.8 | 58 |
+| 2026-11-25 | HV | 1650 | 1 | 06 | 2.7 | 59 |
+| 2026-11-01 | HV | 1650 | 7 | 03 | 8.3 | 58 |
+| 2026-10-14 | HV | 1650 | 8 | 03 | 12.0 | 57 |
+| 2026-10-07 | HV | 1650 | 12 | 06 | 12.0 | 59 |
+| 2026-09-23 | HV | 1650 | 11 | 04 | 32.0 | 59 |
+| 2026-06-24 | HV | 1650 | 9 | 05 | 17.0 | 60 |
+| 2026-06-03 | HV | 1650 | 5 | 02 | 18.0 | 59 |
 
 **–. YOU ARE MINE**
 
 Draw: not declared; Jockey: not declared; Rating: 58; Weight: 135
 
-Historical profile: **missing**
+Historical form: 2 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 1 | 01 | 48.0 | 52 |
+| 2026-11-08 | ST | 1400 | 7 | 11 | 64.0 | 52 |
 
 **–. ABSOLUTE HONOUR**
 
 Draw: not declared; Jockey: not declared; Rating: 57; Weight: 134
 
-Historical profile: **missing**
+Historical form: 24 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 3 | 03 | 19.0 | 57 |
+| 2026-11-01 | HV | 1800 | 2 | 10 | 5.6 | 57 |
+| 2026-10-07 | HV | 1650 | 10 | 01 | 3.6 | 51 |
+| 2026-07-12 | ST | 1600 | 9 | 03 | 11.0 | 52 |
+| 2026-06-13 | ST | 1800 | 3 | 04 | 4.5 | 52 |
+| 2026-05-17 | ST | 1800 | 8 | 03 | 4.2 | 52 |
+| 2026-04-19 | ST | 1600 | 1 | 01 | 2.3 | 46 |
+| 2026-03-22 | ST | 1400 | 3 | 04 | 4.3 | 46 |
 
 **–. DARYL FLASH**
 
 Draw: not declared; Jockey: not declared; Rating: 57; Weight: 134
 
-Historical profile: **missing**
+Historical form: 14 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 12 | 04 | 13.0 | 58 |
+| 2026-11-29 | ST | 1200 | 1 | 07 | 5.1 | 60 |
+| 2026-11-11 | HV | 1200 | 7 | 05 | 7.3 | 62 |
+| 2026-10-07 | HV | 1200 | 6 | 09 | 3.9 | 62 |
+| 2026-09-23 | HV | 1200 | 6 | 02 | 3.5 | 61 |
+| 2026-07-15 | HV | 1200 | 12 | 08 | 14.0 | 65 |
+| 2026-06-24 | HV | 1200 | 12 | 06 | 21.0 | 66 |
+| 2026-05-17 | ST | 1400 | 4 | 13 | 26.0 | 68 |
 
 **–. SHAMZ**
 
 Draw: not declared; Jockey: not declared; Rating: 54; Weight: 131
 
-Historical profile: **missing**
+Historical form: 16 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1650 | 9 | 06 | 29.0 | 56 |
+| 2026-11-14 | ST | 2000 | 3 | 12 | 79.0 | 58 |
+| 2026-11-08 | ST | 1600 | 8 | 11 | 56.0 | 59 |
+| 2026-10-14 | HV | 1650 | 7 | 07 | 19.0 | 59 |
+| 2026-09-09 | HV | 1650 | 2 | 09 | 11.0 | 59 |
+| 2026-07-15 | HV | 1650 | 12 | 01 | 38.0 | 53 |
+| 2026-06-21 | ST | 1600 | 13 | 08 | 191.0 | 55 |
+| 2026-05-31 | ST | 2000 | 12 | 11 | 26.0 | 57 |
 
 **–. CHEERFUL WONGCHOY**
 
 Draw: not declared; Jockey: not declared; Rating: 52; Weight: 129
 
-Historical profile: **missing**
+Historical form: 10 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 11 | 09 | 20.0 | 52 |
+| 2026-11-11 | HV | 1650 | 1 | 01 | 4.4 | 46 |
+| 2026-10-14 | HV | 1650 | 7 | 01 | 4.2 | 39 |
+| 2026-09-13 | ST | 1600 | 6 | 05 | 11.0 | 40 |
+| 2026-07-01 | ST | 1400 | 11 | 04 | 69.0 | 44 |
+| 2026-05-24 | ST | 1400 | 13 | 08 | 103.0 | 46 |
+| 2026-05-09 | ST | 1400 | 2 | 08 | 16.0 | 48 |
+| 2026-04-12 | ST | 1400 | 5 | 08 | 125.0 | 50 |
 
 **–. PROUD BOX**
 
 Draw: not declared; Jockey: not declared; Rating: 52; Weight: 129
 
-Historical profile: **missing**
+Historical form: 10 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1400 | 4 | 05 | 22.0 | 52 |
+| 2026-05-17 | ST | 1400 | 2 | 03 | 3.3 | 52 |
+| 2026-04-19 | ST | 1400 | 7 | 01 | 7.7 | 42 |
+| 2026-03-15 | ST | 1400 | 3 | 06 | 18.0 | 43 |
+| 2026-02-22 | ST | 1400 | 7 | 04 | 17.0 | 45 |
+| 2026-01-25 | ST | 1400 | 11 | 09 | 17.0 | 47 |
+| 2026-01-01 | ST | 1400 | 2 | 06 | 8.4 | 49 |
+| 2025-11-12 | HV | 1200 | 2 | 11 | 9.0 | 51 |
 
 **–. NEVER SETTLE**
 
 Draw: not declared; Jockey: not declared; Rating: 51; Weight: 128
 
-Historical profile: **missing**
+Historical form: 7 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1400 | 6 | 04 | 10.0 | 51 |
+| 2026-11-18 | HV | 1200 | 4 | 02 | 3.2 | 50 |
+| 2026-10-19 | ST | 1200 | 4 | 04 | 10.0 | 50 |
+| 2026-02-19 | ST | 1200 | 11 | 11 | 10.0 | 53 |
+| 2026-01-14 | HV | 1200 | 3 | 08 | 2.8 | 53 |
+| 2025-11-26 | HV | 1200 | 6 | 03 | 3.8 | 52 |
+| 2025-11-05 | HV | 1200 | 5 | 03 | 39.0 | 52 |
 
 **–. LUCK IS BACK**
 
 Draw: not declared; Jockey: not declared; Rating: 50; Weight: 127
 
-Historical form: 28 past runs; last retrieved 2026-12-29
+Historical form: 29 past runs; last retrieved 2027-01-02
 
 | Date | Course | Dist. | Draw | Finish | Odds | Rating |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-29 | HV | 1650 | 7 | 10 | 5.3 | 51 |
 | 2026-12-09 | HV | 1650 | 1 | 04 | 5.5 | 51 |
 | 2026-11-25 | HV | 1650 | 7 | 02 | 7.0 | 50 |
 | 2026-11-01 | HV | 1650 | 10 | 02 | 3.3 | 49 |
@@ -1046,25 +1279,45 @@ Historical form: 28 past runs; last retrieved 2026-12-29
 | 2026-10-07 | HV | 1650 | 11 | 04 | 5.4 | 47 |
 | 2026-09-23 | HV | 1650 | 12 | 05 | 5.1 | 47 |
 | 2026-09-13 | ST | 1600 | 7 | 01 | 32.0 | 40 |
-| 2026-07-15 | HV | 1200 | 6 | 05 | 10.0 | 46 |
 
 **–. TOP TALENT**
 
 Draw: not declared; Jockey: not declared; Rating: 50; Weight: 127
 
-Historical profile: **missing**
+Historical form: 2 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-13 | ST | 1400 | 2 | 08 | 9.0 | 52 |
+| 2026-11-29 | ST | 1400 | 6 | 06 | 5.8 | 52 |
 
 **–. PRESTIGE EMPEROR**
 
 Draw: not declared; Jockey: not declared; Rating: 44; Weight: 121
 
-Historical profile: **missing**
+Historical form: 4 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-25 | HV | 1650 | 6 | 12 | 81.0 | 46 |
+| 2026-05-31 | ST | 1400 | 13 | 14 | 185.0 | 50 |
+| 2026-05-03 | ST | 1200 | 8 | 11 | 95.0 | 52 |
+| 2026-03-29 | ST | 1200 | 2 | 09 | 13.0 | 52 |
 
 **–. BIG BIG WORLD**
 
 Draw: not declared; Jockey: not declared; Rating: 41; Weight: 118
 
-Historical profile: **missing**
+Historical form: 6 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1650 | 12 | 09 | 47.0 | 43 |
+| 2026-11-08 | ST | 1600 | 13 | 12 | 91.0 | 45 |
+| 2026-10-19 | ST | 1800 | 10 | 08 | 94.0 | 47 |
+| 2026-09-13 | ST | 1400 | 2 | 09 | 112.0 | 49 |
+| 2026-07-01 | ST | 1400 | 3 | 13 | 74.0 | 52 |
+| 2026-06-07 | ST | 1200 | 4 | 11 | 57.0 | 52 |
 
 ### Nomination group 8
 
@@ -1072,73 +1325,200 @@ Historical profile: **missing**
 
 Draw: not declared; Jockey: not declared; Rating: 58; Weight: 135
 
-Historical profile: **missing**
+Historical form: 11 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1650 | 1 | 03 | 3.1 | 58 |
+| 2026-11-11 | HV | 1800 | 1 | 09 | 3.5 | 60 |
+| 2026-10-19 | ST | 1600 | 12 | 06 | 30.0 | 62 |
+| 2026-10-04 | ST | 1800 | 11 | 05 | 6.9 | 63 |
+| 2026-09-16 | HV | 1650 | 11 | 03 | 5.0 | 62 |
+| 2026-07-12 | ST | 1600 | 12 | 08 | 12.0 | 63 |
+| 2026-07-01 | ST | 1600 | 10 | 03 | 12.0 | 62 |
+| 2026-05-09 | ST | 1600 | 3 | 06 | 12.0 | 64 |
 
 **–. CALL ME TOPSEED**
 
 Draw: not declared; Jockey: not declared; Rating: 57; Weight: 134
 
-Historical profile: **missing**
+Historical form: 12 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1650 | 1 | 04 | 15.0 | 58 |
+| 2026-12-02 | HV | 1800 | 3 | 07 | 40.0 | 60 |
+| 2026-11-18 | HV | 1650 | 1 | 10 | 30.0 | 62 |
+| 2026-11-04 | HV | 1650 | 8 | 11 | 25.0 | 64 |
+| 2026-10-07 | HV | 1650 | 12 | 10 | 42.0 | 66 |
+| 2026-09-16 | HV | 1650 | 10 | 08 | 21.0 | 66 |
+| 2026-07-15 | HV | 1650 | 10 | 02 | 16.0 | 67 |
+| 2025-12-17 | HV | 1650 | 12 | 05 | 55.0 | 69 |
 
 **–. STORMI**
 
 Draw: not declared; Jockey: not declared; Rating: 56; Weight: 133
 
-Historical profile: **missing**
+Historical form: 28 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1650 | 6 | 12 | 18.0 | 58 |
+| 2026-11-25 | HV | 1650 | 8 | 08 | 26.0 | 59 |
+| 2026-11-04 | HV | 1650 | 7 | 09 | 18.0 | 61 |
+| 2026-10-04 | ST | 1650 | 6 | 09 | 12.0 | 63 |
+| 2026-06-24 | HV | 1650 | 4 | 06 | 11.0 | 63 |
+| 2026-06-03 | HV | 1650 | 1 | 02 | 13.0 | 61 |
+| 2026-05-13 | HV | 1650 | 3 | 07 | 12.0 | 63 |
+| 2026-04-29 | HV | 1650 | 12 | 08 | 27.0 | 64 |
 
 **–. ZHUANG YUAN GLORY**
 
 Draw: not declared; Jockey: not declared; Rating: 56; Weight: 133
 
-Historical profile: **missing**
+Historical form: 5 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1650 | 10 | 09 | 46.0 | 58 |
+| 2026-11-22 | ST | 1400 | 3 | 09 | 118.0 | 60 |
+| 2026-11-08 | ST | 1400 | 2 | 12 | 71.0 | 62 |
+| 2026-10-28 | ST | 1200 | 8 | 07 | 57.0 | 64 |
+| 2026-10-11 | ST | 1200 | 4 | 06 | 17.0 | 64 |
 
 **–. FAST SPEED**
 
 Draw: not declared; Jockey: not declared; Rating: 54; Weight: 131
 
-Historical profile: **missing**
+Historical form: 13 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1650 | 5 | 01 | 7.3 | 47 |
+| 2026-11-14 | ST | 2000 | 7 | 07 | 20.0 | 47 |
+| 2026-11-01 | HV | 1800 | 3 | 01 | 5.2 | 42 |
+| 2026-10-01 | ST | 1800 | 9 | 05 | 24.0 | 44 |
+| 2026-07-15 | HV | 1800 | 4 | 09 | 51.0 | 49 |
+| 2026-06-27 | ST | 2000 | 3 | 13 | 76.0 | 52 |
+| 2026-06-10 | HV | 1650 | 1 | 09 | 16.0 | 54 |
+| 2025-06-28 | ST | 2000 | 5 | 05 | 53.0 | 58 |
 
 **–. HAPPY SMILE**
 
 Draw: not declared; Jockey: not declared; Rating: 54; Weight: 131
 
-Historical profile: **missing**
+Historical form: 7 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1800 | 6 | 04 | 11.0 | 54 |
+| 2026-10-21 | HV | 1650 | 8 | 09 | 8.4 | 54 |
+| 2026-09-23 | HV | 1650 | 6 | 01 | 8.7 | 48 |
+| 2026-07-08 | HV | 1650 | 2 | 03 | 9.3 | 48 |
+| 2026-06-21 | ST | 1400 | 10 | 06 | 33.0 | 50 |
+| 2026-05-31 | ST | 1200 | 3 | 05 | 8.8 | 52 |
+| 2026-05-03 | ST | 1200 | 10 | 06 | 44.0 | 52 |
 
 **–. ABSOLUTE AWAKENED**
 
 Draw: not declared; Jockey: not declared; Rating: 52; Weight: 129
 
-Historical profile: **missing**
+Historical form: 17 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 8 | 10 | 16.0 | 52 |
+| 2026-11-29 | ST | 1600 | 9 | 07 | 5.2 | 53 |
+| 2026-10-25 | ST | 1600 | 6 | 07 | 9.4 | 53 |
+| 2026-10-11 | ST | 1400 | 2 | 04 | 5.6 | 53 |
+| 2026-09-13 | ST | 1400 | 7 | 01 | 24.0 | 47 |
+| 2026-06-10 | HV | 1650 | 6 | 07 | 10.0 | 50 |
+| 2026-03-25 | HV | 1650 | 12 | 06 | 30.0 | 52 |
+| 2026-03-11 | HV | 1650 | 4 | 07 | 6.9 | 53 |
 
 **–. CALIFORNIA MOXIE**
 
 Draw: not declared; Jockey: not declared; Rating: 49; Weight: 126
 
-Historical profile: **missing**
+Historical form: 31 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-25 | HV | 1650 | 12 | 11 | 48.0 | 51 |
+| 2026-10-14 | HV | 1650 | 3 | 08 | 42.0 | 53 |
+| 2026-09-23 | HV | 1650 | 8 | 09 | 35.0 | 55 |
+| 2026-09-09 | HV | 1650 | 10 | 09 | 36.0 | 57 |
+| 2026-06-24 | HV | 1650 | 4 | 07 | 14.0 | 59 |
+| 2026-06-03 | HV | 1650 | 2 | 07 | 12.0 | 61 |
+| 2026-05-20 | HV | 1650 | 2 | 07 | 8.8 | 63 |
+| 2026-04-29 | HV | 1650 | 11 | 04 | 12.0 | 64 |
 
 **–. RED BRICK WARRIOR**
 
 Draw: not declared; Jockey: not declared; Rating: 44; Weight: 121
 
-Historical profile: **missing**
+Historical form: 13 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-09 | HV | 1650 | 2 | 08 | 4.9 | 44 |
+| 2026-11-18 | HV | 1650 | 6 | 02 | 2.4 | 42 |
+| 2026-10-14 | HV | 1650 | 6 | 04 | 3.5 | 42 |
+| 2026-09-23 | HV | 1650 | 1 | 01 | 4.5 | 36 |
+| 2026-07-01 | ST | 1600 | 10 | 09 | 12.0 | 40 |
+| 2026-06-10 | HV | 1650 | 10 | 05 | 18.0 | 42 |
+| 2026-05-09 | ST | 1600 | 6 | 07 | 12.0 | 44 |
+| 2026-04-15 | HV | 1650 | 1 | 07 | 6.2 | 46 |
 
 **–. INCANTO STAR**
 
 Draw: not declared; Jockey: not declared; Rating: 42; Weight: 119
 
-Historical profile: **missing**
+Historical form: 15 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-25 | HV | 1650 | 6 | 01 | 8.7 | 36 |
+| 2026-11-14 | ST | 1400 | 4 | 02 | 5.4 | 36 |
+| 2026-10-25 | ST | 1400 | 7 | 02 | 11.0 | 36 |
+| 2026-07-01 | ST | 1200 | 5 | 06 | 7.7 | 40 |
+| 2026-06-21 | ST | 1400 | 13 | 05 | 50.0 | 40 |
+| 2026-05-27 | HV | 1650 | 9 | 09 | 32.0 | 42 |
+| 2026-05-13 | HV | 1650 | 2 | 07 | 9.7 | 44 |
+| 2026-04-19 | ST | 1600 | 10 | 06 | 26.0 | 46 |
 
 **–. SOO KOO**
 
 Draw: not declared; Jockey: not declared; Rating: 42; Weight: 119
 
-Historical profile: **missing**
+Historical form: 7 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1650 | 4 | 05 | 24.0 | 44 |
+| 2026-10-25 | ST | 1600 | 2 | 12 | 20.0 | 46 |
+| 2026-10-11 | ST | 1400 | 6 | 03 | 142.0 | 47 |
+| 2026-09-27 | ST | 1200 | 9 | 11 | 27.0 | 49 |
+| 2026-05-27 | HV | 1200 | 3 | 11 | 115.0 | 52 |
+| 2026-04-29 | HV | 1200 | 12 | 11 | 80.0 | 52 |
+| 2026-02-11 | HV | 1200 |  | WV-A |  | 52 |
 
 **–. CHEVAL VICTORIOUS**
 
 Draw: not declared; Jockey: not declared; Rating: 41; Weight: 118
 
-Historical profile: **missing**
+Historical form: 11 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | ST | 1200 | 10 | 08 | 55.0 | 43 |
+| 2026-11-25 | HV | 1200 | 11 | 09 | 83.0 | 45 |
+| 2025-12-23 | HV | 1200 | 11 | 08 | 19.0 | 51 |
+| 2025-11-23 | ST | 1400 | 2 | 08 | 14.0 | 53 |
+| 2025-10-26 | ST | 1200 | 11 | 05 | 103.0 | 54 |
+| 2025-10-12 | ST | 1200 | 9 | 05 | 88.0 | 56 |
+| 2025-07-05 | ST | 1200 | 7 | 09 | 171.0 | 60 |
+| 2025-05-31 | ST | 1400 | 3 | 10 | 208.0 | 62 |
 
 ### Nomination group 9
 
@@ -1146,75 +1526,207 @@ Historical profile: **missing**
 
 Draw: not declared; Jockey: not declared; Rating: 40; Weight: 135
 
-Historical profile: **missing**
+Historical form: 25 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 1800 | 8 | 06 | 8.0 | 42 |
+| 2026-11-04 | HV | 1650 | 1 | 07 | 4.7 | 42 |
+| 2026-10-14 | HV | 1650 | 1 | 02 | 5.1 | 41 |
+| 2026-10-07 | HV | 1650 | 4 | 05 | 7.0 | 43 |
+| 2026-07-15 | HV | 1650 | 9 | 03 | 13.0 | 45 |
+| 2026-06-13 | ST | 1800 | 2 | 07 | 12.0 | 47 |
+| 2026-05-27 | HV | 1650 | 2 | 06 | 4.9 | 49 |
+| 2026-05-17 | ST | 1400 | 13 | 06 | 19.0 | 51 |
 
 **–. POLAR PATCH**
 
 Draw: not declared; Jockey: not declared; Rating: 38; Weight: 133
 
-Historical profile: **missing**
+Historical form: 11 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 2200 | 4 | 11 | 4.4 | 40 |
+| 2026-12-02 | HV | 2200 | 2 | 04 | 7.6 | 41 |
+| 2026-11-08 | ST | 1600 | 11 | 03 | 19.0 | 42 |
+| 2026-10-25 | ST | 1600 | 4 | 03 | 6.5 | 43 |
+| 2026-10-04 | ST | 1400 | 9 | 06 | 5.0 | 44 |
+| 2026-07-12 | ST | 1600 | 5 | 09 | 6.9 | 47 |
+| 2026-06-13 | ST | 1400 | 9 | 04 | 12.0 | 49 |
+| 2026-06-07 | ST | 1400 | 11 | 03 | 8.4 | 50 |
 
 **–. ILLUMINOUS**
 
 Draw: not declared; Jockey: not declared; Rating: 37; Weight: 132
 
-Historical profile: **missing**
+Historical form: 19 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-20 | ST | 1600 | 5 | 09 | 15.0 | 39 |
+| 2026-11-08 | ST | 1600 | 14 | 04 | 109.0 | 40 |
+| 2026-10-19 | ST | 1400 | 10 | 11 | 79.0 | 42 |
+| 2026-06-21 | ST | 1400 |  | WV-A |  | 46 |
+| 2026-05-09 | ST | 1600 | 13 | 12 | 38.0 | 48 |
+| 2026-04-06 | ST | 1400 | 2 | 03 | 105.0 | 49 |
+| 2026-03-08 | ST | 1200 | 1 | 10 | 23.0 | 51 |
+| 2025-11-15 | ST | 2000 | 12 | 14 | 50.0 | 51 |
 
 **–. EXCELLENT BOY**
 
 Draw: not declared; Jockey: not declared; Rating: 35; Weight: 130
 
-Historical profile: **missing**
+Historical form: 11 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-20 | ST | 1600 | 7 | 07 | 21.0 | 37 |
+| 2026-11-25 | HV | 1650 | 2 | 05 | 17.0 | 39 |
+| 2026-11-14 | ST | 1400 | 2 | 12 | 30.0 | 41 |
+| 2026-04-29 | HV | 1650 | 5 | 09 | 16.0 | 45 |
+| 2026-04-08 | HV | 1650 | 4 | 05 | 6.3 | 45 |
+| 2026-03-25 | HV | 1650 | 4 | 02 | 16.0 | 44 |
+| 2026-03-08 | ST | 1600 | 14 | 08 | 111.0 | 46 |
+| 2026-02-14 | ST | 1400 | 9 | 06 | 195.0 | 48 |
 
 **–. GLORIOUS RYDER**
 
 Draw: not declared; Jockey: not declared; Rating: 35; Weight: 130
 
-Historical profile: **missing**
+Historical form: 16 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1650 | 3 | 12 | 42.0 | 37 |
+| 2026-09-13 | ST | 1400 | 13 | 14 | 81.0 | 39 |
+| 2026-07-04 | ST | 1400 | 4 | 10 | 92.0 | 41 |
+| 2026-06-27 | ST | 1200 | 6 | 11 | 159.0 | 43 |
+| 2026-06-03 | HV | 1200 | 9 | 12 | 78.0 | 44 |
+| 2026-05-27 | HV | 1650 | 8 | 08 | 46.0 | 44 |
+| 2026-04-01 | ST | 1800 | 12 | 13 | 52.0 | 44 |
+| 2026-03-18 | HV | 1650 | 6 | 01 | 36.0 | 39 |
 
 **–. ON THE LASH**
 
 Draw: not declared; Jockey: not declared; Rating: 35; Weight: 130
 
-Historical profile: **missing**
+Historical form: 29 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 2200 | 9 | 12 | 16.0 | 37 |
+| 2026-12-02 | HV | 1800 | 11 | 04 | 36.0 | 38 |
+| 2026-11-08 | ST | 1800 | 4 | 03 | 17.0 | 39 |
+| 2026-10-19 | ST | 1800 | 2 | 07 | 22.0 | 41 |
+| 2026-10-01 | ST | 1800 | 14 | 08 | 21.0 | 42 |
+| 2026-06-27 | ST | 2000 | 9 | 12 | 34.0 | 42 |
+| 2026-06-13 | ST | 1800 | 10 | 09 | 7.6 | 42 |
+| 2026-05-17 | ST | 1800 | 3 | 01 | 8.9 | 36 |
 
 **–. WHOWROTETHATSONG**
 
 Draw: not declared; Jockey: not declared; Rating: 35; Weight: 130
 
-Historical profile: **missing**
+Historical form: 11 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-20 | ST | 1600 | 11 | 05 | 27.0 | 37 |
+| 2026-11-25 | HV | 1650 | 7 | 06 | 13.0 | 37 |
+| 2026-11-04 | HV | 1650 | 11 | 02 | 32.0 | 37 |
+| 2026-10-14 | HV | 1650 | 3 | 06 | 19.0 | 39 |
+| 2026-07-15 | HV | 1650 | 8 | 07 | 65.0 | 42 |
+| 2026-06-24 | HV | 1650 | 12 | 11 | 84.0 | 44 |
+| 2026-05-13 | HV | 1650 | 8 | 06 | 55.0 | 46 |
+| 2026-04-08 | HV | 1650 | 10 | 07 | 172.0 | 48 |
 
 **–. YOUNG FIGHTER**
 
 Draw: not declared; Jockey: not declared; Rating: 35; Weight: 130
 
-Historical profile: **missing**
+Historical form: 14 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 2200 | 12 | 03 | 7.7 | 35 |
+| 2026-12-02 | HV | 1800 | 4 | 01 | 7.3 | 30 |
+| 2026-11-18 | HV | 2200 | 2 | 02 | 10.0 | 30 |
+| 2026-11-11 | HV | 1650 | 5 | 06 | 11.0 | 32 |
+| 2026-11-01 | HV | 1200 | 4 | 07 | 16.0 | 34 |
+| 2026-10-19 | ST | 1800 | 7 | 12 | 37.0 | 36 |
+| 2026-10-07 | HV | 1800 | 8 | 07 | 21.0 | 38 |
+| 2026-09-13 | ST | 1400 | 3 | 10 | 28.0 | 40 |
 
 **–. OCEAN IMPACT**
 
 Draw: not declared; Jockey: not declared; Rating: 33; Weight: 128
 
-Historical profile: **missing**
+Historical form: 23 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-11-18 | HV | 2200 | 4 | 09 | 5.4 | 35 |
+| 2026-11-08 | ST | 1800 | 12 | 05 | 13.0 | 36 |
+| 2026-10-07 | HV | 1800 | 11 | 05 | 9.8 | 38 |
+| 2026-09-16 | HV | 1800 | 6 | 07 | 7.2 | 40 |
+| 2026-07-15 | HV | 1800 | 9 | 08 | 6.1 | 43 |
+| 2026-06-27 | ST | 2000 | 5 | 06 | 15.0 | 45 |
+| 2026-05-31 | ST | 2000 | 1 | 06 | 9.5 | 47 |
+| 2026-04-29 | HV | 2200 | 2 | 04 | 16.0 | 48 |
 
 **–. JOLLY COMPANION**
 
 Draw: not declared; Jockey: not declared; Rating: 30; Weight: 125
 
-Historical profile: **missing**
+Historical form: 33 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | HV | 1650 | 11 | 04 | 31.0 | 32 |
+| 2026-11-25 | HV | 1200 | 11 | 10 | 21.0 | 34 |
+| 2026-10-11 | ST | 1200 | 11 | 11 | 5.5 | 36 |
+| 2026-09-16 | HV | 1000 | 11 | 09 | 10.0 | 38 |
+| 2026-09-06 | ST | 1200 | 3 | 06 | 11.0 | 40 |
+| 2026-07-15 | HV | 1200 | 10 | 09 | 23.0 | 43 |
+| 2026-06-10 | HV | 1200 | 4 | 06 | 5.8 | 45 |
+| 2026-05-27 | HV | 1200 | 2 | 05 | 10.0 | 47 |
 
 **–. OUR LUCKY GLORY**
 
 Draw: not declared; Jockey: not declared; Rating: 27; Weight: 122
 
-Historical profile: **missing**
+Historical form: 26 past runs; last retrieved 2027-01-02
+
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 2200 | 7 | 06 | 7.5 | 29 |
+| 2026-11-18 | HV | 2200 | 11 | 05 | 20.0 | 31 |
+| 2026-11-04 | HV | 1650 | 7 | 03 | 18.0 | 32 |
+| 2026-10-14 | HV | 1650 | 1 | 04 | 34.0 | 33 |
+| 2026-07-15 | HV | 1650 | 4 | 11 | 16.0 | 38 |
+| 2026-06-10 | HV | 1650 | 3 | 10 | 8.2 | 40 |
+| 2026-05-20 | HV | 1650 | 6 | 07 | 9.3 | 41 |
+| 2026-04-22 | HV | 1650 | 12 | 04 | 11.0 | 42 |
 
 **–. KASA PAPA**
 
 Draw: not declared; Jockey: not declared; Rating: 21; Weight: 116
 
-Historical profile: **missing**
+Historical form: 30 past runs; last retrieved 2027-01-02
 
-Historical-form coverage: 57/108
+| Date | Course | Dist. | Draw | Finish | Odds | Rating |
+|---|---|---:|---:|---:|---:|---:|
+| 2026-12-16 | HV | 2200 | 11 | 09 | 9.4 | 23 |
+| 2026-12-02 | HV | 1800 | 8 | 07 | 22.0 | 25 |
+| 2026-11-18 | HV | 2200 | 8 | 03 | 18.0 | 25 |
+| 2026-10-28 | ST | 1650 | 6 | 02 | 33.0 | 25 |
+| 2026-10-14 | HV | 1650 | 8 | 11 | 28.0 | 27 |
+| 2026-07-15 | HV | 1650 | 1 | 05 | 7.5 | 32 |
+| 2026-05-27 | HV | 2200 | 8 | 06 | 15.0 | 34 |
+| 2026-04-29 | HV | 1800 | 10 | 05 | 8.4 | 36 |
+
+Historical-form coverage: 107/108
 
 ## Important
 

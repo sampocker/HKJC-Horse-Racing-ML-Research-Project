@@ -1,5 +1,5 @@
 {
-  "checked_at_hkt": "2027-01-02T00:43:44+08:00",
+  "checked_at_hkt": "2027-01-02T14:21:46+08:00",
   "status": "nominations_available",
   "data_stage": "NOMINATIONS_NOT_DECLARED_RUNNERS",
   "meetings": [
@@ -2631,10 +2631,10 @@
   ],
   "forms": {
     "unique_nearest_meeting_nominees": 108,
-    "fetched_this_run": 55,
-    "already_fetched_today": 0,
+    "fetched_this_run": 52,
+    "already_fetched_today": 55,
     "failed_this_run": 1,
     "max_new_profiles_per_run": 55,
-    "profiles_present": 57
+    "profiles_present": 107
   }
 }
